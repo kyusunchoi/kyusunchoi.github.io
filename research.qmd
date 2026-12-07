@@ -54,7 +54,13 @@ with environmental benefits, how venture firms' social value orientation
 relates to ESG management and performance, and carbon disclosure quality
 across differing regulatory regimes.
 
-*Methods: two-way fixed effects, fsQCA, vignette experiments*
+On the digital side, a forthcoming study in the *Asia Pacific Journal of
+Information Systems* (Choi & Gu, in press) examines why residents come to
+resist a national public alert service they otherwise trust, with message
+fatigue as the central mechanism and latent profiles of resistance.
+
+*Methods: two-way fixed effects, fsQCA, vignette experiments,
+covariance-based SEM, latent profile analysis*
 
 ---
 
