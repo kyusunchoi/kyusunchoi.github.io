@@ -267,6 +267,7 @@ reports are not listed.
 [원문](https://www.dsi.re.kr/board.es?mid=a10101000000&bid=0001&list_no=34095&act=view)
 
 *대전 창업투자생태계 조사연구 보고서*. 한국엔젤투자협회. 연구책임자.
+[공개 요약자료 안내](https://www.vcs.go.kr/web/portal/bbs/notice/129775?baCommSelec=false&baNotice=false&baOpenDay=false&baUse=true&bcId=notice&cp=5&pageSize=10)
 
 *ICT 기술 융합형 스마트농업 기술정책 동향*. 주간기술동향 2025년 7월호.
 정보통신기획평가원.
