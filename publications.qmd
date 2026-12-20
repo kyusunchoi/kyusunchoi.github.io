@@ -245,8 +245,9 @@ reports are not listed.
 
 ## 2026
 
-*[KRICT+Insight] 주요국 정밀화학산업과 국내 통계·분류체계 고도화*.
-한국화학연구원. 발간 예정.
+*주요국 정밀화학 관련 통계·분류체계 비교와 국내 개선 방향*. 최규선.
+한국화학연구원, KRICT Insight 26-2호 (2026년 11월).
+[공식 발간 정보](https://kpis.krict.re.kr/portal/krist/kristPrtlDetail.do?menuNo=060200&mngNo=KRI00000000000042723)
 
 *국내·외 기업의 기후기술 도입·적용 우수사례 벤치마킹 기초자료 수집 용역*.
 국가녹색기술연구소.
