@@ -17,11 +17,7 @@ include-in-header:
 
 {{< part hero-ko >}}
 
-::: {.home-section}
-## 한눈에 보는 이력
-
-{{< part facts-ko >}}
-:::
+{{< part glance-ko >}}
 
 {{< part shelves-ko >}}
 

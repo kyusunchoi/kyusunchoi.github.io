@@ -16,11 +16,7 @@ include-in-header:
 
 {{< part hero-en >}}
 
-::: {.home-section}
-## At a glance
-
-{{< part facts-en >}}
-:::
+{{< part glance-en >}}
 
 {{< part shelves-en >}}
 

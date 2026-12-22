@@ -3,7 +3,7 @@
 
 import { ensureDirSync } from "stdlib/fs";
 import {
-  articleList, bookList, facts, featuredBook, findings, hero, jsonLd, legend, load, path,
+  articleList, bookList, featuredBook, findings, glance, hero, jsonLd, legend, load, path,
   pressList, publicationTally, reportList, shelfIntro, shelves, type StrandKey, videos,
 } from "./site.ts";
 
@@ -26,7 +26,7 @@ for (const lang of ["en", "ko"] as const) {
   block(`shelves-${lang}`, `<section class="shelves band" aria-labelledby="work">\n${shelfIntro(d, lang)}\n${shelves(d, lang)}\n</section>`);
   block(`book-${lang}`, featuredBook(d, lang));
   block(`path-${lang}`, path(d, lang));
-  block(`facts-${lang}`, facts(d, lang));
+  block(`glance-${lang}`, glance(d, lang));
   block(`videos-${lang}`, videos(d, lang));
   block(`findings-home-${lang}`, findings(d, (a) => a.selected !== undefined, lang, true));
 }

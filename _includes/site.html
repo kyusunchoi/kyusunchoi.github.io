@@ -13,6 +13,16 @@
   document.addEventListener("pointerover", fit);
   document.addEventListener("focusin", fit);
 
+  // At a glance: set the spines on their shelves once, when they come into view.
+  const arrive = new IntersectionObserver((list) => list.forEach(({ isIntersecting, target }) => {
+    if (!isIntersecting) return;
+    // On a tall window they are in view at once, so let the lines in the opening sentence go first.
+    target.style.setProperty("--wait", `${Math.max(0, Math.round(900 - performance.now()))}ms`);
+    target.classList.add("seen");
+    arrive.unobserve(target);
+  }), { threshold: 0.9, rootMargin: "0px 0px -6% 0px" });
+  document.querySelectorAll(".spines").forEach((e) => arrive.observe(e));
+
   // Publications and reports: show one research strand at a time.
   const legend = document.querySelector(".legend-filter");
   if (legend) {

@@ -26,7 +26,6 @@ ids:
   scholar: VaS3VtMAAAAJ
   scopus: "58094586900"
   wos: PWH-4696-2026
-  github: kyusunchoi
 
 summary: >-
   Kyu-Sun Choi (최규선) is a Research Professor at the Graduate School Innovation Center, Ajou University,
@@ -113,61 +112,85 @@ awards:
   - President’s Award for Outstanding Research, Daejeon University (2024)
   - Minister’s Award, Ministry of Science and ICT, KISTI NTIS Data Utilization Competition (2021)
 
-# 첫 화면의 핵심 사실. {articles} 같은 자리는 자동으로 센 값으로 바뀐다.
+# 첫 화면의 '한눈에 보는 이력'. llms.txt 의 핵심 사실에도 쓰인다(영문).
+# count  큰 숫자로 보여 줄 값(articles | reports | books). 자동으로 세며, 한 건마다 책등이 하나씩 선다.
+# lead   굵게 보여 줄 말. text 앞에 놓인다.
+# text   나머지 설명. {lead} 같은 자리는 자동으로 센 값으로 바뀐다.
 facts:
-  - term: Position
-    text: Research Professor, Graduate School Innovation Center, since November 2026; at Ajou University since November 2024
-    href: cv.html#positions
   - term: Peer-reviewed articles
-    text: "{articles} published, {lead} of them as first or corresponding author; {ssci} in SSCI journals; {press} more accepted"
+    count: articles
+    text: "{lead} as first or corresponding author; {ssci} in SSCI journals; {press} more accepted"
     href: publications.html
-  - term: Paper awards
-    text: Best Paper Award, Korean Society of Business Venturing (2025); conference paper awards from the Korean Association of Human Resource Development (2025) and the Korea Society of Innovation (2024)
-    href: cv.html#awards
-  - term: Research grants
-    text: Principal investigator, National Research Foundation of Korea Early-Career Researcher Program in the humanities and social sciences, 2026–2028
-    href: cv.html#grants
   - term: Policy reports
-    text: "{reports} public reports for national and regional institutions, including IITP, KISTEP, KIRD, KRICT, STEPI and DISTEP"
+    count: reports
+    text: for national and regional institutions, including IITP, KISTEP, KIRD, KRICT, STEPI and DISTEP
     href: reports.html
   - term: Books
-    text: "A total of {books}: translator of the Korean edition of Disciplined Entrepreneurship for Climate and Energy Ventures, and contributor to {contributed} other volumes, {honoured} of them selected as outstanding academic books by the National Academy of Sciences or Sejong Books"
+    count: books
+    text: "translator of Disciplined Entrepreneurship for Climate and Energy Ventures into Korean; contributor to {contributed} others, {honoured} selected as outstanding academic books (National Academy of Sciences, Sejong Books)"
     href: books.html
+  - term: Position
+    lead: Research Professor
+    text: Graduate School Innovation Center, since November 2026; at Ajou University since November 2024
+    href: cv.html#positions
+  - term: Paper awards
+    lead: Best Paper Award (2025)
+    text: Korean Society of Business Venturing; conference paper awards from the Korean Association of Human Resource Development (2025) and the Korea Society of Innovation (2024)
+    href: cv.html#awards
+  - term: Research grants
+    lead: Principal investigator
+    text: National Research Foundation of Korea Early-Career Researcher Program in the humanities and social sciences, 2026–2028
+    href: cv.html#grants
   - term: Teaching
-    text: A-DeepTech Venture Lab, the graduate deep-tech entrepreneurship course at Ajou University, and 100 mentoring sessions for student and faculty pre-founders
+    lead: A-DeepTech Venture Lab
+    text: the graduate deep-tech entrepreneurship course at Ajou University, and 100 mentoring sessions for student and faculty pre-founders
     href: cv.html#teaching
   - term: Public service
-    text: Appointed member, Address Information Committee (주소정보위원회), Daejeon Metropolitan Government, 20 October 2026 to 19 October 2028; expert task force for the national Startup Support Plan 2024–2026 (Ministry of SMEs and Startups, 2023)
+    lead: Appointed committee member
+    text: Address Information Committee (주소정보위원회), Daejeon Metropolitan Government, 20 October 2026 to 19 October 2028; expert task force for the national Startup Support Plan 2024–2026 (Ministry of SMEs and Startups, 2023)
     href: cv.html#service
   - term: Review work
-    text: Reviewer of more than 40 manuscripts for Korean journals, including 기술혁신학회지 and 벤처창업연구
+    lead: More than 40 manuscripts
+    text: reviewed for Korean journals, including 기술혁신학회지 and 벤처창업연구
     href: cv.html#service
 
 facts_ko:
-  - term: 현직
-    text: 아주대학교 대학원혁신센터 연구교수(2026년 11월부터). 아주대학교에는 2024년 11월부터 재직
-    href: cv.html#positions
   - term: 학술논문
-    text: "게재 {articles}편 가운데 제1저자·교신저자 {lead}편, SSCI {ssci}편, 게재 예정 {press}편"
+    count: articles
+    unit: 편
+    text: "제1저자·교신저자 {lead}편, SSCI {ssci}편, 게재 예정 {press}편"
     href: publications.html
-  - term: 학회 논문상
-    text: 한국벤처창업학회 최우수논문상(2025), 한국인적자원개발학회 학술대회 우수논문상(2025), 한국혁신학회 학술대회 최우수상(2024)
-    href: cv.html#awards
-  - term: 연구과제
-    text: 한국연구재단 인문사회분야 신진연구자지원사업 연구책임자(2026~2028)
-    href: cv.html#grants
   - term: 정책보고서
-    text: "공개 보고서 {reports}편. 정보통신기획평가원, 한국과학기술기획평가원, 국가과학기술인력개발원, 한국화학연구원, 과학기술정책연구원, 대전과학산업진흥원 등"
+    count: reports
+    unit: 편
+    text: 정보통신기획평가원, 한국과학기술기획평가원, 국가과학기술인력개발원, 한국화학연구원, 과학기술정책연구원, 대전과학산업진흥원 등의 공개 보고서
     href: reports.html
   - term: 저서와 역서
-    text: "{books}권. 『스타트업 마에스트로』를 옮기고 썼으며, 함께 쓴 책 {contributed}권 가운데 1권은 대한민국학술원 우수학술도서, 2권은 세종학술도서로 선정"
+    count: books
+    unit: 권
+    text: "『스타트업 마에스트로』를 옮기고 썼으며, 함께 쓴 책 {contributed}권 가운데 1권은 대한민국학술원 우수학술도서, 2권은 세종학술도서로 선정"
     href: books.html
+  - term: 현직
+    lead: 아주대학교 연구교수
+    text: 대학원혁신센터(2026년 11월부터). 아주대학교에는 2024년 11월부터 재직
+    href: cv.html#positions
+  - term: 학회 논문상
+    lead: 최우수논문상(2025)
+    text: 한국벤처창업학회. 이 밖에 한국인적자원개발학회 학술대회 우수논문상(2025), 한국혁신학회 학술대회 최우수상(2024)
+    href: cv.html#awards
+  - term: 연구과제
+    lead: 연구책임자
+    text: 한국연구재단 인문사회분야 신진연구자지원사업(2026~2028)
+    href: cv.html#grants
   - term: 교육
-    text: 아주대학교 대학원 딥테크 창업 교과목(A-DeepTech Venture Lab) 책임교수, 학생·교원 예비창업자 멘토링 100회
+    lead: 딥테크 창업 교과목 책임교수
+    text: 아주대학교 대학원 A-DeepTech Venture Lab. 학생·교원 예비창업자 멘토링 100회
     href: cv.html#teaching
   - term: 공공 활동
-    text: 대전광역시 주소정보위원회 위촉위원(2026년 10월 20일~2028년 10월 19일), 중소벤처기업부 「창업지원 3개년(2024~2026) 계획」 전문가 TF 위원(2023)
+    lead: 대전광역시 위촉위원
+    text: 주소정보위원회(2026년 10월 20일~2028년 10월 19일). 중소벤처기업부 「창업지원 3개년(2024~2026) 계획」 전문가 TF 위원(2023)
     href: cv.html#service
   - term: 학력
-    text: 대전대학교 박사(융합컨설팅학, 2023), KAIST 석사(기술경영학, 2019), 성균관대학교 학사(문헌정보학, 2014)
+    lead: 융합컨설팅학 박사
+    text: 대전대학교(2023). KAIST 석사(기술경영학, 2019), 성균관대학교 학사(문헌정보학, 2014)
     href: cv.html#education

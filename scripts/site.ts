@@ -133,10 +133,10 @@ export const esc = (s: unknown) =>
 
 const nb = (s: string) => `<span class="nb">${s}</span>`;
 
-/** 도입·적용처럼 가운뎃점으로 묶인 말이 줄 끝에서 갈라지지 않게 한다. 긴 말은 가운뎃점 뒤에서만 갈라지게 한다. */
+/** 도입·적용처럼 가운뎃점으로 묶인 말과 2026~2028 같은 기간이 줄 끝에서 갈라지지 않게 한다. 긴 말은 가운뎃점 뒤에서만 갈라지게 한다. */
 const text = (s: string) =>
   esc(s).replace(/[가-힣A-Za-z]+(?:·[가-힣A-Za-z]+)+/g, (m) => (m.length <= 13 ? nb(m) : m.replace(/([가-힣A-Za-z]·)/g, (x) => nb(x))))
-    .replace(/A-DeepTech/g, nb);
+    .replace(/A-DeepTech|\d+[년월일]?[~–]\d+[년월일]?/g, nb);
 
 const HANGUL = /[가-힣]/;
 const mostlyKorean = (s: string) => (s.match(/[가-힣]/g)?.length ?? 0) > s.replace(/\s/g, "").length * 0.3;
@@ -248,7 +248,6 @@ const PROFILE_LINKS = (p: Profile, lang: Lang): Link[] => [
   { label: lang === "ko" ? "이메일" : "Email", url: `mailto:${p.email}` },
   { label: "Google Scholar", url: `https://scholar.google.com/citations?user=${p.ids.scholar}&hl=en` },
   { label: "ORCID", url: `https://orcid.org/${p.ids.orcid}` },
-  { label: "GitHub", url: `https://github.com/${p.ids.github}` },
 ];
 
 export function hero(d: Data, lang: Lang): string {
@@ -373,12 +372,53 @@ export function path(d: Data, lang: Lang): string {
 </ol>`;
 }
 
-export function facts(d: Data, lang: Lang): string {
+type Counted = "articles" | "reports" | "books";
+
+/** 실적 한 건을 책등 하나로 그린다. 논문은 제1·교신·단독 저자일 때 더 높고, 게재 예정이면 테두리만 있다. */
+function spines(d: Data, kind: Counted): string {
+  const due = (w: Base) => kind === "articles" && (w as Article).group === "press";
+  const less = (w: Base) => kind === "articles" && (w as Article).role === "coauthor";
+  let n = 0;
+  return STRANDS.map((key) => {
+    const run = (d[kind] as Base[]).filter((w) => w.strand === key)
+      .sort((a, b) => Number(due(a)) - Number(due(b)) || Number(less(a)) - Number(less(b)) || byNewest(a, b));
+    if (!run.length) return "";
+    const first = n;
+    n += run.length;
+    return `<span class="run strand-${key}" style="--n:${first}">${run.map((w, i) => `<i${due(w) ? ' class="due"' : less(w) ? ' class="less"' : ""} style="--n:${first + i}"></i>`).join("")}</span>`;
+  }).join("");
+}
+
+/** 첫 화면의 '한눈에 보는 이력'. 아래 책장을 멀리서 본 모습으로 편수를 보여 주고, 나머지 이력을 잇는다. */
+export function glance(d: Data, lang: Lang): string {
+  const ko = lang === "ko", s = d.profile.strands, c = counts(d) as Record<string, number>;
   // deno-lint-ignore no-explicit-any
-  const list = (lang === "ko" ? d.profile.facts_ko : d.profile.facts) as any[];
-  return `<dl class="facts">
-${list.map((f) => `<div><dt>${f.href ? `<a href="${f.href}">${esc(f.term)}</a>` : esc(f.term)}</dt><dd>${mark(fill(f.text, d, lang))}</dd></div>`).join("\n")}
-</dl>`;
+  const list = (ko ? d.profile.facts_ko : d.profile.facts) as any[];
+  const title = esc(d.books.find((b) => b.original)?.original ?? "");
+  const say = (t: string) => {
+    const x = fill(t, d, lang), html = mark(x[0].toUpperCase() + x.slice(1));
+    return title ? html.replace(title, `<cite>${title}</cite>`) : html;
+  };
+  const most = Math.max(d.articles.length, d.reports.length, d.books.length);
+  return `<section class="glance" aria-labelledby="at-a-glance">
+<div class="plate">
+<div class="glance-head">
+<h2 id="at-a-glance">${ko ? "한눈에 보는 이력" : "At a glance"}</h2>
+<ul class="keys" aria-label="${ko ? "연구 주제" : "Research strands"}">${STRANDS.map((k) => `<li class="strand-${k}"><a href="#${k}">${text(ko ? s[k].name_ko : s[k].name)}</a></li>`).join("")}</ul>
+</div>
+<dl class="tallies" style="--most:${most}">
+${list.filter((f) => f.count).map((f) => `<div class="tally tally-${f.count}">
+<dt><a href="${f.href}">${esc(f.term)}</a></dt>
+<dd class="count">${c[f.count]}${f.unit ? `<span class="unit">${esc(f.unit)}</span>` : ""}</dd>
+<dd class="spines" aria-hidden="true">${spines(d, f.count)}</dd>
+<dd>${say(f.text)}</dd>
+</div>`).join("\n")}
+</dl>
+</div>
+<dl class="facts">
+${list.filter((f) => !f.count).map((f) => `<div><dt>${esc(f.term)}</dt><dd class="fact-lead"><a href="${f.href}">${mark(f.lead)}</a></dd><dd>${say(f.text)}</dd></div>`).join("\n")}
+</dl>
+</section>`;
 }
 
 export function videos(d: Data, lang: Lang, level = 3): string {
@@ -538,7 +578,6 @@ function person(d: Data) {
       `https://scholar.google.com/citations?user=${p.ids.scholar}`,
       `https://www.scopus.com/authid/detail.uri?authorId=${p.ids.scopus}`,
       `https://www.webofscience.com/wos/author/record/${p.ids.wos}`,
-      `https://github.com/${p.ids.github}`,
     ],
   };
 }
@@ -687,7 +726,7 @@ Counts below are computed from the records on this site; the author role of ever
 ## Key facts
 
 ${// deno-lint-ignore no-explicit-any
-    (p.facts as any[]).map((f) => `- ${f.term}: ${fill(f.text, d)}`).join("\n")}
+    (p.facts as any[]).map((f) => `- ${f.term}: ${f.count ? `${(counts(d) as Record<string, number>)[f.count]};` : `${f.lead},`} ${fill(f.text, d)}`).join("\n")}
 - Education: ${// deno-lint-ignore no-explicit-any
     p.education.map((e: any) => `${e.degree} in ${e.field}, ${e.org}, ${e.year}`).join("; ")}
 - Career: ${// deno-lint-ignore no-explicit-any
@@ -701,7 +740,6 @@ ${// deno-lint-ignore no-explicit-any
 - Google Scholar: https://scholar.google.com/citations?user=${p.ids.scholar}
 - Scopus Author ID: ${p.ids.scopus}
 - Web of Science ResearcherID: ${p.ids.wos}
-- GitHub: https://github.com/${p.ids.github}
 - Email: ${p.email}
 - Names used in publications: ${[p.name, p.name_ko, ...p.also_written_as].join(" / ")}
 `;

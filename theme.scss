@@ -15,6 +15,12 @@ $ventures:   #b2431f;
 $transition: #0b706b;
 $wider:      #454545;
 
+// 어두운 바탕에서는 같은 색을 밝게 바꾸어 쓴다.
+$careers-lit:    #7da2f3;
+$ventures-lit:   #e1602f;
+$transition-lit: #84d8ce;
+$wider-lit:      #8c8c8c;
+
 $display: "Hahmlet", "Nanum Myeongjo", Georgia, serif;
 $font-family-sans-serif: "IBM Plex Sans", "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
 
@@ -73,7 +79,7 @@ h3, h4 { opacity: 1; }
 h2, h2.anchored { margin-top: 3.4rem; margin-bottom: 1rem; padding-bottom: 0; border-bottom: 0; }
 // Quarto 기본 규칙보다 우선하도록 :not(#_), #_ 로 우선순위만 높인다.
 #quarto-content main > section:first-of-type > h2:not(#_) { margin-top: 2.8rem; }
-#quarto-content :is(.home-section, .section-head, .feature, .book, .report, #_) h2 { margin-top: 0; }
+#quarto-content :is(.home-section, .section-head, .glance, .feature, .book, .report, #_) h2 { margin-top: 0; }
 p { text-wrap: pretty; }
 .nb { white-space: nowrap; }
 cite, em { font-style: italic; }
@@ -82,7 +88,7 @@ cite, em { font-style: italic; }
 a { text-decoration-color: rgba($ink, 0.38); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
 a:hover { text-decoration-color: currentColor; text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid $ink; outline-offset: 3px; border-radius: 2px; }
-.shelf-head a:focus-visible, .nav-footer a:focus-visible { outline-color: #fff; }
+:is(.shelf-head, .plate, .nav-footer) a:focus-visible { outline-color: #fff; }
 
 // 연구 주제의 이름표. 이 사이트에서 넓은 면을 색으로 채우는 요소는 이것뿐이다.
 .sign {
@@ -213,25 +219,31 @@ footer.footer .nav-footer { font-size: 0.86rem; padding: 1.6rem var(--side); bor
 // ------------------------------------------------------------ 첫 화면
 
 .hero {
-  display: grid; grid-template-columns: minmax(0, 1fr) clamp(240px, 23.5vw, 304px); grid-template-rows: auto 1fr; column-gap: clamp(2.4rem, 6vw, 5.5rem);
-  margin-top: clamp(1.6rem, 3.8vw, 3.4rem); margin-bottom: clamp(3.2rem, 5.6vw, 5rem);
+  display: grid; grid-template-columns: minmax(0, 1fr) clamp(240px, 25.4vw, 365px); grid-template-rows: auto 1fr; column-gap: clamp(2.4rem, 6vw, 5.5rem);
+  margin-top: clamp(1.4rem, 3vw, 2.6rem);
 }
+// 사진은 아래의 어두운 띠 위에 바로 선다.
 .portrait { grid-column: 2; grid-row: 1 / 3; align-self: end; display: block; width: 100%; height: auto; }
-.hero-text { grid-column: 1; grid-row: 2; align-self: end; }
+.hero-text { grid-column: 1; grid-row: 2; align-self: end; padding-bottom: clamp(2.6rem, 4.2vw, 3.3rem); }
 .hero h1 { display: flex; flex-wrap: wrap; column-gap: 0.26em; margin: -0.12em 0 0.7rem; font-size: clamp(2.6rem, 5.5vw, 4.5rem); line-height: 1.1; letter-spacing: -0.03em; }
 .hero h1 .name { white-space: nowrap; }
 .hero-role { margin: 0 0 2rem; font-size: 1.06rem; }
 .hero-thesis { max-width: 43rem; margin: 0 0 1.1rem; font-family: $display; font-weight: 500; font-size: clamp(1.32rem, 2.35vw, 1.86rem); line-height: 1.48; letter-spacing: -0.014em; }
 .thread.strand-careers, .thread.strand-ventures { white-space: nowrap; }
-.thread { color: inherit; text-decoration-color: var(--strand); text-decoration-thickness: 0.17em; text-underline-offset: 0.2em; text-decoration-skip-ink: none; }
-.thread:hover { text-decoration-color: var(--strand); text-decoration-thickness: 0.3em; }
+// 밑줄을 배경으로 그려야 왼쪽부터 그어지는 움직임을 줄 수 있다.
+.thread {
+  padding-bottom: 0.08em; color: inherit; text-decoration: none;
+  background: linear-gradient(var(--strand), var(--strand)) 0 100% / 100% 0.17em no-repeat;
+  transition: background-size 0.2s ease-out; print-color-adjust: exact;
+}
+.thread:hover { background-size: 100% 0.27em; }
+@media (forced-colors: active) { .thread { text-decoration: underline; } }
 .hero-method { max-width: 40rem; margin: 0 0 1.6rem; color: $muted; }
 
 .link-row { display: flex; flex-wrap: wrap; gap: 0.35rem 1.5rem; margin: 0; padding: 0; list-style: none; font-weight: 500; }
 .hero .link-row { line-height: 1.2; }
 
 .home-section { margin-top: clamp(3.6rem, 6.4vw, 5.6rem); }
-.hero + .home-section { margin-top: 0; }
 .home-section > section > h2, .home-section > h2 { margin: 0 0 1rem; font-size: clamp(1.7rem, 3vw, 2.2rem); }
 .home-section > p, .home-section > section > p { max-width: 42rem; }
 .home-section:last-of-type { margin-bottom: 4.5rem; }
@@ -266,9 +278,50 @@ footer.footer .nav-footer { font-size: 0.86rem; padding: 1.6rem var(--side); bor
 .path-org { font-size: 0.9rem; font-weight: 500; }
 .path .path-did { margin-top: 0.25rem; font-size: 0.86rem; color: $muted; }
 
-.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.7rem 2.8rem; margin: 1.6rem 0 0; }
-.facts dt { margin: 0 0 0.2rem; font-weight: 600; }
-.facts dd { margin: 0; font-size: 0.94rem; line-height: 1.55; }
+// 한눈에 보는 이력. 실적 한 건이 책등 하나이며, 아래 책장처럼 자기 연구 주제 색의 선 위에 선다.
+.plate { padding: clamp(2.3rem, 3.8vw, 3.2rem) var(--side) clamp(2.6rem, 4.4vw, 3.8rem); background: $dark; color: $dark-text; }
+.plate :is(h2, a, .count) { color: #fff; }
+.plate a { text-decoration-color: rgba(255, 255, 255, 0.45); }
+.plate .strand-careers    { --strand: #{$careers-lit}; }
+.plate .strand-ventures   { --strand: #{$ventures-lit}; }
+.plate .strand-transition { --strand: #{$transition-lit}; }
+.plate .strand-wider      { --strand: #{$wider-lit}; }
+.glance :is(dl, dd) { margin: 0; }
+.glance-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.8rem 2.4rem; margin-bottom: 1.9rem; }
+.glance h2 { margin: 0; font-size: clamp(1.7rem, 3vw, 2.2rem); }
+.keys { display: flex; flex-wrap: wrap; gap: 0.35rem 1.5rem; margin: 0; padding: 0; list-style: none; font-size: 0.86rem; }
+.keys li { margin: 0; }
+.plate .keys a { color: inherit; text-decoration: none; }
+.plate .keys a:hover { color: #fff; text-decoration: underline; }
+.keys a::before { content: ""; display: inline-block; width: 1.3em; height: 4px; margin-right: 0.55em; vertical-align: 0.24em; background: var(--strand); print-color-adjust: exact; }
+
+.tallies { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.2rem 2.8rem; }
+.tally { display: grid; align-content: start; container-type: inline-size; }
+.tally dt { margin: 0; font-weight: 600; font-size: 1.08rem; }
+.tally dd { font-size: 0.94rem; line-height: 1.55; }
+.tally .count { order: -1; margin: 0 0 0.9rem -0.04em; font-family: $display; font-weight: 400; font-size: clamp(4.5rem, 8.4vw, 7.2rem); line-height: 0.86; letter-spacing: -0.045em; }
+.tally .unit { margin-left: 0.2em; font-size: 0.26em; font-weight: 500; letter-spacing: 0; }
+.tally .spines { display: flex; gap: 7px; margin: 0.95rem 0 0.95rem; }
+.run { position: relative; display: flex; align-items: flex-end; gap: 2px; height: 56px; padding-bottom: 4px; transition: opacity 0.2s ease-out; }
+.run::after { content: ""; position: absolute; inset: auto 0 0; height: 4px; background: var(--strand); transform-origin: 0 50%; print-color-adjust: exact; }
+// 편수가 늘어나면 책등이 그만큼 얇아져 언제나 한 줄에 들어간다.
+.run i { width: #{"min(9px, calc((100cqi - 21px - var(--most) * 2px) / var(--most)))"}; height: 42px; background: #ececec; print-color-adjust: exact; }
+.run .less { height: 30px; }
+.run .due { background: none; box-shadow: inset 0 0 0 1.5px #ececec; }
+.tally-reports .run i { height: 46px; }
+.tally-books .run i { width: 14px; height: 52px; }
+// 연구 주제를 가리키면 그 주제의 책등만 남긴다.
+@each $k in (careers, ventures, transition, wider) {
+  .plate:has(.keys .strand-#{$k} a:is(:hover, :focus-visible)) .run:not(.strand-#{$k}) { opacity: 0.25; }
+}
+
+.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.8rem 2.8rem; width: min(var(--wide), 100% - 2 * var(--gutter)); }
+.glance .facts { margin: clamp(2.2rem, 3.6vw, 3rem) auto 0; }
+.facts dt { margin: 0 0 0.1rem; color: $muted; font-weight: 400; font-size: 0.88rem; }
+.facts dd { font-size: 0.94rem; line-height: 1.55; }
+.facts .fact-lead { margin-bottom: 0.25rem; font-family: $display; font-weight: 600; font-size: 1.18rem; line-height: 1.4; }
+.fact-lead a { text-decoration: none; }
+.fact-lead a:hover { text-decoration: underline; }
 
 .videos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem 1.6rem; margin-top: 1.8rem; }
 .video { position: relative; }
@@ -386,7 +439,6 @@ footer.footer .nav-footer { font-size: 0.86rem; padding: 1.6rem var(--side); bor
   .shelf-row { flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); scroll-padding-inline: var(--gutter); scrollbar-width: thin; scrollbar-color: #a8a8a8 transparent; }
   .shelf-row li { flex: none; }
   .cap, .on-hover { display: none !important; }
-  .portrait { align-self: start; }
   .section-head { grid-template-columns: minmax(0, 1fr); }
   .videos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -398,6 +450,10 @@ footer.footer .nav-footer { font-size: 0.86rem; padding: 1.6rem var(--side); bor
 }
 @media (max-width: 767.98px) {
   .hero { grid-template-columns: minmax(0, 1fr) 200px; column-gap: 2rem; }
+  .tallies { grid-template-columns: minmax(0, 1fr); }
+  .tally { grid-template-columns: auto minmax(0, 1fr); column-gap: 0.85rem; align-items: baseline; }
+  .tally .count { margin-bottom: 0; }
+  .tally dd:not(.count) { grid-column: 1 / -1; }
   .finding-group { grid-template-columns: minmax(0, 1fr); }
   .feature-inner { grid-template-columns: minmax(0, 1fr); }
   .feature .stand { width: 150px; }
@@ -431,9 +487,10 @@ footer.footer .nav-footer { font-size: 0.86rem; padding: 1.6rem var(--side); bor
   .hero-name { display: contents; }
   .hero h1 { grid-column: 1 / -1; margin: 0; font-size: clamp(1.6rem, 8.7vw, 4rem); }
   .hero-role { grid-column: 1; margin: 0; font-size: 1.02rem; line-height: 1.5; }
-  .portrait { grid-row: auto; }
+  .portrait { grid-row: auto; align-self: start; }
   .hero-text { grid-column: 1 / -1; grid-row: auto; margin-top: 0.5rem; }
   .videos, .facts { grid-template-columns: minmax(0, 1fr); }
+  .keys { flex-direction: column; }
   .legend { flex-direction: column; align-items: flex-start; }
   .entry, .finding, .press, .page-research .finding { grid-template-columns: 84px minmax(0, 1fr); gap: 1.05rem; }
   .cover-type { padding: 0.4rem 0.4rem; }
@@ -441,6 +498,27 @@ footer.footer .nav-footer { font-size: 0.86rem; padding: 1.6rem var(--side); bor
   .clip-title { -webkit-line-clamp: 5; font-size: 0.64rem; }
 }
 
+// ------------------------------------------------------------ 움직임
+// 첫 화면에서 한 번씩만 움직인다. 세 연구 주제의 밑줄이 차례로 그어지고, 책등이 선 위에 하나씩 놓인다.
+// 화면을 옮길 때는 두 쪽이 짧게 겹치며 바뀐다. 움직임을 줄이도록 설정한 사람에게는 모두 멈춘 모습으로 보인다.
+
+@keyframes draw { from { background-size: 0 0.17em; } }
+@keyframes lay { from { transform: scaleX(0); } }
+@keyframes shelve { from { opacity: 0; transform: translateY(-16px); } }
+@media (prefers-reduced-motion: no-preference) {
+  .thread { animation: draw 0.65s cubic-bezier(0.4, 0, 0.2, 1) backwards; }
+  .thread.strand-careers { animation-delay: 0.3s; }
+  .thread.strand-ventures { animation-delay: 0.6s; }
+  .thread.strand-transition { animation-delay: 0.9s; }
+  @view-transition { navigation: auto; }
+  ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.2s; }
+}
+// 책등은 화면에 들어올 때 움직이기 시작한다(_includes/site.html). 스크립트를 쓰지 않는 환경에서는 처음부터 보인다.
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  .run i { animation: shelve 0.45s cubic-bezier(0.2, 0.7, 0.3, 1) calc(var(--wait, 0ms) + 0.12s + var(--n) * 20ms) backwards paused; }
+  .run::after { animation: lay 0.4s ease-out calc(var(--wait, 0ms) + var(--n) * 20ms) backwards paused; }
+  .seen .run i, .seen .run::after { animation-play-state: running; }
+}
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
@@ -450,7 +528,11 @@ footer.footer .nav-footer { font-size: 0.86rem; padding: 1.6rem var(--side); bor
   :root { font-size: 10pt; }
   body { padding-top: 0 !important; background: #fff; color: #000; }
   #quarto-header, #quarto-margin-sidebar, .footer, .nav-footer, .legend-filter, .videos .play { display: none !important; }
-  .band { background: none; padding-block: 0; }
+  .band, .plate { background: none; padding-block: 0; }
+  .plate, .plate :is(h2, a, .count) { color: #000 !important; }
+  .run i { background: #8a8a8a; }
+  .run .due { box-shadow: inset 0 0 0 1.5px #8a8a8a; }
+  .run i, .run::after { animation: none; }
   // 종이에서는 옆으로 넘길 수 없으므로 표지를 여러 줄로 놓는다.
   .shelf-head { position: static; }
   .shelf-row { flex-wrap: wrap; column-gap: 0; overflow: visible; margin: 0 0 1.2rem; padding: 0; background: none; }
