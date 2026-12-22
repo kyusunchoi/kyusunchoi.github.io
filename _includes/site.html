@@ -13,13 +13,13 @@
   document.addEventListener("pointerover", fit);
   document.addEventListener("focusin", fit);
 
-  // Publications: show one research strand at a time.
-  const legend = document.querySelector(".legend");
+  // Publications and reports: show one research strand at a time.
+  const legend = document.querySelector(".legend-filter");
   if (legend) {
-    const entries = [...document.querySelectorAll(".entry")];
+    const items = [...document.querySelectorAll(".entry, .report")];
     const buttons = [...legend.children].map((li) => {
       const key = li.className.replace("strand-", ""), b = document.createElement("button");
-      b.type = "button"; b.textContent = li.textContent; b.setAttribute("aria-pressed", "false");
+      b.type = "button"; b.className = "sign"; b.textContent = li.textContent; b.setAttribute("aria-pressed", "false");
       b.addEventListener("click", () => show(b.getAttribute("aria-pressed") === "true" ? null : key));
       li.replaceChildren(b);
       return [key, b];
@@ -27,9 +27,11 @@
     const show = (key) => {
       buttons.forEach(([k, b]) => b.setAttribute("aria-pressed", String(k === key)));
       legend.classList.toggle("is-filtered", !!key);
-      entries.forEach((e) => { e.hidden = !!key && !e.classList.contains(`strand-${key}`); });
+      items.forEach((e) => { e.hidden = !!key && !e.classList.contains(`strand-${key}`); });
       // Hide headings that have nothing left under them.
-      document.querySelectorAll("main section").forEach((s) => { s.hidden = !!key && !s.querySelector(`.entry.strand-${key}`); });
+      document.querySelectorAll("main section").forEach((s) => { s.hidden = !!key && !s.querySelector(`.strand-${key}`); });
+      // A year stands above the first report still shown for that year.
+      document.querySelectorAll(".report-year").forEach((y) => items.find((e) => e.dataset.year === y.dataset.year && !e.hidden)?.prepend(y));
     };
   }
 })();

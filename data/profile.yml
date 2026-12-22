@@ -137,15 +137,16 @@ facts:
     text: A-DeepTech Venture Lab, the graduate deep-tech entrepreneurship course at Ajou University, and 100 mentoring sessions for student and faculty pre-founders
     href: cv.html#teaching
   - term: Public service
-    text: Appointed member, Address Information Committee (주소정보위원회), Daejeon Metropolitan Government, 20 October 2026 to 19 October 2028
+    text: Appointed member, Address Information Committee (주소정보위원회), Daejeon Metropolitan Government, 20 October 2026 to 19 October 2028; expert task force for the national Startup Support Plan 2024–2026 (Ministry of SMEs and Startups, 2023)
     href: cv.html#service
   - term: Review work
-    text: Reviewer of more than 30 manuscripts for six Korean journals, including 기술혁신학회지 and 벤처창업연구
+    text: Reviewer of more than 40 manuscripts for Korean journals, including 기술혁신학회지 and 벤처창업연구
     href: cv.html#service
 
 facts_ko:
   - term: 현직
     text: 아주대학교 대학원혁신센터 연구교수(2026년 11월부터). 아주대학교에는 2024년 11월부터 재직
+    href: cv.html#positions
   - term: 학술논문
     text: "게재 {articles}편 가운데 제1저자·교신저자 {lead}편, SSCI {ssci}편, 게재 예정 {press}편"
     href: publications.html
@@ -162,10 +163,10 @@ facts_ko:
     text: "{books}권. 『스타트업 마에스트로』를 옮기고 썼으며, 함께 쓴 책 {contributed}권 가운데 1권은 대한민국학술원 우수학술도서, 2권은 세종학술도서로 선정"
     href: books.html
   - term: 교육
-    text: 아주대학교 대학원 딥테크 창업 교과목(A-DeepTech Venture Lab) 담당, 학생·교원 예비창업자 멘토링 100회
+    text: 아주대학교 대학원 딥테크 창업 교과목(A-DeepTech Venture Lab) 책임교수, 학생·교원 예비창업자 멘토링 100회
     href: cv.html#teaching
   - term: 공공 활동
-    text: 대전광역시 주소정보위원회 위촉위원(2026년 10월 20일~2028년 10월 19일)
+    text: 대전광역시 주소정보위원회 위촉위원(2026년 10월 20일~2028년 10월 19일), 중소벤처기업부 「창업지원 3개년(2024~2026) 계획」 전문가 TF 위원(2023)
     href: cv.html#service
   - term: 학력
     text: 대전대학교 박사(융합컨설팅학, 2023), KAIST 석사(기술경영학, 2019), 성균관대학교 학사(문헌정보학, 2014)

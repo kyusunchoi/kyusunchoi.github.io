@@ -54,18 +54,18 @@ python scripts/make_cover.py "D:/자료/책표지.jpg" maestro-2026 --kind book
 
 표지 파일이 없으면 제목을 적은 표지가 자동으로 들어갑니다. 유튜브 썸네일은 `images/video/<영상 id>.webp` (640×360)에 넣습니다. 링크를 공유할 때 보이는 그림(`images/og.png`)은 `scripts/og.html` 에서 만들며, 다시 찍는 명령이 그 파일 안에 있습니다.
 
-## 새 글 쓰기
+## 색을 쓰는 규칙
 
-`posts/2026-08-어떤제목/index.qmd` 를 만들고 맨 위에 다음 내용을 적습니다. Notes 목록에는 자동으로 올라갑니다.
+바탕, 글자, 선은 모두 회색조입니다. 색은 세 연구 주제에만 쓰며, 한 색은 어느 페이지에서나 같은 주제를 뜻합니다. 주제를 정하지 않은 항목은 짙은 회색으로 표시됩니다.
 
-```yaml
----
-title: "제목"
-description: "한 줄 요약"
-date: 2026-08-15
-categories: [method, climate]
----
-```
+| 연구 주제 | `strand` 값 | 색 |
+|---|---|---|
+| 경력과 인적자본 | `careers` | 남색 `#24407c` |
+| 스케일업과 벤처금융 | `ventures` | 벽돌색 `#b2431f` |
+| 녹색·디지털 전환 | `transition` | 청록 `#0b706b` |
+| 그 밖의 연구 | `wider` | 짙은 회색 `#454545` |
+
+목록 파일의 항목은 `strand` 값에 따라 색이 정해집니다. 이력서(`cv.qmd`)의 연구비, 과제, 발표에는 `[2026–2028]{.when .careers}` 처럼 주제 이름을 붙이면 작은 색 막대가 생깁니다. 색을 바꿀 때는 `theme.scss` 맨 위의 값을 고칩니다. 링크 미리보기 그림(`scripts/og.html`)과 아이콘(`images/favicon.svg`)에는 같은 색이 따로 적혀 있으므로 함께 고칩니다.
 
 ## 미리 보기와 배포
 
@@ -93,8 +93,8 @@ git push
 | `scripts/finish.ts` | 렌더링 후에 `llms.txt` 와 `llms-full.txt` 를 만든다 |
 | `scripts/site.ts` | 두 스크립트가 함께 쓰는 함수 |
 | `_extensions/part` | `{{< part 이름 >}}` 자리에 만들어진 조각을 넣는다 |
-| `_includes` | 글꼴 주소와 표지 설명, 논문 고르기 기능 |
-| `references.bib` | 글에서 `@키` 로 인용할 때 쓰는 서지정보. 논문 목록과는 연결되어 있지 않다 |
+| `_includes` | 글꼴 주소와 표지 설명, 논문과 보고서를 주제별로 고르는 기능 |
+| `references.bib` | `.qmd` 본문에서 `@키` 로 인용할 때 쓰는 서지정보. 논문 목록과는 연결되어 있지 않다 |
 
 `_generated`, `_site`, `.quarto` 는 자동으로 만들어지는 폴더이므로 고치거나 커밋하지 않습니다.
 

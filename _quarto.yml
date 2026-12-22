@@ -3,7 +3,6 @@ project:
   output-dir: _site
   render:
     - "*.qmd"
-    - "posts/**/*.qmd"
   pre-render: scripts/build.ts     # data/*.yml -> _generated/*
   post-render: scripts/finish.ts   # llms.txt, llms-full.txt
   resources:
@@ -22,7 +21,7 @@ website:
     image: images/og.png
     image-width: 1200
     image-height: 630
-    image-alt: "Kyu-Sun Choi 최규선, Research Professor, Ajou University, with covers of articles, books and reports"
+    image-alt: "Kyu-Sun Choi 최규선, Research Professor, Ajou University. Careers and human capital, scale-up and venture finance, green and digital transition"
     site-name: "Kyu-Sun Choi 최규선"
   twitter-card:
     card-style: summary_large_image
@@ -46,8 +45,6 @@ website:
         text: Media
       - href: cv.qmd
         text: CV
-      - href: blog.qmd
-        text: Notes
       - text: "DE4CEV (KR)"
         href: https://24steps4cev.com
         target: _blank

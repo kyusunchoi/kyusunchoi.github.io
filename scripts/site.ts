@@ -59,9 +59,11 @@ export interface Report extends Base {
   series?: string;
   role?: string;
   role_ko?: string;
+  note?: string;
   link?: Link;
 }
 export interface Press {
+  strand?: StrandKey;
   date: unknown; outlet: string; outlet_ko?: string; title: string; gloss: string;
   detail?: string; url?: string; book?: string;
 }
@@ -93,8 +95,9 @@ export function load(root = "."): Data {
     if (!STRANDS.includes(w.strand)) throw new Error(`data: strand 값을 확인하세요 → ${w.id}: ${w.strand}`);
     seen.add(w.id);
   }
-  for (const p of d.media.coverage) {
+  for (const p of [...d.media.columns, ...d.media.coverage]) {
     if (p.book && !seen.has(p.book)) throw new Error(`media.yml: 없는 책 id 입니다 → ${p.book}`);
+    if (p.strand && !STRANDS.includes(p.strand)) throw new Error(`media.yml: strand 값을 확인하세요 → ${p.title}: ${p.strand}`);
   }
   return d;
 }
@@ -209,10 +212,10 @@ const pick = (w: Base) => ({ id: w.id, strand: w.strand, year: w.year, date: w.d
 
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 
-function workLink(w: Work, lang: Lang, large = false): string {
+function workLink(w: Work, lang: Lang): string {
   const title = lang === "ko" ? w.title : w.en;
   const label = `${title}. ${w.venue ? `${w.venue}, ` : ""}${w.year}`;
-  return `<a class="work work-${w.kind}" href="${w.page}#${w.id}" aria-label="${esc(label)}">${cover(w, w.tile ?? w.venue, { small: !large, eager: large })}<span class="cap" aria-hidden="true"><span class="cap-title">${mark(title)}</span> <span class="cap-venue">${mark(w.venue)}${w.venue ? ", " : ""}${w.year}</span></span></a>`;
+  return `<a class="work work-${w.kind}" href="${w.page}#${w.id}" aria-label="${esc(label)}">${cover(w, w.tile ?? w.venue, { small: true })}<span class="cap" aria-hidden="true"><span class="cap-title">${mark(title)}</span> <span class="cap-venue">${mark(w.venue)}${w.venue ? ", " : ""}${w.year}</span></span></a>`;
 }
 
 export function shelves(d: Data, lang: Lang): string {
@@ -263,8 +266,6 @@ export function hero(d: Data, lang: Lang): string {
   const method = lang === "ko"
     ? "국가 패널조사와 기업 공시자료를 바탕으로 구조방정식 모형과 퍼지셋 질적비교분석(fsQCA) 등을 써서 실증 연구합니다."
     : "The work is empirical and quantitative, built on national panel surveys, firm-level disclosure data, and configurational methods.";
-  // 사진 옆에는 가장 최근 책 두 권이 선다. 최신 책이 사진 바로 옆에 온다.
-  const newest = works(d).filter((w) => w.kind === "book").sort(byNewest).slice(0, 2).reverse();
   const links = [
     ...PROFILE_LINKS(p, lang),
     lang === "ko" ? { label: "영문 이력서(CV)", url: "cv.html" } : { label: "CV", url: "cv.html" },
@@ -275,14 +276,11 @@ export function hero(d: Data, lang: Lang): string {
 ${h1}
 <p class="hero-role">${esc(role)}</p>
 </div>
+<img class="portrait" src="${p.photo}" width="365" height="508" alt="${lang === "ko" ? "최규선 연구교수 사진" : "Portrait of Kyu-Sun Choi"}" fetchpriority="high">
 <div class="hero-text">
 <p class="hero-thesis">${thesis}</p>
 <p class="hero-method">${esc(method)}</p>
 <ul class="link-row">${links.map((l) => `<li><a href="${esc(l.url)}">${esc(l.label)}</a></li>`).join("")}</ul>
-</div>
-<div class="hero-shelf">
-${newest.map((w) => workLink(w, lang, true)).join("\n")}
-<img class="portrait" src="${p.photo}" width="365" height="508" alt="${lang === "ko" ? "최규선 연구교수 사진" : "Portrait of Kyu-Sun Choi"}" fetchpriority="high">
 </div>
 </header>`;
 }
@@ -307,9 +305,9 @@ export function featuredBook(d: Data, lang: Lang): string {
     : `<p>I translated and wrote the Korean edition of <cite>${esc(b.original)}</cite> by ${esc(by)} (${b.original_publisher}). ${b.publisher_en} published it on ${showDate(b.date, "en")} with support from the Asan Nanum Foundation.</p>
 <p>It is the core text of ${nb("A-DeepTech")} Venture Lab, the graduate deep-tech entrepreneurship course I teach at Ajou University. Worksheets and exercises for each of the 24 steps are on the companion site.</p>`;
   const [main, sub] = b.title.split(": ");
-  return `<section class="feature" aria-labelledby="feature-name">
+  return `<section class="feature band strand-${b.strand}" aria-labelledby="feature-name">
 <div class="feature-inner">
-<a class="feature-cover" href="books.html#${b.id}" aria-label="${esc(b.title)}">${cover(b, b.publisher ?? "")}</a>
+<a class="stand" href="books.html#${b.id}" aria-label="${esc(b.title)}">${cover(b, b.publisher ?? "")}</a>
 <div class="feature-text">
 <h2 id="feature-name" lang="ko">${esc(main)}</h2>
 <p class="feature-sub" lang="ko">${esc(sub ?? "")}</p>
@@ -328,13 +326,12 @@ const ROLE = {
 const where = (a: Article) =>
   `${a.volume ? ` ${a.volume}${a.issue ? `(${a.issue})` : ""}` : ""}${a.pages ? `${a.volume ? "," : ""} ${a.pages}` : ""}`;
 
-/** 요약이 붙은 논문. 첫 화면과 연구 쪽에서 쓴다. */
-export function findings(d: Data, choose: (a: Article) => boolean, lang: Lang = "en", level = 3): string {
-  const ko = lang === "ko";
+/** 요약이 붙은 논문. 연구 쪽에서는 이어서, 첫 화면에서는 연구 주제별로 묶어서 보여 준다. */
+export function findings(d: Data, choose: (a: Article) => boolean, lang: Lang = "en", byStrand = false): string {
+  const ko = lang === "ko", level = byStrand ? 4 : 3;
   const list = d.articles.filter((a) => (ko ? a.finding_ko : a.finding) && choose(a))
     .sort((a, b) => (a.selected ?? 99) - (b.selected ?? 99) || byNewest(a, b));
-  return `<div class="findings">
-${list.map((a) => {
+  const entry = (a: Article) => {
     const status = a.group === "press" ? (ko ? "게재 예정" : "in press") : a.year;
     const award = ko ? a.award_ko : a.award;
     return `<article class="finding strand-${a.strand}">
@@ -345,6 +342,15 @@ ${list.map((a) => {
 <p>${text((ko ? a.finding_ko : a.finding)!)}</p>${award ? `\n<p class="award">${text(award)}</p>` : ""}
 </div>
 </article>`;
+  };
+  if (!byStrand) return `<div class="findings">\n${list.map(entry).join("\n")}\n</div>`;
+  return `<div class="findings by-strand">
+${STRANDS.filter((k) => list.some((a) => a.strand === k)).map((k) => {
+    const s = d.profile.strands[k];
+    return `<section class="finding-group strand-${k}" aria-labelledby="found-${k}">
+<h3 class="sign" id="found-${k}">${esc(ko ? s.name_ko : s.name)}</h3>
+${list.filter((a) => a.strand === k).map(entry).join("\n")}
+</section>`;
   }).join("\n")}
 </div>`;
 }
@@ -412,9 +418,10 @@ const byYearLeadFirst = (a: Article, b: Article) =>
 export const articleList = (d: Data, choose: (a: Article) => boolean, level = 3) =>
   `<div class="entries">\n${d.articles.filter(choose).sort(byYearLeadFirst).map((a) => articleEntry(a, level)).join("\n")}\n</div>`;
 
-export function legend(d: Data): string {
+/** 연구 주제의 색을 알려 주는 표. filter 를 켜면 주제를 골라 볼 수 있다(_includes/site.html). */
+export function legend(d: Data, keys: StrandKey[], filter = false): string {
   const s = d.profile.strands;
-  return `<ul class="legend" aria-label="Research strands">${STRANDS.map((k) => `<li class="strand-${k}">${esc(s[k].name)}</li>`).join("")}</ul>`;
+  return `<ul class="legend${filter ? " legend-filter" : ""}" aria-label="Research strands">${STRANDS.filter((k) => keys.includes(k)).map((k) => `<li class="strand-${k}"><span class="sign">${esc(s[k].name)}</span></li>`).join("")}</ul>`;
 }
 
 // ---------------------------------------------------------------- 책 쪽
@@ -447,18 +454,18 @@ export const bookList = (d: Data) => `<div class="books">\n${d.books.map(bookEnt
 
 function reportEntry(r: Report, year = ""): string {
   const thumb = cover(r, r.issuer_en);
-  return `<article class="report strand-${r.strand}" id="${r.id}">${year}
+  return `<article class="report strand-${r.strand}" id="${r.id}" data-year="${r.year}">${year}
 ${r.link ? `<a class="stand" href="${esc(r.link.url)}" tabindex="-1" aria-hidden="true">${thumb}</a>` : `<span class="stand">${thumb}</span>`}
 <h3 lang="ko">${r.link ? `<a href="${esc(r.link.url)}">${text(r.title)}</a>` : text(r.title)}</h3>
 <p class="gloss" lang="en">${esc(r.gloss)}</p>
-<p class="venue"><span lang="ko">${esc(r.issuer)}</span>, ${esc(r.issuer_en)}${r.series ? `. ${mark(r.series)}` : ""}, ${iso(r.date) ? showDate(iso(r.date)!.slice(0, 7), "en") : r.year}${r.role ? `. ${esc(r.role)}` : ""}.</p>
+<p class="venue"><span lang="ko">${esc(r.issuer)}</span>, ${esc(r.issuer_en)}${r.series ? `. ${mark(r.series)}` : ""}, ${iso(r.date) ? showDate(iso(r.date)!.slice(0, 7), "en") : r.year}${r.role ? `. ${mark(r.role)}` : ""}.</p>${r.note ? `\n<p class="note">${esc(r.note)}</p>` : ""}
 ${r.link ? `<p class="links"><a href="${esc(r.link.url)}">${esc(r.link.label)}</a></p>` : ""}
 </article>`;
 }
 export function reportList(d: Data): string {
   let last = 0;
   const entries = [...d.reports].sort((a, b) => b.year - a.year).map((r) => {
-    const year = r.year === last ? "" : `\n<h2 class="report-year" id="y${r.year}">${r.year}</h2>`;
+    const year = r.year === last ? "" : `\n<h2 class="report-year" id="y${r.year}" data-year="${r.year}">${r.year}</h2>`;
     last = r.year;
     return reportEntry(r, year);
   });
@@ -469,10 +476,11 @@ export function reportList(d: Data): string {
 
 function pressEntry(p: Press, d: Data): string {
   const book = p.book ? d.books.find((b) => b.id === p.book) : undefined;
+  const strand = p.strand ?? book?.strand ?? "wider";
   const clip = book
     ? cover(book, "", { small: true })
     : `<span class="clip"><span class="clip-name"${langOf(p.outlet_ko ?? p.outlet)}>${esc(p.outlet_ko ?? p.outlet)}</span><span class="clip-title" lang="ko">${esc(p.title.replace(/^\[[^\]]*\]\s*(\(\d+\)\s*)?/, ""))}</span></span>`;
-  return `<article class="press">
+  return `<article class="press strand-${strand}">
 ${p.url ? `<a class="press-thumb" href="${esc(p.url)}" tabindex="-1" aria-hidden="true">${clip}</a>` : `<span class="press-thumb" aria-hidden="true">${clip}</span>`}
 <div>
 <h3 lang="ko">${p.url ? `<a href="${esc(p.url)}">${esc(p.title)}</a>` : esc(p.title)}</h3>
@@ -758,7 +766,7 @@ ${d.books.map((b) => `- ${b.title}${b.original ? ` [Korean edition of ${b.origin
 
 ## Public policy reports (${d.reports.length})
 
-${d.reports.map((r) => `- ${r.title} [${r.gloss}]. ${r.issuer} (${r.issuer_en})${r.series ? `, ${r.series}` : ""}, ${iso(r.date) ?? r.year}.${r.role ? ` ${r.role}.` : ""}${r.link ? ` ${r.link.url}` : ""}`).join("\n")}
+${d.reports.map((r) => `- ${r.title} [${r.gloss}]. ${r.issuer} (${r.issuer_en})${r.series ? `, ${r.series}` : ""}, ${iso(r.date) ?? r.year}.${r.role ? ` ${r.role}.` : ""}${r.note ? ` ${r.note}` : ""}${r.link ? ` ${r.link.url}` : ""}`).join("\n")}
 
 ## Op-eds and columns
 

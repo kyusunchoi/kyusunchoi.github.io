@@ -10,7 +10,7 @@ include-in-header:
 
 The line under each cover shows the research strand. Choose a strand to see only its articles.
 
-{{< part legend >}}
+{{< part legend-publications >}}
 
 ## Accepted for publication
 

@@ -13,6 +13,10 @@ include-in-header:
 
 ## Op-eds and columns
 
+The line under each thumbnail shows the research strand.
+
+{{< part legend-media >}}
+
 {{< part columns >}}
 
 ## Interviews and press coverage

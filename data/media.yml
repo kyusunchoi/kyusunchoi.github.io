@@ -1,24 +1,27 @@
 # 언론과 영상. 최신 항목을 위에 추가한다.
-# book  이 기사가 다루는 책의 id. 적으면 그 책의 표지가 썸네일로 들어간다.
+# strand  연구 주제(careers | ventures | transition). 썸네일 아래 선의 색이 된다. 없으면 회색이다.
+# book  이 기사가 다루는 책의 id. 적으면 그 책의 표지가 썸네일로 들어가고, 연구 주제도 그 책을 따른다.
 # 기사 사진은 언론사 저작물이고 다른 사람이 찍힌 경우가 많아 쓰지 않는다. 대신 매체 이름과 날짜로 만든 조각이 들어간다.
 
 columns:
-  - { date: 2024-12-29, outlet: TechM, outlet_ko: 테크M, title: "[탄소중립과 혁신III] (18) 2025년 을사년, ISSB 공시와 코리아 밸류업", gloss: "ISSB disclosure and the Korea value-up programme", url: "https://www.techm.kr/news/articleView.html?idxno=133973" }
-  - { date: 2024-11-20, outlet: TechM, outlet_ko: 테크M, title: "[탄소중립과 혁신III] (8) 기후테크 스타트업의 성패, 대학에 달려있다", gloss: "Whether climate-tech startups succeed depends on universities", url: "https://www.techm.kr/news/articleView.html?idxno=132532" }
-  - { date: 2024-05-14, outlet: KAIST Times, outlet_ko: 카이스트신문, title: "산업트렌드연구회 1편: 韓 모빌리티 스타트업 블리츠스케일링, 독일과 함께라면 가능하다", gloss: "Korean mobility startups can blitzscale together with Germany", url: "https://times.kaist.ac.kr/news/articleView.html?idxno=21734" }
-  - { date: 2023-03-20, outlet: TechM, outlet_ko: 테크M, title: "[탄소중립과 혁신II] (44) 제조강국 코리아의 생존전략 ‘대덕특구 녹색기술 사업화’", gloss: "Green technology commercialization at Daedeok as a survival strategy for Korean manufacturing", url: "https://www.techm.kr/news/articleView.html?idxno=108139" }
+  - { strand: transition, date: 2024-12-29, outlet: TechM, outlet_ko: 테크M, title: "[탄소중립과 혁신III] (18) 2025년 을사년, ISSB 공시와 코리아 밸류업", gloss: "ISSB disclosure and the Korea value-up programme", url: "https://www.techm.kr/news/articleView.html?idxno=133973" }
+  - { strand: ventures, date: 2024-11-20, outlet: TechM, outlet_ko: 테크M, title: "[탄소중립과 혁신III] (8) 기후테크 스타트업의 성패, 대학에 달려있다", gloss: "Whether climate-tech startups succeed depends on universities", url: "https://www.techm.kr/news/articleView.html?idxno=132532" }
+  - { strand: ventures, date: 2024-05-14, outlet: KAIST Times, outlet_ko: 카이스트신문, title: "산업트렌드연구회 1편: 韓 모빌리티 스타트업 블리츠스케일링, 독일과 함께라면 가능하다", gloss: "Korean mobility startups can blitzscale together with Germany", url: "https://times.kaist.ac.kr/news/articleView.html?idxno=21734" }
+  - { strand: transition, date: 2023-03-20, outlet: TechM, outlet_ko: 테크M, title: "[탄소중립과 혁신II] (44) 제조강국 코리아의 생존전략 ‘대덕특구 녹색기술 사업화’", gloss: "Green technology commercialization at Daedeok as a survival strategy for Korean manufacturing", url: "https://www.techm.kr/news/articleView.html?idxno=108139" }
   - { date: 2018-06, outlet: 포카스온, title: "보다 명료하게 본연의 나로 살아가는 방법", gloss: "Living more clearly as oneself", detail: "Joint newsletter of POSTECH, KAIST and SNU, June issue, pp. 184–185" }
-  - { date: 2018-04-03, outlet: Digital Times, outlet_ko: 디지털타임스, title: "[발언대] 글로벌 클라우드 영토 전쟁", gloss: "The global battle for cloud territory", url: "https://www.dt.co.kr/article/11158538" }
+  - { strand: transition, date: 2018-04-03, outlet: Digital Times, outlet_ko: 디지털타임스, title: "[발언대] 글로벌 클라우드 영토 전쟁", gloss: "The global battle for cloud territory", url: "https://www.dt.co.kr/article/11158538" }
+  - { strand: ventures, date: 2017-10-12, outlet: Digital Times, outlet_ko: 디지털타임스, title: "[발언대] 스타트 업, 사회적 책임으로 ‘업’하자", gloss: "Startups should scale up with social responsibility", url: "https://www.dt.co.kr/article/11122132" }
 
 coverage:
   - { date: 2026-10-15, outlet: NBN TV, title: "박영사, ‘스타트업 마에스트로: 기후·에너지 딥테크를 위한 24단계 플레이북’ 출간", gloss: "Pakyoungsa publishes the Korean edition of the MIT climate-venture playbook", book: maestro-2026, url: "https://www.nbntv.co.kr/news/articleView.html?idxno=4026037" }
   - { date: 2026-10-14, outlet: Startup Recipe, outlet_ko: 스타트업레시피, title: "[AI서머리] 기후·에너지 창업 24단계 ‘스타트업 마에스트로’ 출간", gloss: "Twenty-four steps to a climate and energy venture", book: maestro-2026, url: "https://startuprecipe.co.kr/archives/5837310" }
-  - { date: 2025-07-02, outlet: Apple Economy, outlet_ko: 애플경제, title: "스마트농업, 솔루션별 ‘최적화’ 기술이 중요", gloss: "Smart farming needs optimization solution by solution", url: "https://www.apple-economy.com/news/articleView.html?idxno=76600" }
+  - { date: 2026-01-05, outlet: TechM, outlet_ko: 테크M, title: "[책] 기후위기, 기회로 만들려면…한국이 준비할 전략 담은 ‘기후미래 코리아’", gloss: "Turning the climate crisis into opportunity: The strategies in Climate Futures Korea", book: climate-future-2025, url: "https://www.techm.kr/news/articleView.html?idxno=148280" }
+  - { strand: transition, date: 2025-07-02, outlet: Apple Economy, outlet_ko: 애플경제, title: "스마트농업, 솔루션별 ‘최적화’ 기술이 중요", gloss: "Smart farming needs optimization solution by solution", url: "https://www.apple-economy.com/news/articleView.html?idxno=76600" }
   - { date: 2024-12-16, outlet: TechM, outlet_ko: 테크M, title: "대한민국 기후테크 전문가들의 통찰…‘기후테크 코리아’", gloss: "Insights from Korea’s climate-tech experts", book: climatetech-2024, url: "https://www.techm.kr/news/articleView.html?idxno=133577" }
   - { date: 2024-06-13, outlet: TechM, outlet_ko: 테크M, title: "[기후테크솔루션] ③민관협력 통한 기후테크 스타트업 육성으로 글로벌 문 열자", gloss: "Opening global markets to climate-tech startups through public-private cooperation", book: climate-solutions-2024, url: "https://www.techm.kr/news/articleView.html?idxno=126028" }
-  - { date: 2023-12-07, outlet: Herald Economy, outlet_ko: 헤럴드경제, title: "과학자 자발적 학습모임 ‘러닝랩’…융합연구 꽃 피웠다", gloss: "Scientists’ voluntary Learning Labs bring convergent research into bloom", url: "https://biz.heraldcorp.com/article/3276098" }
-  - { date: 2023-11-29, outlet: HelloDD, outlet_ko: 헬로디디, title: "국내 딥사이언스 기업, 유럽진출 환경 좋아진다", gloss: "Better conditions for Korean deep-science firms entering Europe", url: "https://www.hellodd.com/news/articleView.html?idxno=102623" }
-  - { date: 2021-07-29, outlet: HelloDD, outlet_ko: 헬로디디, title: "“포스코-포스텍 벤처 야망 자극” 대덕사람들 포항 탐방기", gloss: "Daedeok visits Pohang’s POSCO–POSTECH venture scene", url: "https://www.hellodd.com/news/articleView.html?idxno=93729" }
+  - { strand: careers, date: 2023-12-07, outlet: Herald Economy, outlet_ko: 헤럴드경제, title: "과학자 자발적 학습모임 ‘러닝랩’…융합연구 꽃 피웠다", gloss: "Scientists’ voluntary Learning Labs bring convergent research into bloom", url: "https://biz.heraldcorp.com/article/3276098" }
+  - { strand: ventures, date: 2023-11-29, outlet: HelloDD, outlet_ko: 헬로디디, title: "국내 딥사이언스 기업, 유럽진출 환경 좋아진다", gloss: "Better conditions for Korean deep-science firms entering Europe", url: "https://www.hellodd.com/news/articleView.html?idxno=102623" }
+  - { strand: ventures, date: 2021-07-29, outlet: HelloDD, outlet_ko: 헬로디디, title: "“포스코-포스텍 벤처 야망 자극” 대덕사람들 포항 탐방기", gloss: "Daedeok visits Pohang’s POSCO–POSTECH venture scene", url: "https://www.hellodd.com/news/articleView.html?idxno=93729" }
   - { date: 2020-08-14, outlet: Maeil Business Newspaper, outlet_ko: 매일경제, title: "한국산업 어디로 가야 하나, “한국산업의 혁신전략” 출간", gloss: "Where should Korean industry go? A new book on innovation strategy", book: industry-2020, url: "https://www.mk.co.kr/news/culture/view/2020/08/839804/" }
 
 videos:

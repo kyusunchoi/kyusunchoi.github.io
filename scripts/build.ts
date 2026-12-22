@@ -4,7 +4,7 @@
 import { ensureDirSync } from "stdlib/fs";
 import {
   articleList, bookList, facts, featuredBook, findings, hero, jsonLd, legend, load, path,
-  pressList, publicationTally, reportList, shelfIntro, shelves, videos,
+  pressList, publicationTally, reportList, shelfIntro, shelves, type StrandKey, videos,
 } from "./site.ts";
 
 const OUT = "_generated";
@@ -23,12 +23,12 @@ const d = load();
 
 for (const lang of ["en", "ko"] as const) {
   block(`hero-${lang}`, hero(d, lang));
-  block(`shelves-${lang}`, `<section class="shelves" aria-labelledby="work">\n${shelfIntro(d, lang)}\n${shelves(d, lang)}\n</section>`);
+  block(`shelves-${lang}`, `<section class="shelves band" aria-labelledby="work">\n${shelfIntro(d, lang)}\n${shelves(d, lang)}\n</section>`);
   block(`book-${lang}`, featuredBook(d, lang));
   block(`path-${lang}`, path(d, lang));
   block(`facts-${lang}`, facts(d, lang));
   block(`videos-${lang}`, videos(d, lang));
-  block(`findings-home-${lang}`, findings(d, (a) => a.selected !== undefined, lang));
+  block(`findings-home-${lang}`, findings(d, (a) => a.selected !== undefined, lang, true));
 }
 
 for (const s of ["careers", "ventures", "transition", "wider"] as const) {
@@ -36,7 +36,12 @@ for (const s of ["careers", "ventures", "transition", "wider"] as const) {
 }
 
 write("publication-tally.md", publicationTally(d) + "\n");
-block("legend", legend(d));
+const used = (list: { strand?: StrandKey }[]) => [...new Set(list.map((w) => w.strand))].filter((k) => k !== undefined);
+block("legend-publications", legend(d, used(d.articles), true));
+block("legend-reports", legend(d, used(d.reports), true));
+block("legend-books", legend(d, used(d.books)));
+block("legend-media", legend(d, used([...d.media.columns, ...d.media.coverage])));
+block("legend-cv", legend(d, ["careers", "ventures", "transition"]));
 block("articles-press", articleList(d, (a) => a.group === "press"));
 block("articles-ssci", articleList(d, (a) => a.group === "ssci"));
 const years = [...new Set(d.articles.filter((a) => a.group === "kci").map((a) => a.year))].sort((a, b) => b - a);

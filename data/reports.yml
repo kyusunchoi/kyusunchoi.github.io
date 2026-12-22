@@ -1,6 +1,7 @@
 # 공개 정책보고서. 최신 보고서를 위에 추가한다. 비공개·배포 제한 보고서는 적지 않는다.
 # gloss  영어로 읽는 사람을 위한 제목 풀이(공식 영문 제목이 아님)
 # link   원문이나 공식 안내 주소. 없으면 생략한다.
+# note   보고서의 의의 등 덧붙일 한 문장(영문). 없으면 생략한다.
 
 - id: krict-2026
   strand: wider
@@ -179,6 +180,32 @@
   role_ko: 제1저자
   link: { label: "Full report (download)", label_ko: "원문 내려받기", url: "https://distep.re.kr/publication/file_down/id/998" }
 
+- id: distep-traits-2022
+  strand: ventures
+  year: 2022
+  date: 2022-12
+  title: "대전시 고성장기업 7대 특징"
+  gloss: "Seven traits of Daejeon’s high-growth firms"
+  issuer: 대전과학산업진흥원
+  issuer_en: Daejeon Institute of Science & Technology for Enterprise & People (DISTEP)
+  series: 통계브리프 제2022-3호
+  role: Co-author, with 강회일
+  role_ko: 공동 집필(강회일)
+  link: { label: "Full report", label_ko: "원문", url: "https://distep.re.kr/statistics/view/id/444" }
+
+- id: distep-cities-2022
+  strand: transition
+  year: 2022
+  date: 2022-12
+  title: "기후변화 대응 글로벌 도시전략: 대전 그린빌딩 중심"
+  gloss: "How global cities respond to climate change, and what green building could do for Daejeon"
+  issuer: 대전과학산업진흥원
+  issuer_en: Daejeon Institute of Science & Technology for Enterprise & People (DISTEP)
+  series: ISSUE PAPER 2022-02
+  role: Sole author
+  role_ko: 단독 집필
+  link: { label: "Full report", label_ko: "원문", url: "https://distep.re.kr/issue_paper/view/id/434" }
+
 - id: stepi-2022
   strand: ventures
   year: 2022
@@ -191,6 +218,33 @@
   role: Co-author
   role_ko: 공동 집필
   link: { label: "Full report (download)", label_ko: "원문 내려받기", url: "https://distep.re.kr/publication/file_down/id/999" }
+
+- id: distep-scoreboard-2022
+  strand: ventures
+  year: 2022
+  date: 2022-01
+  title: "대전 R&D 500대 기업 스코어보드"
+  gloss: "The Daejeon R&D scoreboard: Top 500 firms"
+  issuer: 대전과학산업진흥원
+  issuer_en: Daejeon Institute of Science & Technology for Enterprise & People (DISTEP)
+  series: 통계브리프 제2022-1호
+  role: Author
+  role_ko: 집필
+  note: "The report calls it the first R&D scoreboard in Korea built from a regional perspective."
+  link: { label: "Full report", label_ko: "원문", url: "https://distep.re.kr/statistics/view/id/397" }
+
+- id: distep-stats-2022
+  strand: ventures
+  year: 2022
+  date: 2022-01
+  title: "대전지역 기업 통계 보고서"
+  gloss: "Business statistics for the Daejeon region"
+  issuer: 대전과학산업진흥원
+  issuer_en: Daejeon Institute of Science & Technology for Enterprise & People (DISTEP)
+  series: 통계브리프 제2022-2호
+  role: Sole author
+  role_ko: 단독 집필
+  link: { label: "Full report", label_ko: "원문", url: "https://distep.re.kr/statistics/view/id/398" }
 
 - id: distep-commercial-2022
   strand: ventures

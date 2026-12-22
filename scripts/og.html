@@ -1,35 +1,26 @@
 <!doctype html>
-<!-- 링크 미리보기 이미지(images/og.png, 1200×630)의 원본. 표지를 바꾸면 저장소 폴더에서 다음과 같이 다시 찍는다.
+<!-- 링크 미리보기 이미지(images/og.png, 1200×630)의 원본. 내용을 바꾸면 저장소 폴더에서 다음과 같이 다시 찍는다.
      chrome --headless=new --hide-scrollbars --window-size=1200,630 --virtual-time-budget=6000 --screenshot=images/og.png scripts/og.html -->
 <meta charset="utf-8">
 <title>Kyu-Sun Choi 최규선</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;600&family=IBM+Plex+Sans+KR:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@600&family=IBM+Plex+Sans:wght@400&display=block">
 <style>
   * { box-sizing: border-box; margin: 0; }
-  body { position: relative; width: 1200px; height: 630px; overflow: hidden; background: #e9f3ed; color: #173f35; font-family: "IBM Plex Sans", "IBM Plex Sans KR", sans-serif; }
-  .text { position: absolute; left: 64px; top: 54px; }
-  h1 { font: 600 74px/1.1 "Hahmlet", serif; letter-spacing: -0.03em; }
-  .role { margin-top: 14px; font-size: 25px; color: #20332d; }
-  ul { padding: 0; margin-top: 28px; list-style: none; font: 500 27px/1 "Hahmlet", serif; letter-spacing: -0.01em; }
-  li { width: max-content; margin-top: 17px; padding-bottom: 7px; border-bottom: 5px solid; }
-  li span { color: #173f35; }
-  .shelf { position: absolute; left: 0; right: 0; bottom: 62px; height: 12px; background: #173f35; }
-  .row { position: absolute; right: 64px; bottom: 74px; display: flex; align-items: flex-end; gap: 12px; }
-  .row img { display: block; background: #fff; box-shadow: 0 0 0 1px rgba(23, 63, 53, .14), 3px 0 8px -3px rgba(23, 63, 53, .4); }
+  body { position: relative; width: 1200px; height: 630px; overflow: hidden; background: #eeeeee; color: #1a1a1a; font-family: "IBM Plex Sans", sans-serif; }
+  .text { position: absolute; left: 61px; top: 61px; height: 508px; }
+  h1 { margin-top: -14px; font: 600 88px/1.1 "Hahmlet", serif; letter-spacing: -0.03em; }
+  .role { margin-top: 16px; font-size: 29px; line-height: 1.2; }
+  ul { position: absolute; left: 0; bottom: 0; padding: 0; list-style: none; font: 600 27px/1.3 "Hahmlet", serif; letter-spacing: -0.01em; color: #fff; }
+  li { width: max-content; margin-top: 8px; padding: 9px 20px 11px; }
+  img { position: absolute; right: 61px; top: 61px; width: 365px; height: 508px; }
 </style>
 <div class="text">
-  <h1>Kyu-Sun Choi 최규선</h1>
+  <h1>Kyu-Sun Choi<br>최규선</h1>
   <p class="role">Research Professor, Ajou University</p>
   <ul>
-    <li style="border-color:#5e3a8c"><span>Careers and human capital</span></li>
-    <li style="border-color:#d9501e"><span>Scale-up and venture finance</span></li>
-    <li style="border-color:#0b7f78"><span>Green and digital transition</span></li>
+    <li style="background:#24407c">Careers and human capital</li>
+    <li style="background:#b2431f">Scale-up and venture finance</li>
+    <li style="background:#0b706b">Green and digital transition</li>
   </ul>
 </div>
-<div class="shelf"></div>
-<div class="row">
-  <img src="../images/covers/krict-2026.webp" height="164" alt="">
-  <img src="../images/covers/climatetech-2024.webp" height="198" alt="">
-  <img src="../images/covers/maestro-2026.webp" height="262" alt="">
-  <img src="../images/profile.png" height="342" alt="">
-</div>
+<img src="../images/profile.png" alt="">
