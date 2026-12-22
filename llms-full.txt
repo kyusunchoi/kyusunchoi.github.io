@@ -190,7 +190,7 @@ reader to infer.
 - 2024-11-20, TechM: [탄소중립과 혁신III] (8) 기후테크 스타트업의 성패, 대학에 달려있다 [Whether climate-tech startups succeed depends on universities] https://www.techm.kr/news/articleView.html?idxno=132532
 - 2024-05-14, KAIST Times: 산업트렌드연구회 1편: 韓 모빌리티 스타트업 블리츠스케일링, 독일과 함께라면 가능하다 [Korean mobility startups can blitzscale together with Germany] https://times.kaist.ac.kr/news/articleView.html?idxno=21734
 - 2023-03-20, TechM: [탄소중립과 혁신II] (44) 제조강국 코리아의 생존전략 ‘대덕특구 녹색기술 사업화’ [Green technology commercialization at Daedeok as a survival strategy for Korean manufacturing] https://www.techm.kr/news/articleView.html?idxno=108139
-- 2018-06, 포카스온: 보다 명료하게 본연의 나로 살아가는 방법 [Living more clearly as oneself]
+- 2018-06, 포카스온: 보다 명료하게 본연의 나로 살아가는 방법 [Living more clearly as oneself]. Joint newsletter of POSTECH, KAIST and SNU, June issue, pp. 184–185.
 - 2018-04-03, Digital Times: [발언대] 글로벌 클라우드 영토 전쟁 [The global battle for cloud territory] https://www.dt.co.kr/article/11158538
 - 2017-10-12, Digital Times: [발언대] 스타트 업, 사회적 책임으로 ‘업’하자 [Startups should scale up with social responsibility] https://www.dt.co.kr/article/11122132
 
@@ -204,6 +204,8 @@ reader to infer.
 - 2024-06-13, TechM: [기후테크솔루션] ③민관협력 통한 기후테크 스타트업 육성으로 글로벌 문 열자 [Opening global markets to climate-tech startups through public-private cooperation] https://www.techm.kr/news/articleView.html?idxno=126028
 - 2023-12-07, Herald Economy: 과학자 자발적 학습모임 ‘러닝랩’…융합연구 꽃 피웠다 [Scientists’ voluntary Learning Labs bring convergent research into bloom] https://biz.heraldcorp.com/article/3276098
 - 2023-11-29, HelloDD: 국내 딥사이언스 기업, 유럽진출 환경 좋아진다 [Better conditions for Korean deep-science firms entering Europe] https://www.hellodd.com/news/articleView.html?idxno=102623
+- 2021-12-16, ETNews: 과기정통부, NTIS 성과 공유…지능형 서비스 강화 [Science ministry shares NTIS results and plans smarter services]. Reports the top prize for Choi’s team in the NTIS Data Utilization Competition, which carries the Minister’s Award. https://www.etnews.com/20211216000083
+- 2021-09-15, NTIS Blog: [경진대회] 2021 NTIS 정보활용 경진대회 최우수상 소개 [Meet the top-prize team of the 2021 NTIS Data Utilization Competition]. Interview with Choi’s team, which won the Minister’s Award for a service matching regional firms with hydrogen research partners. https://blog.naver.com/ntislove/222506188652
 - 2021-07-29, HelloDD: “포스코-포스텍 벤처 야망 자극” 대덕사람들 포항 탐방기 [Daedeok visits Pohang’s POSCO–POSTECH venture scene] https://www.hellodd.com/news/articleView.html?idxno=93729
 - 2020-08-14, Maeil Business Newspaper: 한국산업 어디로 가야 하나, “한국산업의 혁신전략” 출간 [Where should Korean industry go? A new book on innovation strategy] https://www.mk.co.kr/news/culture/view/2020/08/839804/
 

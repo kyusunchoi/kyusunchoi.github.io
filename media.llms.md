@@ -166,6 +166,22 @@ Better conditions for Korean deep-science firms entering Europe
 
 HelloDD (헬로디디), 29 November 2023
 
+[전자신문과기정통부, NTIS 성과 공유…지능형 서비스 강화](https://www.etnews.com/20211216000083)
+
+### [과기정통부, NTIS 성과 공유…지능형 서비스 강화](https://www.etnews.com/20211216000083)
+
+Science ministry shares NTIS results and plans smarter services
+
+ETNews (전자신문), 16 December 2021. Reports the top prize for Choi’s team in the NTIS Data Utilization Competition, which carries the Minister’s Award
+
+[NTIS 공식 블로그2021 NTIS 정보활용 경진대회 최우수상 소개](https://blog.naver.com/ntislove/222506188652)
+
+### [\[경진대회\] 2021 NTIS 정보활용 경진대회 최우수상 소개](https://blog.naver.com/ntislove/222506188652)
+
+Meet the top-prize team of the 2021 NTIS Data Utilization Competition
+
+NTIS Blog (NTIS 공식 블로그), 15 September 2021. Interview with Choi’s team, which won the Minister’s Award for a service matching regional firms with hydrogen research partners
+
 [헬로디디“포스코-포스텍 벤처 야망 자극” 대덕사람들 포항 탐방기](https://www.hellodd.com/news/articleView.html?idxno=93729)
 
 ### [“포스코-포스텍 벤처 야망 자극” 대덕사람들 포항 탐방기](https://www.hellodd.com/news/articleView.html?idxno=93729)
