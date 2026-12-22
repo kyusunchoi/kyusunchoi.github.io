@@ -11,37 +11,59 @@ The work is empirical and quantitative, built on national panel surveys, firm-le
 - [Email](mailto:cascade@ajou.ac.kr)
 - [Google Scholar](https://scholar.google.com/citations?user=VaS3VtMAAAAJ&hl=en)
 - [ORCID](https://orcid.org/0000-0001-7960-6547)
-- [GitHub](https://github.com/kyusunchoi)
 - [CV](cv.llms.md)
 
 ## At a glance
 
-[Position](cv.llms.md#positions)  
-Research Professor, Graduate School Innovation Center, since November 2026; at Ajou University since November 2024
+- [Careers and human capital](#careers)
+- [Scale-up and venture finance](#ventures)
+- [Green and digital transition](#transition)
+- [Wider policy and information research](#wider)
 
 [Peer-reviewed articles](publications.llms.md)  
-30 published, 23 of them as first or corresponding author; three in SSCI journals; one more accepted
+30
 
-[Paper awards](cv.llms.md#awards)  
-Best Paper Award, Korean Society of Business Venturing (2025); conference paper awards from the Korean Association of Human Resource Development (2025) and the Korea Society of Innovation (2024)
-
-[Research grants](cv.llms.md#grants)  
-Principal investigator, National Research Foundation of Korea Early-Career Researcher Program in the humanities and social sciences, 2026–2028
+23 as first or corresponding author; three in SSCI journals; one more accepted
 
 [Policy reports](reports.llms.md)  
-24 public reports for national and regional institutions, including IITP, KISTEP, KIRD, KRICT, STEPI and DISTEP
+24
+
+For national and regional institutions, including IITP, KISTEP, KIRD, KRICT, STEPI and DISTEP
 
 [Books](books.llms.md)  
-A total of eight: translator of the Korean edition of Disciplined Entrepreneurship for Climate and Energy Ventures, and contributor to seven other volumes, three of them selected as outstanding academic books by the National Academy of Sciences or Sejong Books
+8
 
-[Teaching](cv.llms.md#teaching)  
-A-DeepTech Venture Lab, the graduate deep-tech entrepreneurship course at Ajou University, and 100 mentoring sessions for student and faculty pre-founders
+Translator of Disciplined Entrepreneurship for Climate and Energy Ventures into Korean; contributor to seven others, three selected as outstanding academic books (National Academy of Sciences, Sejong Books)
 
-[Public service](cv.llms.md#service)  
-Appointed member, Address Information Committee (주소정보위원회), Daejeon Metropolitan Government, 20 October 2026 to 19 October 2028; expert task force for the national Startup Support Plan 2024–2026 (Ministry of SMEs and Startups, 2023)
+Position  
+[Research Professor](cv.llms.md#positions)
 
-[Review work](cv.llms.md#service)  
-Reviewer of more than 40 manuscripts for Korean journals, including 기술혁신학회지 and 벤처창업연구
+Graduate School Innovation Center, since November 2026; at Ajou University since November 2024
+
+Paper awards  
+[Best Paper Award (2025)](cv.llms.md#awards)
+
+Korean Society of Business Venturing; conference paper awards from the Korean Association of Human Resource Development (2025) and the Korea Society of Innovation (2024)
+
+Research grants  
+[Principal investigator](cv.llms.md#grants)
+
+National Research Foundation of Korea Early-Career Researcher Program in the humanities and social sciences, 2026–2028
+
+Teaching  
+[A-DeepTech Venture Lab](cv.llms.md#teaching)
+
+The graduate deep-tech entrepreneurship course at Ajou University, and 100 mentoring sessions for student and faculty pre-founders
+
+Public service  
+[Appointed committee member](cv.llms.md#service)
+
+Address Information Committee (주소정보위원회), Daejeon Metropolitan Government, 20 October 2026 to 19 October 2028; expert task force for the national Startup Support Plan 2024–2026 (Ministry of SMEs and Startups, 2023)
+
+Review work  
+[More than 40 manuscripts](cv.llms.md#service)
+
+Reviewed for Korean journals, including 기술혁신학회지 and 벤처창업연구
 
 ## The work, shelved by research strand
 

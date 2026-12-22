@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-23dc428ea9a027c8259a324e7d74404f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-5aa64931dbfd8a74ff7b4d04491743d1.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -391,6 +391,16 @@ ul.task-list li input[type="checkbox"] {
   };
   document.addEventListener("pointerover", fit);
   document.addEventListener("focusin", fit);
+
+  // At a glance: set the spines on their shelves once, when they come into view.
+  const arrive = new IntersectionObserver((list) => list.forEach(({ isIntersecting, target }) => {
+    if (!isIntersecting) return;
+    // On a tall window they are in view at once, so let the lines in the opening sentence go first.
+    target.style.setProperty("--wait", `${Math.max(0, Math.round(900 - performance.now()))}ms`);
+    target.classList.add("seen");
+    arrive.unobserve(target);
+  }), { threshold: 0.9, rootMargin: "0px 0px -6% 0px" });
+  document.querySelectorAll(".spines").forEach((e) => arrive.observe(e));
 
   // Publications and reports: show one research strand at a time.
   const legend = document.querySelector(".legend-filter");
