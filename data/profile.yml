@@ -116,7 +116,7 @@ awards:
 # 첫 화면의 핵심 사실. {articles} 같은 자리는 자동으로 센 값으로 바뀐다.
 facts:
   - term: Position
-    text: Research Professor, Graduate School Innovation Center, Ajou University, since November 2026
+    text: Research Professor, Graduate School Innovation Center, since November 2026; at Ajou University since November 2024
     href: cv.html#positions
   - term: Peer-reviewed articles
     text: "{articles} published, {lead} of them as first or corresponding author; {ssci} in SSCI journals; {press} more accepted"
@@ -131,21 +131,21 @@ facts:
     text: "{reports} public reports for national and regional institutions, including IITP, KISTEP, KIRD, KRICT, STEPI and DISTEP"
     href: reports.html
   - term: Books
-    text: "A total of {books}, including the Korean edition of Disciplined Entrepreneurship for Climate and Energy Ventures; three were selected as outstanding academic books by the National Academy of Sciences or Sejong Books"
+    text: "A total of {books}: translator of the Korean edition of Disciplined Entrepreneurship for Climate and Energy Ventures, and contributor to {contributed} other volumes, {honoured} of them selected as outstanding academic books by the National Academy of Sciences or Sejong Books"
     href: books.html
   - term: Teaching
-    text: A-DeepTech Venture Lab, the graduate deep-tech entrepreneurship course at Ajou University, and mentoring for student and faculty founders
+    text: A-DeepTech Venture Lab, the graduate deep-tech entrepreneurship course at Ajou University, and 100 mentoring sessions for student and faculty pre-founders
     href: cv.html#teaching
   - term: Public service
     text: Appointed member, Address Information Committee (주소정보위원회), Daejeon Metropolitan Government, 20 October 2026 to 19 October 2028
     href: cv.html#service
   - term: Review work
-    text: Reviewer of more than 30 manuscripts for Korean innovation and management journals
+    text: Reviewer of more than 30 manuscripts for six Korean journals, including 기술혁신학회지 and 벤처창업연구
     href: cv.html#service
 
 facts_ko:
   - term: 현직
-    text: 아주대학교 대학원혁신센터 연구교수(2026년 11월부터)
+    text: 아주대학교 대학원혁신센터 연구교수(2026년 11월부터). 아주대학교에는 2024년 11월부터 재직
   - term: 학술논문
     text: "게재 {articles}편 가운데 제1저자·교신저자 {lead}편, SSCI {ssci}편, 게재 예정 {press}편"
     href: publications.html
@@ -159,10 +159,10 @@ facts_ko:
     text: "공개 보고서 {reports}편. 정보통신기획평가원, 한국과학기술기획평가원, 국가과학기술인력개발원, 한국화학연구원, 과학기술정책연구원, 대전과학산업진흥원 등"
     href: reports.html
   - term: 저서와 역서
-    text: "{books}권. 대한민국학술원 우수학술도서 1권과 세종학술도서 2권 포함"
+    text: "{books}권. 『스타트업 마에스트로』를 옮기고 썼으며, 함께 쓴 책 {contributed}권 가운데 1권은 대한민국학술원 우수학술도서, 2권은 세종학술도서로 선정"
     href: books.html
   - term: 교육
-    text: 아주대학교 대학원 딥테크 창업 교과목(A-DeepTech Venture Lab) 담당, 학생·교원 예비창업자 멘토링
+    text: 아주대학교 대학원 딥테크 창업 교과목(A-DeepTech Venture Lab) 담당, 학생·교원 예비창업자 멘토링 100회
     href: cv.html#teaching
   - term: 공공 활동
     text: 대전광역시 주소정보위원회 위촉위원(2026년 10월 20일~2028년 10월 19일)

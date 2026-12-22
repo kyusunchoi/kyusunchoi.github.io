@@ -108,6 +108,8 @@ export function counts(d: Data) {
     ssci: published.filter((a) => a.group === "ssci").length,
     lead: published.filter((a) => a.role !== "coauthor").length,
     books: d.books.length,
+    contributed: d.books.filter((b) => b.role !== "translator").length,
+    honoured: d.books.filter((b) => b.award).length,
     reports: d.reports.length,
   };
 }
@@ -302,7 +304,7 @@ export function featuredBook(d: Data, lang: Lang): string {
   const text = lang === "ko"
     ? `<p>${esc(by)}의 <cite lang="en">${esc(b.original)}</cite>(${b.original_publisher})를 옮기고 쓴 한국어판입니다. ${showDate(b.date, "ko")} ${b.publisher}에서 펴냈고, 아산나눔재단이 후원했습니다.</p>
 <p>아주대학교 대학원의 딥테크 창업 교과목 <span lang="en">${nb("A-DeepTech")} Venture Lab</span>이 이 책을 교재로 씁니다. 24단계를 직접 따라 해 볼 수 있는 실습 자료는 별도 사이트에 있습니다.</p>`
-    : `<p>The Korean edition of <cite>${esc(b.original)}</cite> by ${esc(by)} (${b.original_publisher}), published by ${b.publisher_en} on ${showDate(b.date, "en")} with support from the Asan Nanum Foundation.</p>
+    : `<p>I translated and wrote the Korean edition of <cite>${esc(b.original)}</cite> by ${esc(by)} (${b.original_publisher}). ${b.publisher_en} published it on ${showDate(b.date, "en")} with support from the Asan Nanum Foundation.</p>
 <p>It is the core text of ${nb("A-DeepTech")} Venture Lab, the graduate deep-tech entrepreneurship course I teach at Ajou University. Worksheets and exercises for each of the 24 steps are on the companion site.</p>`;
   const [main, sub] = b.title.split(": ");
   return `<section class="feature" aria-labelledby="feature-name">
@@ -672,7 +674,7 @@ function llmsHead(d: Data): string {
 
 ${p.disambiguation}
 
-Counts below are computed from the records on this site. Last built ${new Date().toISOString().slice(0, 10)}.
+Counts below are computed from the records on this site; the author role of every article is given in the publications file. Last built ${new Date().toISOString().slice(0, 10)}.
 
 ## Key facts
 
@@ -680,6 +682,8 @@ ${// deno-lint-ignore no-explicit-any
     (p.facts as any[]).map((f) => `- ${f.term}: ${fill(f.text, d)}`).join("\n")}
 - Education: ${// deno-lint-ignore no-explicit-any
     p.education.map((e: any) => `${e.degree} in ${e.field}, ${e.org}, ${e.year}`).join("; ")}
+- Career: ${// deno-lint-ignore no-explicit-any
+    p.path.map((s: any) => `${s.from}–${s.to} ${s.org}${s.short !== s.org.split(" ")[0] ? ` (${s.short})` : ""}, ${s.did.replace(/^[A-Z](?=[a-z])/, (c: string) => c.toLowerCase())}`).join("; ")}
 - Expertise: ${p.knows_about.join(", ")}
 - Languages: Korean, English
 
@@ -701,6 +705,14 @@ export function llmsTxt(d: Data): string {
 ## Selected findings
 
 ${d.articles.filter((a) => a.selected).sort((a, b) => a.selected! - b.selected!).map((a) => `- [${a.title_en ?? a.title}](${a.doi ? `https://doi.org/${a.doi}` : `${u}/publications.html#${a.id}`}) (${a.journal}, ${a.year}): ${a.finding}${a.award ? ` ${a.award}.` : ""}`).join("\n")}
+
+## Awards
+
+${p.awards.map((a: string) => `- ${a}`).join("\n")}
+
+## Books
+
+${d.books.map((b) => `- ${b.title}${b.original ? `. Korean edition of ${b.original} (${b.original_publisher})` : b.gloss ? ` [${b.gloss}]` : ""}. ${b.publisher_en ? `${b.publisher_en}, ` : ""}${b.year}. ${b.contribution}${/[.]$/.test(b.contribution) ? "" : "."}${b.award ? ` ${b.award}.` : ""}`).join("\n")}
 
 ## Pages
 
