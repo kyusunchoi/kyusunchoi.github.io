@@ -38,6 +38,12 @@ KIRD, 12 February 2023
 
 ## Op-eds and columns
 
+The line under each thumbnail shows the research strand.
+
+- Careers and human capital
+- Scale-up and venture finance
+- Green and digital transition
+
 [테크M2025년 을사년, ISSB 공시와 코리아 밸류업](https://www.techm.kr/news/articleView.html?idxno=133973)
 
 ### [\[탄소중립과 혁신III\] (18) 2025년 을사년, ISSB 공시와 코리아 밸류업](https://www.techm.kr/news/articleView.html?idxno=133973)
@@ -86,6 +92,14 @@ The global battle for cloud territory
 
 Digital Times (디지털타임스), 3 April 2018
 
+[디지털타임스스타트 업, 사회적 책임으로 ‘업’하자](https://www.dt.co.kr/article/11122132)
+
+### [\[발언대\] 스타트 업, 사회적 책임으로 ‘업’하자](https://www.dt.co.kr/article/11122132)
+
+Startups should scale up with social responsibility
+
+Digital Times (디지털타임스), 12 October 2017
+
 ## Interviews and press coverage
 
 [![](images/covers/sm/maestro-2026.webp)](https://www.nbntv.co.kr/news/articleView.html?idxno=4026037)
@@ -103,6 +117,14 @@ NBN TV, 15 October 2026
 Twenty-four steps to a climate and energy venture
 
 Startup Recipe (스타트업레시피), 14 October 2026
+
+[![](images/covers/sm/climate-future-2025.webp)](https://www.techm.kr/news/articleView.html?idxno=148280)
+
+### [\[책\] 기후위기, 기회로 만들려면…한국이 준비할 전략 담은 ‘기후미래 코리아’](https://www.techm.kr/news/articleView.html?idxno=148280)
+
+Turning the climate crisis into opportunity: The strategies in Climate Futures Korea
+
+TechM (테크M), 5 January 2026
 
 [애플경제스마트농업, 솔루션별 ‘최적화’ 기술이 중요](https://www.apple-economy.com/news/articleView.html?idxno=76600)
 

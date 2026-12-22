@@ -2,6 +2,8 @@
 
 아주대학교 대학원혁신센터 연구교수
 
+![최규선 연구교수 사진](images/profile.png)
+
 약속은 왜 실행으로 이어지지 못하는가. [과학기술인의 경력](#careers), [벤처의 스케일업](#ventures), [녹색·디지털 전환](#transition)에서 그 까닭을 연구합니다.
 
 국가 패널조사와 기업 공시자료를 바탕으로 구조방정식 모형과 퍼지셋 질적비교분석(fsQCA) 등을 써서 실증 연구합니다.
@@ -12,11 +14,9 @@
 - [GitHub](https://github.com/kyusunchoi)
 - [영문 이력서(CV)](cv.llms.md)
 
-[![](images/covers/ai-2026.webp)AI 대전환 시대: KAIST가 주목한 한국 산업의 혁신과 도전 율곡출판사, 2026](books.llms.md#ai-2026) [![](images/covers/maestro-2026.webp)스타트업 마에스트로: 기후·에너지 딥테크를 위한 24단계 플레이북 박영사, 2026](books.llms.md#maestro-2026) ![최규선 연구교수 사진](images/profile.png)
-
 ## 한눈에 보는 이력
 
-현직  
+[현직](cv.llms.md#positions)  
 아주대학교 대학원혁신센터 연구교수(2026년 11월부터). 아주대학교에는 2024년 11월부터 재직
 
 [학술논문](publications.llms.md)  
@@ -29,23 +29,23 @@
 한국연구재단 인문사회분야 신진연구자지원사업 연구책임자(2026~2028)
 
 [정책보고서](reports.llms.md)  
-공개 보고서 20편. 정보통신기획평가원, 한국과학기술기획평가원, 국가과학기술인력개발원, 한국화학연구원, 과학기술정책연구원, 대전과학산업진흥원 등
+공개 보고서 24편. 정보통신기획평가원, 한국과학기술기획평가원, 국가과학기술인력개발원, 한국화학연구원, 과학기술정책연구원, 대전과학산업진흥원 등
 
 [저서와 역서](books.llms.md)  
 8권. 『스타트업 마에스트로』를 옮기고 썼으며, 함께 쓴 책 7권 가운데 1권은 대한민국학술원 우수학술도서, 2권은 세종학술도서로 선정
 
 [교육](cv.llms.md#teaching)  
-아주대학교 대학원 딥테크 창업 교과목(A-DeepTech Venture Lab) 담당, 학생·교원 예비창업자 멘토링 100회
+아주대학교 대학원 딥테크 창업 교과목(A-DeepTech Venture Lab) 책임교수, 학생·교원 예비창업자 멘토링 100회
 
 [공공 활동](cv.llms.md#service)  
-대전광역시 주소정보위원회 위촉위원(2026년 10월 20일~2028년 10월 19일)
+대전광역시 주소정보위원회 위촉위원(2026년 10월 20일~2028년 10월 19일), 중소벤처기업부 「창업지원 3개년(2024~2026) 계획」 전문가 TF 위원(2023)
 
 [학력](cv.llms.md#education)  
 대전대학교 박사(융합컨설팅학, 2023), KAIST 석사(기술경영학, 2019), 성균관대학교 학사(문헌정보학, 2014)
 
 ## 연구 주제별로 꽂은 책장
 
-논문 31편(게재 예정 1편 포함), 책 8권, 공개 정책보고서 20편입니다. 표지에 커서를 올리면 제목이 보입니다. 표지를 누르면 자세한 서지정보로 이동합니다.
+논문 31편(게재 예정 1편 포함), 책 8권, 공개 정책보고서 24편입니다. 표지에 커서를 올리면 제목이 보입니다. 표지를 누르면 자세한 서지정보로 이동합니다.
 
 ### 경력과 인적자본
 
@@ -67,7 +67,7 @@
 
 초기 검증을 통과한 벤처는 왜 성장 단계에서 멈추며, 투자자는 딥테크의 무엇을 보는가
 
-논문 12편, 책 1권, 보고서 13편.
+논문 12편, 책 1권, 보고서 16편.
 
 1.  [![](images/covers/sm/maestro-2026.webp)스타트업 마에스트로: 기후·에너지 딥테크를 위한 24단계 플레이북 박영사, 2026](books.llms.md#maestro-2026)
 2.  [![](images/covers/sm/ier-2026.webp)기술이전 기업의 역량은 어떻게 성과로 전환되는가: 신제품 개발, 재무성과에 있어서 기술 흡수역량의 매개효과 혁신기업연구, 2026](publications.llms.md#ier-2026)
@@ -86,21 +86,24 @@
 15. [![](images/covers/sm/distep-stats-2023.webp)2023년도 대전지역 기업통계 보고서 대전과학산업진흥원, 2023](reports.llms.md#distep-stats-2023)
 16. [![](images/covers/sm/md-2023.webp)Balancing patent portfolios and R&D efforts: Examining firm performance Management Decision, 2023](publications.llms.md#md-2023)
 17. [![](images/covers/sm/distep-growth-2022.webp)대전지역 고성장기업 현황 및 활성화 전략 대전과학산업진흥원, 2022](reports.llms.md#distep-growth-2022)
-18. [![](images/covers/sm/stepi-2022.webp)혁신창업 활성화 및 창업생태계 발전방안 과학기술정책연구원, 2022](reports.llms.md#stepi-2022)
-19. [![](images/covers/sm/jkca-2022.webp)혁신역량과 경영성과에 관한 연구: 기업 소재지별 다중집단분석 한국콘텐츠학회논문지, 2022](publications.llms.md#jkca-2022)
-20. [![](images/covers/sm/kaaba-2022.webp)R&D 역량이 혁신행동에 미치는 영향: 기술사업화, 융합역량의 매개효과 대한경영학회지, 2022](publications.llms.md#kaaba-2022)
-21. [![](images/covers/sm/kabe-2022.webp)네트워크 역량과 지식공유가 혁신행동에 미치는 영향: 개방형 혁신의 매개효과 경영교육연구, 2022](publications.llms.md#kabe-2022)
-22. [![](images/covers/sm/jdmr-2022.webp)정부지원, 네트워크 및 연구개발 역량이 융합역량에 미치는 영향: 기술사업화 매개효과 중심 유통경영학회지, 2022](publications.llms.md#jdmr-2022)
-23. [![](images/covers/sm/distep-commercial-2022.webp)공공 기술사업화·창업 활성화 방안: 지역혁신 관점 대전과학산업진흥원, 2022](reports.llms.md#distep-commercial-2022)
-24. [![](images/covers/sm/distep-platform-2022.webp)기술융합형 딥테크 투자플랫폼 구축방안 대전과학산업진흥원, 2022](reports.llms.md#distep-platform-2022)
-25. [![](images/covers/sm/iitp-2019-1.webp)혁신성장의 길 Ⅰ: 국내 ICT 기업의 성장정체 해소방안 (기업유형편) 정보통신기획평가원, 2019](reports.llms.md#iitp-2019-1)
-26. [![](images/covers/sm/iitp-2019-2.webp)혁신성장의 길 Ⅱ: 국내 ICT 기업의 성장정체 해소방안 (업종편) 정보통신기획평가원, 2019](reports.llms.md#iitp-2019-2)
+18. [![](images/covers/sm/distep-traits-2022.webp)대전시 고성장기업 7대 특징 대전과학산업진흥원, 2022](reports.llms.md#distep-traits-2022)
+19. [![](images/covers/sm/stepi-2022.webp)혁신창업 활성화 및 창업생태계 발전방안 과학기술정책연구원, 2022](reports.llms.md#stepi-2022)
+20. [![](images/covers/sm/jkca-2022.webp)혁신역량과 경영성과에 관한 연구: 기업 소재지별 다중집단분석 한국콘텐츠학회논문지, 2022](publications.llms.md#jkca-2022)
+21. [![](images/covers/sm/kaaba-2022.webp)R&D 역량이 혁신행동에 미치는 영향: 기술사업화, 융합역량의 매개효과 대한경영학회지, 2022](publications.llms.md#kaaba-2022)
+22. [![](images/covers/sm/kabe-2022.webp)네트워크 역량과 지식공유가 혁신행동에 미치는 영향: 개방형 혁신의 매개효과 경영교육연구, 2022](publications.llms.md#kabe-2022)
+23. [![](images/covers/sm/jdmr-2022.webp)정부지원, 네트워크 및 연구개발 역량이 융합역량에 미치는 영향: 기술사업화 매개효과 중심 유통경영학회지, 2022](publications.llms.md#jdmr-2022)
+24. [![](images/covers/sm/distep-scoreboard-2022.webp)대전 R&D 500대 기업 스코어보드 대전과학산업진흥원, 2022](reports.llms.md#distep-scoreboard-2022)
+25. [![](images/covers/sm/distep-stats-2022.webp)대전지역 기업 통계 보고서 대전과학산업진흥원, 2022](reports.llms.md#distep-stats-2022)
+26. [![](images/covers/sm/distep-commercial-2022.webp)공공 기술사업화·창업 활성화 방안: 지역혁신 관점 대전과학산업진흥원, 2022](reports.llms.md#distep-commercial-2022)
+27. [![](images/covers/sm/distep-platform-2022.webp)기술융합형 딥테크 투자플랫폼 구축방안 대전과학산업진흥원, 2022](reports.llms.md#distep-platform-2022)
+28. [![](images/covers/sm/iitp-2019-1.webp)혁신성장의 길 Ⅰ: 국내 ICT 기업의 성장정체 해소방안 (기업유형편) 정보통신기획평가원, 2019](reports.llms.md#iitp-2019-1)
+29. [![](images/covers/sm/iitp-2019-2.webp)혁신성장의 길 Ⅱ: 국내 ICT 기업의 성장정체 해소방안 (업종편) 정보통신기획평가원, 2019](reports.llms.md#iitp-2019-2)
 
 ### 녹색·디지털 전환
 
 기후·에너지 약속은 언제 믿을 만하며, 디지털 전환은 언제 도움이 되고 언제 방해가 되는가
 
-논문 10편, 책 7권, 보고서 3편.
+논문 10편, 책 7권, 보고서 4편.
 
 1.  [When trusted alerts become fatiguing Asia Pacific Journal of Information SystemsWhen trusted alerts become fatiguing: Resistance profiles to a national public alert service Asia Pacific Journal of Information Systems, 2026](publications.llms.md#apjis-2026)
 2.  [![](images/covers/sm/ai-2026.webp)AI 대전환 시대: KAIST가 주목한 한국 산업의 혁신과 도전 율곡출판사, 2026](books.llms.md#ai-2026)
@@ -119,9 +122,10 @@
 15. [![](images/covers/sm/climate-solutions-2024.webp)기후테크 솔루션을 논하다: 탄소중립과 혁신으로 향하는 미래의 길 국가녹색기술연구소·국가과학기술연구회, 2024](books.llms.md#climate-solutions-2024)
 16. [![](images/covers/sm/industry-2023.webp)한국 산업의 이슈와 혁신전략 율곡출판사, 2023](books.llms.md#industry-2023)
 17. [![](images/covers/sm/jdmr-2023.webp)수도권, 비수도권 지역 기술 기반 기업의 지능정보 기술 수용도 연구 유통경영학회지, 2023](publications.llms.md#jdmr-2023)
-18. [![](images/covers/sm/jdc-2022.webp)디지털 전환 시대: 정부지원, 네트워크 역량과 지식공유가 혁신행동을 거쳐 혁신성과에 미치는 영향 디지털융복합연구, 2022](publications.llms.md#jdc-2022)
-19. [![](images/covers/sm/industry-2020.webp)한국 산업의 혁신 전략 율곡출판사, 2020](books.llms.md#industry-2020)
-20. [![](images/covers/sm/industry-2019.webp)한국 산업의 미래 전략 율곡출판사, 2019](books.llms.md#industry-2019)
+18. [![](images/covers/sm/distep-cities-2022.webp)기후변화 대응 글로벌 도시전략: 대전 그린빌딩 중심 대전과학산업진흥원, 2022](reports.llms.md#distep-cities-2022)
+19. [![](images/covers/sm/jdc-2022.webp)디지털 전환 시대: 정부지원, 네트워크 역량과 지식공유가 혁신행동을 거쳐 혁신성과에 미치는 영향 디지털융복합연구, 2022](publications.llms.md#jdc-2022)
+20. [![](images/covers/sm/industry-2020.webp)한국 산업의 혁신 전략 율곡출판사, 2020](books.llms.md#industry-2020)
+21. [![](images/covers/sm/industry-2019.webp)한국 산업의 미래 전략 율곡출판사, 2019](books.llms.md#industry-2019)
 
 ### 그 밖의 정책·정보 연구
 
@@ -138,9 +142,11 @@
 
 연구 주제마다 논문을 두 편씩 골라 핵심 결과를 간추렸습니다. 인과관계를 확인할 수 있는 설계가 아닌 경우에는 변수 사이의 관련성으로 적었습니다.
 
+### 경력과 인적자본
+
 [![](images/covers/spp-2026.webp)](publications.llms.md#spp-2026)
 
-### [How does career development support transform personal, social, and organizational resources into STEM researchers’ passions?](publications.llms.md#spp-2026)
+#### [How does career development support transform personal, social, and organizational resources into STEM researchers’ passions?](publications.llms.md#spp-2026)
 
 Science and Public Policy, 2026, SSCI
 
@@ -148,7 +154,7 @@ Science and Public Policy, 2026, SSCI
 
 [![](images/covers/kjhrd-2025.webp)](publications.llms.md#kjhrd-2025)
 
-### [중장년 과학기술인력의 고용가능성과 혁신행동에 대한 자원보존이론적 접근: 조절효과 검증 및 K-means 군집 분석](publications.llms.md#kjhrd-2025)
+#### [중장년 과학기술인력의 고용가능성과 혁신행동에 대한 자원보존이론적 접근: 조절효과 검증 및 K-means 군집 분석](publications.llms.md#kjhrd-2025)
 
 인적자원개발연구, 2025
 
@@ -156,9 +162,11 @@ Science and Public Policy, 2026, SSCI
 
 발표 논문으로 한국인적자원개발학회·국가과학기술인력개발원 우수논문상(2025)
 
+### 스케일업과 벤처금융
+
 [![](images/covers/apjbve-2025-cvc.webp)](publications.llms.md#apjbve-2025-cvc)
 
-### [CVC의 딥테크 스타트업 투자 결정요인 도출: fsQCA 및 IPA 기반 투자자 비교 분석](publications.llms.md#apjbve-2025-cvc)
+#### [CVC의 딥테크 스타트업 투자 결정요인 도출: fsQCA 및 IPA 기반 투자자 비교 분석](publications.llms.md#apjbve-2025-cvc)
 
 벤처창업연구, 2025
 
@@ -168,15 +176,17 @@ Science and Public Policy, 2026, SSCI
 
 [![](images/covers/md-2023.webp)](publications.llms.md#md-2023)
 
-### [Balancing patent portfolios and R&D efforts: Examining firm performance](publications.llms.md#md-2023)
+#### [Balancing patent portfolios and R&D efforts: Examining firm performance](publications.llms.md#md-2023)
 
 Management Decision, 2023, SSCI
 
 국내 ICT 중소기업 296개를 5년 동안 분석한 결과, 특허 포트폴리오를 다각화한 기업일수록 총자산이익률이 낮았습니다. 이 관계는 연구개발 집약도가 충분히 높은 기업에서만 약해졌습니다.
 
+### 녹색·디지털 전환
+
 [![](images/covers/kmr-2025.webp)](publications.llms.md#kmr-2025)
 
-### [What drives smart tech choices? Comparing manufacturing and service firms’ journey into intelligent IT](publications.llms.md#kmr-2025)
+#### [What drives smart tech choices? Comparing manufacturing and service firms’ journey into intelligent IT](publications.llms.md#kmr-2025)
 
 경영학연구, 2025
 
@@ -184,7 +194,7 @@ Management Decision, 2023, SSCI
 
 [![](images/covers/jdes-2025.webp)](publications.llms.md#jdes-2025)
 
-### [개인정보 제공 수용성에 대한 심리적 요인의 영향: 프라이버시 망설임, 통제, 알고리즘 책임 인식을 중심으로](publications.llms.md#jdes-2025)
+#### [개인정보 제공 수용성에 대한 심리적 요인의 영향: 프라이버시 망설임, 통제, 알고리즘 책임 인식을 중심으로](publications.llms.md#jdes-2025)
 
 디지털경제사회연구, 2025
 

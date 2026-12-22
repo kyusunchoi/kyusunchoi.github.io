@@ -2,6 +2,11 @@
 
 Books by Kyu-Sun Choi (최규선): the Korean edition of Disciplined Entrepreneurship for Climate and Energy Ventures, and contributions to seven volumes on climate technology and Korean industry strategy.
 
+The line under each cover shows the research strand.
+
+- Scale-up and venture finance
+- Green and digital transition
+
 ![](images/covers/maestro-2026.webp)
 
 ## 스타트업 마에스트로

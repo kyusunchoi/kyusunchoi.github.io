@@ -2,6 +2,13 @@
 
 Public reports by Kyu-Sun Choi (최규선) for national and regional research and innovation agencies in Korea. Titles link to the published copy where one is online.
 
+The line under each cover shows the research strand. Choose a strand to see only its reports.
+
+- Careers and human capital
+- Scale-up and venture finance
+- Green and digital transition
+- Wider policy and information research
+
 ## 2026
 
 [![](images/covers/krict-2026.webp)](https://kpis.krict.re.kr/portal/krist/kristPrtlDetail.do?menuNo=060200&mngNo=KRI00000000000042723)
@@ -158,6 +165,26 @@ High-growth companies in Daejeon: Current status and promotion strategies
 
 [Full report (download)](https://distep.re.kr/publication/file_down/id/998)
 
+[![](images/covers/distep-traits-2022.webp)](https://distep.re.kr/statistics/view/id/444)
+
+### [대전시 고성장기업 7대 특징](https://distep.re.kr/statistics/view/id/444)
+
+Seven traits of Daejeon’s high-growth firms
+
+대전과학산업진흥원, Daejeon Institute of Science & Technology for Enterprise & People (DISTEP). 통계브리프 제2022-3호, December 2022. Co-author, with 강회일.
+
+[Full report](https://distep.re.kr/statistics/view/id/444)
+
+[![](images/covers/distep-cities-2022.webp)](https://distep.re.kr/issue_paper/view/id/434)
+
+### [기후변화 대응 글로벌 도시전략: 대전 그린빌딩 중심](https://distep.re.kr/issue_paper/view/id/434)
+
+How global cities respond to climate change, and what green building could do for Daejeon
+
+대전과학산업진흥원, Daejeon Institute of Science & Technology for Enterprise & People (DISTEP). ISSUE PAPER 2022-02, December 2022. Sole author.
+
+[Full report](https://distep.re.kr/issue_paper/view/id/434)
+
 [![](images/covers/stepi-2022.webp)](https://distep.re.kr/publication/file_down/id/999)
 
 ### [혁신창업 활성화 및 창업생태계 발전방안](https://distep.re.kr/publication/file_down/id/999)
@@ -167,6 +194,28 @@ Revitalizing innovative startups and developing the startup ecosystem
 과학기술정책연구원, Science and Technology Policy Institute (STEPI). 혁신창업 및 기업가정신 생태계 모니터링 사업(8차년도) 제2권, December 2022. Co-author.
 
 [Full report (download)](https://distep.re.kr/publication/file_down/id/999)
+
+[![](images/covers/distep-scoreboard-2022.webp)](https://distep.re.kr/statistics/view/id/397)
+
+### [대전 R&D 500대 기업 스코어보드](https://distep.re.kr/statistics/view/id/397)
+
+The Daejeon R&D scoreboard: Top 500 firms
+
+대전과학산업진흥원, Daejeon Institute of Science & Technology for Enterprise & People (DISTEP). 통계브리프 제2022-1호, January 2022. Author.
+
+The report calls it the first R&D scoreboard in Korea built from a regional perspective.
+
+[Full report](https://distep.re.kr/statistics/view/id/397)
+
+[![](images/covers/distep-stats-2022.webp)](https://distep.re.kr/statistics/view/id/398)
+
+### [대전지역 기업 통계 보고서](https://distep.re.kr/statistics/view/id/398)
+
+Business statistics for the Daejeon region
+
+대전과학산업진흥원, Daejeon Institute of Science & Technology for Enterprise & People (DISTEP). 통계브리프 제2022-2호, January 2022. Sole author.
+
+[Full report](https://distep.re.kr/statistics/view/id/398)
 
 [![](images/covers/distep-commercial-2022.webp)](https://distep.re.kr/publication/file_down/id/997)
 
