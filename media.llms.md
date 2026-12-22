@@ -166,6 +166,14 @@ Better conditions for Korean deep-science firms entering Europe
 
 HelloDD (헬로디디), 29 November 2023
 
+[보안뉴스과기정통부, 2021 국가과학기술지식정보서비스 성과보고회 개최](https://www.boannews.com/news/articleView.html?idxno=103404)
+
+### [과기정통부, 2021 국가과학기술지식정보서비스 성과보고회 개최](https://www.boannews.com/news/articleView.html?idxno=103404)
+
+Science ministry holds the 2021 NTIS results meeting
+
+Boan News (보안뉴스), 17 December 2021. Names Choi’s team as the top-prize winner of the NTIS Data Utilization Competition
+
 [전자신문과기정통부, NTIS 성과 공유…지능형 서비스 강화](https://www.etnews.com/20211216000083)
 
 ### [과기정통부, NTIS 성과 공유…지능형 서비스 강화](https://www.etnews.com/20211216000083)

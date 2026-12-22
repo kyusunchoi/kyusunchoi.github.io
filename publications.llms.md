@@ -63,12 +63,6 @@ Across 296 Korean ICT small and medium-sized firms over five years, a more diver
 
 [doi:10.1108/MD-03-2022-0400](https://doi.org/10.1108/MD-03-2022-0400)
 
-## Under review
-
-- **Choi, K.-S.** Does digital transformation hinder reuse innovation with environmental benefits?
-- **Choi, K.-S.** When finance difficulty matters less: Turnover-scaleup firms and SME growth aspiration.
-- **Choi, K.-S.** Inclusive leadership and perceived employability: Informal learning as an adaptive mechanism and stage-specific career conditions.
-
 ## Domestic journals (KCI)
 
 ### 2026
@@ -418,3 +412,9 @@ In the era of digital transformation: The effect of government support, network 
 디지털융복합연구 (Journal of Digital Convergence) 20(4), 353–366, 2022. KCI. First author.
 
 [doi:10.14400/JDC.2022.20.4.353](https://doi.org/10.14400/JDC.2022.20.4.353)
+
+## Under review
+
+- **Choi, K.-S.** Does digital transformation hinder reuse innovation with environmental benefits?
+- **Choi, K.-S.** When finance difficulty matters less: Turnover-scaleup firms and SME growth aspiration.
+- **Choi, K.-S.** Inclusive leadership and perceived employability: Informal learning as an adaptive mechanism and stage-specific career conditions.

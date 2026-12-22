@@ -1,7 +1,5 @@
 # Research
 
-The research of Kyu-Sun Choi (최규선) on the careers of scientists and engineers, venture scale-up, and the green and digital transition.
-
 One question, asked in three settings: **why does commitment so often fail to convert into execution, and what conditions close that gap?**
 
 Across strands I look for asymmetry — cases where the factors that produce a stated intention are not the factors that produce the corresponding behaviour. Methodologically this pushes toward designs that can represent asymmetry directly: configurational analysis alongside regression, moderated mediation alongside main effects, latent profiles alongside variable-centred models.

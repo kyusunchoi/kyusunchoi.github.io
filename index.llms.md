@@ -2,7 +2,7 @@
 
 Research Professor, Graduate School Innovation Center, Ajou University
 
-![Portrait of Kyu-Sun Choi](images/profile.png)
+![Portrait of Kyu-Sun Choi](images/profile.webp)
 
 I study why stated commitment so often fails to become realized action: [in careers](#careers), [in venture scale-up](#ventures), and [in the green and digital transition](#transition).
 
@@ -68,6 +68,8 @@ Reviewed for Korean journals, including 기술혁신학회지 and 벤처창업�
 ## The work, shelved by research strand
 
 31 journal articles (one in press), eight books and 24 public policy reports. Point to a cover to see its title. Open a cover for the full record.
+
+[Skip the covers](#findings)
 
 ### Careers and human capital
 

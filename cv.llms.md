@@ -2,6 +2,10 @@
 
 Kyu-Sun Choi (최규선), PhD, Research Professor at the Graduate School Innovation Center, Ajou University, Suwon, Republic of Korea.
 
+- [Email](mailto:cascade@ajou.ac.kr)
+- [Google Scholar](https://scholar.google.com/citations?user=VaS3VtMAAAAJ&hl=en)
+- [ORCID](https://orcid.org/0000-0001-7960-6547)
+
 The coloured marks beside grants, projects and presentations show the research strand.
 
 - Careers and human capital
