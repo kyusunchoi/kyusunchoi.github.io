@@ -15,5 +15,11 @@ for (const page of ["index", "ko"]) {
   } catch { /* 한 쪽만 렌더링했을 때 */ }
 }
 
+// 없는 주소의 안내 화면은 검색 엔진에 알리는 쪽 목록에서 뺀다.
+try {
+  const map = Deno.readTextFileSync(`${out}/sitemap.xml`);
+  Deno.writeTextFileSync(`${out}/sitemap.xml`, map.replace(/\s*<url>\s*<loc>[^<]*\/404\.html<\/loc>[\s\S]*?<\/url>/, ""));
+} catch { /* 한 쪽만 렌더링했을 때 */ }
+
 Deno.writeTextFileSync(`${out}/llms.txt`, llmsTxt(d));
 Deno.writeTextFileSync(`${out}/llms-full.txt`, llmsFull(d));

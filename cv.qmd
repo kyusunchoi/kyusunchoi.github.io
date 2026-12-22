@@ -5,7 +5,11 @@ toc-depth: 2
 body-classes: cv
 include-in-header:
   - _generated/head-cv.html
+include-after-body:
+  - _generated/cv-record.html
 ---
+
+{{< part cv-head >}}
 
 The coloured marks beside grants, projects and presentations show the research strand.
 

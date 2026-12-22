@@ -21,7 +21,7 @@ include-in-header:
 {{< part shelves-en >}}
 
 ::: {.home-section}
-## What the studies found
+## What the studies found {#findings}
 
 Two studies from each strand, summarized in a few lines. Results are reported as associations unless a design supports a causal claim.
 

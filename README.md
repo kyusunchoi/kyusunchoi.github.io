@@ -16,11 +16,13 @@
 | 이력서를 고친다 | `cv.qmd` |
 | 연구 소개글을 고친다 | `research.qmd` |
 | 심사 중인 논문을 고친다 | `publications.qmd` |
+| 메뉴와 모든 페이지 아래의 연락처를 바꾼다 | `_quarto.yml` |
+| 없는 주소로 들어온 방문자에게 보이는 안내를 고친다 | `404.qmd` |
 | 색, 글꼴, 배치를 바꾼다 | `theme.scss`, `_includes/fonts.html` |
 
 각 목록 파일의 맨 위에 항목별 설명이 있습니다. 새 항목은 가장 가까운 기존 항목을 복사해서 고치는 방법이 쉽습니다. 필수 항목이 빠지거나 `id` 가 겹치면 렌더링이 멈추고 어느 항목인지 알려 줍니다.
 
-직위나 소속이 바뀌면 `data/profile.yml` 과 `cv.qmd` 를 함께 고칩니다.
+직위나 소속이 바뀌면 `data/profile.yml` 과 `cv.qmd` 를 함께 고칩니다. 이메일이 바뀌면 `data/profile.yml` 과 `_quarto.yml` 을 함께 고칩니다.
 
 ### 새 논문을 추가하는 예
 
@@ -50,7 +52,10 @@ pip install pymupdf pillow
 python scripts/make_cover.py "D:/자료/논문.pdf" spp-2026
 python scripts/make_cover.py "D:/자료/보고서.pdf" krict-2026 --kind report
 python scripts/make_cover.py "D:/자료/책표지.jpg" maestro-2026 --kind book
+python scripts/make_cover.py "D:/자료/새사진.jpg" profile --kind portrait
 ```
+
+마지막 명령은 첫 화면의 인물 사진(`images/profile.webp`)을 바꿉니다. 화면에 보이는 폭이 365픽셀이므로 폭이 800픽셀 이상인 원본을 쓰면 고해상도 화면에서도 선명합니다. 지금 사진의 원본은 `images/profile.png` 입니다.
 
 표지 파일이 없으면 제목을 적은 표지가 자동으로 들어갑니다. 유튜브 썸네일은 `images/video/<영상 id>.webp` (640×360)에 넣습니다. 링크를 공유할 때 보이는 그림(`images/og.png`)은 `scripts/og.html` 에서 만들며, 다시 찍는 명령이 그 파일 안에 있습니다.
 
@@ -72,6 +77,10 @@ python scripts/make_cover.py "D:/자료/책표지.jpg" maestro-2026 --kind book
 ## 움직임
 
 움직임은 세 가지뿐입니다. 첫 화면에서 세 연구 주제의 밑줄이 차례로 그어지고, 화면을 내리면 '한눈에 보는 이력'의 책등이 하나씩 놓이며, 다른 페이지로 옮길 때 두 화면이 짧게 겹칩니다. 앞의 두 가지는 한 번씩만 움직입니다. 기기에서 움직임을 줄이도록 설정한 방문자에게는 모두 멈춘 모습으로 보입니다. 시간과 순서는 `theme.scss` 의 '움직임' 부분에서 고칩니다.
+
+## 이력서 인쇄
+
+이력서 페이지의 'Print or save as PDF' 단추를 누르면 이름과 연락처로 시작하는 인쇄용 이력서가 나옵니다. 끝에는 `data` 폴더의 목록으로 만든 논문, 책, 보고서 목록이 붙으므로 따로 고칠 곳이 없습니다. 인쇄용 모양은 `theme.scss` 맨 아래의 `@media print` 에 있습니다.
 
 ## 미리 보기와 배포
 
@@ -96,7 +105,7 @@ git push
 |---|---|
 | `data/*.yml` | 논문, 책, 보고서, 언론, 인물 정보의 원본 |
 | `scripts/build.ts` | 렌더링 전에 목록을 읽어 `_generated` 폴더에 조각을 만든다 |
-| `scripts/finish.ts` | 렌더링 후에 `llms.txt` 와 `llms-full.txt` 를 만든다 |
+| `scripts/finish.ts` | 렌더링 후에 `llms.txt` 와 `llms-full.txt` 를 만들고, 사이트맵에서 `404.html` 을 뺀다 |
 | `scripts/site.ts` | 두 스크립트가 함께 쓰는 함수 |
 | `_extensions/part` | `{{< part 이름 >}}` 자리에 만들어진 조각을 넣는다 |
 | `_includes` | 글꼴 주소와 표지 설명, 책등이 움직이기 시작하는 시점, 논문과 보고서를 주제별로 고르는 기능 |

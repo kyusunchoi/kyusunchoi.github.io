@@ -1,13 +1,20 @@
 ---
 title: "Research"
-description: "The research of Kyu-Sun Choi (최규선) on the careers of scientists and engineers, venture scale-up, and the green and digital transition."
+# 화면에는 연구 질문이 먼저 나오므로 이 설명은 검색 결과와 링크 미리 보기에만 쓴다.
+description-meta: "The research of Kyu-Sun Choi (최규선) on the careers of scientists and engineers, venture scale-up, and the green and digital transition."
+open-graph:
+  description: "The research of Kyu-Sun Choi (최규선) on the careers of scientists and engineers, venture scale-up, and the green and digital transition."
+twitter-card:
+  description: "The research of Kyu-Sun Choi (최규선) on the careers of scientists and engineers, venture scale-up, and the green and digital transition."
 body-classes: page-research
 include-in-header:
   - _generated/head-research.html
 ---
 
+::: {.lead-question}
 One question, asked in three settings: **why does commitment so often fail to
 convert into execution, and what conditions close that gap?**
+:::
 
 Across strands I look for asymmetry — cases where the factors that produce a
 stated intention are not the factors that produce the corresponding behaviour.
@@ -33,7 +40,7 @@ differences in these relationships
 ([Choi, 2026](https://doi.org/10.7545/ajip.2026.15.2.142)).
 
 *Methods: PLS-SEM, multi-group analysis, moderated mediation, latent profile
-and K-means clustering*
+and [K-means]{.nb} clustering*
 
 {{< part findings-careers >}}
 

@@ -3,7 +3,7 @@
 
 import { ensureDirSync } from "stdlib/fs";
 import {
-  articleList, bookList, featuredBook, findings, glance, hero, jsonLd, legend, load, path,
+  articleList, bookList, cvHead, cvRecord, featuredBook, findings, glance, hero, jsonLd, legend, load, path,
   pressList, publicationTally, reportList, shelfIntro, shelves, type StrandKey, videos,
 } from "./site.ts";
 
@@ -53,6 +53,8 @@ block("books", bookList(d));
 block("reports", reportList(d));
 block("columns", pressList(d, "columns"));
 block("coverage", pressList(d, "coverage"));
+block("cv-head", cvHead(d));
+write("cv-record.html", cvRecord(d));
 
 for (const page of ["home", "ko", "publications", "books", "reports", "media", "cv", "research"] as const) {
   write(`head-${page}.html`, jsonLd(d, page));

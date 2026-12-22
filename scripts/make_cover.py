@@ -5,10 +5,12 @@
     python scripts/make_cover.py "D:/자료/보고서.pdf" krict-2026 --kind report
     python scripts/make_cover.py "D:/자료/책표지.jpg" maestro-2026 --kind book
     python scripts/make_cover.py "D:/자료/펼침면표지.pdf" distep-2022-3 --kind report --crop 0.53,0,1,1
+    python scripts/make_cover.py images/profile.png profile --kind portrait
 
 결과
     images/covers/<id>.webp      목록과 책 쪽에서 쓰는 큰 그림
     images/covers/sm/<id>.webp   첫 화면 서가에서 쓰는 작은 그림
+    images/<id>.webp             인물 사진(--kind portrait)
 
 논문 첫 쪽에 있는 이메일과 전화번호는 흰 상자로 가린 뒤에 그림으로 바꾼다.
 필요한 패키지: pip install pymupdf pillow
@@ -27,6 +29,7 @@ OUT = ROOT / "images" / "covers"
 # 화면에 보이는 폭의 약 두 배
 WIDTH = {"article": 280, "report": 360, "book": 520}
 SM_HEIGHT = {"article": 280, "report": 304, "book": 336}
+PORTRAIT = 1095  # 화면에 보이는 폭(365px)의 세 배. 원본이 이보다 작으면 원본 크기 그대로 둔다.
 
 EMAIL = re.compile(r"[\w.+-]+\s?@\s?[\w-]+(?:\s?\.\s?[\w-]+)+")
 PHONE = re.compile(r"\+?\d{0,3}[-\s)]?\(?0?\d{1,3}\)?[-\s.]\d{3,4}[-\s.]\d{4}")
@@ -115,15 +118,27 @@ def make(src, ident, kind="article", page=1, crop=None, trim=None, mask=True, bo
     )
 
 
+def portrait(src, ident) -> str:
+    """인물 사진은 선명도를 건드리지 않고 형식만 바꾼다."""
+    im = Image.open(src).convert("RGB")
+    if im.width > PORTRAIT:
+        im = im.resize((PORTRAIT, round(im.height * PORTRAIT / im.width)), Image.LANCZOS)
+    dst = ROOT / "images" / f"{ident}.webp"
+    im.save(dst, "WEBP", quality=92, method=6)
+    return f"{dst.name} {im.width}x{im.height} {dst.stat().st_size / 1024:.1f}KB"
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("source")
     ap.add_argument("id", help="data/*.yml 에 적은 id 와 같게")
-    ap.add_argument("--kind", choices=WIDTH, default="article")
+    ap.add_argument("--kind", choices=[*WIDTH, "portrait"], default="article")
     ap.add_argument("--page", type=int, default=1, help="PDF 쪽 번호(1부터)")
     ap.add_argument("--crop", help="왼쪽,위,오른쪽,아래 비율. 예: 0.5,0,1,1")
     ap.add_argument("--hide", action="append", default=[], help="흰색으로 가릴 영역(비율). 스캔본의 이메일 등에 사용, 여러 번 가능")
     ap.add_argument("--no-mask", action="store_true", help="연락처를 가리지 않음")
     a = ap.parse_args()
     box = lambda s: tuple(float(x) for x in s.split(","))
+    if a.kind == "portrait":
+        raise SystemExit(print(portrait(a.source, a.id)))
     print(make(a.source, a.id, a.kind, a.page, box(a.crop) if a.crop else None, mask=not a.no_mask, boxes=[box(h) for h in a.hide]))

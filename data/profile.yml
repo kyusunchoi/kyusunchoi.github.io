@@ -6,7 +6,7 @@ name_ko: 최규선
 also_written_as: [Kyusun Choi, K.-S. Choi, K. S. Choi, "Choi, Kyu-Sun"]
 degree: PhD
 site: https://kyusunchoi.github.io
-photo: images/profile.png
+photo: images/profile.webp   # images/profile.png 를 가볍게 바꾼 것. 만드는 방법은 README 의 "표지 그림 넣기"
 email: cascade@ajou.ac.kr
 
 job:

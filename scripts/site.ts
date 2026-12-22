@@ -136,7 +136,10 @@ const nb = (s: string) => `<span class="nb">${s}</span>`;
 /** 도입·적용처럼 가운뎃점으로 묶인 말과 2026~2028 같은 기간이 줄 끝에서 갈라지지 않게 한다. 긴 말은 가운뎃점 뒤에서만 갈라지게 한다. */
 const text = (s: string) =>
   esc(s).replace(/[가-힣A-Za-z]+(?:·[가-힣A-Za-z]+)+/g, (m) => (m.length <= 13 ? nb(m) : m.replace(/([가-힣A-Za-z]·)/g, (x) => nb(x))))
-    .replace(/A-DeepTech|\d+[년월일]?[~–]\d+[년월일]?/g, nb);
+    .replace(/A-DeepTech|K-means|\d+[년월일]?[~–]\d+[년월일]?/g, nb);
+
+/** DOI가 길어 줄이 바뀔 때 빗금 뒤나 마침표 앞에서만 갈라지게 한다. */
+const doiText = (s: string) => esc(s).replace(/\//g, "/<wbr>").replace(/\./g, "<wbr>.");
 
 const HANGUL = /[가-힣]/;
 const mostlyKorean = (s: string) => (s.match(/[가-힣]/g)?.length ?? 0) > s.replace(/\s/g, "").length * 0.3;
@@ -165,7 +168,7 @@ const byNewest = (a: { date?: unknown; year?: number }, b: { date?: unknown; yea
 
 const ME = new Set(["Kyu-Sun Choi", "최규선"]);
 const authors = (list: string[]) =>
-  list.map((n) => (ME.has(n) ? `<strong>${mark(n)}</strong>` : mark(n))).join(", ");
+  list.map((n) => (ME.has(n) ? `<strong class="nb">${mark(n)}</strong>` : mark(n))).join(", ");
 
 // ---------------------------------------------------------------- 표지
 
@@ -269,13 +272,14 @@ export function hero(d: Data, lang: Lang): string {
     ...PROFILE_LINKS(p, lang),
     lang === "ko" ? { label: "영문 이력서(CV)", url: "cv.html" } : { label: "CV", url: "cv.html" },
   ];
+  const [w, h] = webpSize(p.photo);
   // quarto-title-block 이 없으면 Quarto 가 첫 h1 을 본문 밖으로 옮긴다.
   return `<header class="hero quarto-title-block">
 <div class="hero-name">
 ${h1}
 <p class="hero-role">${esc(role)}</p>
 </div>
-<img class="portrait" src="${p.photo}" width="365" height="508" alt="${lang === "ko" ? "최규선 연구교수 사진" : "Portrait of Kyu-Sun Choi"}" fetchpriority="high">
+<img class="portrait" src="${p.photo}" width="${w}" height="${h}" alt="${lang === "ko" ? "최규선 연구교수 사진" : "Portrait of Kyu-Sun Choi"}" fetchpriority="high">
 <div class="hero-text">
 <p class="hero-thesis">${thesis}</p>
 <p class="hero-method">${esc(method)}</p>
@@ -288,9 +292,11 @@ export function shelfIntro(d: Data, lang: Lang): string {
   const c = counts(d);
   return lang === "ko"
     ? `<div class="section-head"><h2 id="work">연구 주제별로 꽂은 책장</h2>
-<p>논문 ${c.all}편(게재 예정 ${c.press}편 포함), 책 ${c.books}권, 공개 정책보고서 ${c.reports}편입니다. <span class="on-hover">표지에 커서를 올리면 제목이 보입니다.</span> 표지를 누르면 자세한 서지정보로 이동합니다.</p></div>`
+<p>논문 ${c.all}편(게재 예정 ${c.press}편 포함), 책 ${c.books}권, 공개 정책보고서 ${c.reports}편입니다. <span class="on-hover">표지에 커서를 올리면 제목이 보입니다.</span> 표지를 누르면 자세한 서지정보로 이동합니다.</p></div>
+<a class="skip-covers visually-hidden-focusable" href="#findings">표지 목록 건너뛰기</a>`
     : `<div class="section-head"><h2 id="work">The work, shelved by research strand</h2>
-<p>${c.all} journal articles (${inWords(c.press)} in press), ${inWords(c.books)} books and ${c.reports} public policy reports. <span class="on-hover">Point to a cover to see its title.</span> Open a cover for the full record.</p></div>`;
+<p>${c.all} journal articles (${inWords(c.press)} in press), ${inWords(c.books)} books and ${c.reports} public policy reports. <span class="on-hover">Point to a cover to see its title.</span> Open a cover for the full record.</p></div>
+<a class="skip-covers visually-hidden-focusable" href="#findings">Skip the covers</a>`;
 }
 
 export function featuredBook(d: Data, lang: Lang): string {
@@ -444,9 +450,9 @@ function articleEntry(a: Article, level: number): string {
   return `<article class="entry strand-${a.strand}" id="${a.id}">
 ${url ? `<a class="stand" href="${url}" tabindex="-1" aria-hidden="true">${thumb}</a>` : `<span class="stand">${thumb}</span>`}
 <div class="entry-body">
-<h${level}${langOf(a.title)}>${title}</h${level}>${a.title_en ? `\n<p class="gloss" lang="en">${esc(a.title_en)}</p>` : ""}
+<h${level}${langOf(a.title)}>${title}</h${level}>${a.title_en ? `\n<p class="gloss" lang="en">${text(a.title_en)}</p>` : ""}
 <p class="byline">${authors(a.authors)}</p>
-<p class="venue"><cite>${mark(a.journal)}</cite>${a.journal_en ? ` (${esc(a.journal_en)})` : ""}${where(a)}, ${a.group === "press" ? "in press" : `<time datetime="${iso(a.date) ?? a.year}">${a.year}</time>`}.${tail ? ` ${tail}.` : ""}</p>${a.finding ? `\n<p class="says">${esc(a.finding)}</p>` : ""}${a.award ? `\n<p class="award">${esc(a.award)}${a.award_ko ? `. <span lang="ko">${text(a.award_ko)}</span>` : ""}</p>` : ""}${a.note ? `\n<p class="note">${esc(a.note)}</p>` : ""}${url ? `\n<p class="links"><a href="${url}">doi:${esc(a.doi)}</a></p>` : ""}
+<p class="venue"><cite>${mark(a.journal)}</cite>${a.journal_en ? ` (${esc(a.journal_en)})` : ""}${text(where(a))}, ${a.group === "press" ? "in press" : `<time datetime="${iso(a.date) ?? a.year}">${a.year}</time>`}.${tail ? ` ${tail}.` : ""}</p>${a.finding ? `\n<p class="says">${esc(a.finding)}</p>` : ""}${a.award ? `\n<p class="award">${esc(a.award)}${a.award_ko ? `. <span lang="ko">${text(a.award_ko)}</span>` : ""}</p>` : ""}${a.note ? `\n<p class="note">${esc(a.note)}</p>` : ""}${url ? `\n<p class="links"><a href="${url}">doi:${doiText(a.doi!)}</a></p>` : ""}
 </div>
 </article>`;
 }
@@ -510,6 +516,69 @@ export function reportList(d: Data): string {
     return reportEntry(r, year);
   });
   return `<div class="reports">\n${entries.join("\n")}\n</div>`;
+}
+
+// ---------------------------------------------------------------- 이력서 쪽
+
+/**
+ * 이력서 맨 위의 연락처와 인쇄 단추. 종이에는 단추 대신 이름과 연락처를 적은 머리글이 나온다.
+ * llms-hidden-content 로 감싼 부분은 글 판(cv.llms.md)에 들어가지 않는다. 같은 내용이 되풀이되기 때문이다.
+ */
+export function cvHead(d: Data): string {
+  const p = d.profile, now = new Date();
+  return `<div class="cv-links">
+<ul class="link-row">${PROFILE_LINKS(p, "en").map((l) => `<li><a href="${esc(l.url)}">${esc(l.label)}</a></li>`).join("")}</ul>
+<div class="llms-hidden-content"><button type="button" onclick="print()">Print or save as PDF</button></div>
+</div>
+<div class="llms-hidden-content"><div class="print-only cv-name">
+<p>${esc(p.name)} <span lang="ko">${p.name_ko}</span></p>
+<p>${esc([p.job.title, p.job.unit, p.job.org, p.job.place].join(", "))}</p>
+<p>${[p.email, p.site.replace("https://", ""), `ORCID ${p.ids.orcid}`].join(", ")}</p>
+<p>Curriculum vitae, ${MONTHS[now.getMonth()]} ${now.getFullYear()}</p>
+</div></div>`;
+}
+
+/** 인쇄한 이력서의 끝에 붙는 논문, 책, 보고서 목록. 화면에서는 같은 내용이 각 쪽에 있으므로 보이지 않는다. */
+export function cvRecord(d: Data): string {
+  const end = (s: string) => (/[.?!]$/.test(s) ? s : `${s}.`);
+  const named = (title: string, gloss?: string) => (gloss ? `${mark(title)} [${text(gloss)}].` : mark(end(title)));
+  const list = (items: (string | undefined)[][]) => `<ol>\n${items.map((x) => `<li>${x.filter(Boolean).join(" ")}</li>`).join("\n")}\n</ol>`;
+  const article = (a: Article) => [
+    `${authors(a.authors)} (${a.group === "press" ? "in press" : a.year}).`,
+    named(a.title, a.title_en),
+    `<cite>${mark(a.journal)}</cite>${a.journal_en ? ` (${esc(a.journal_en)})` : ""}${text(where(a))}.`,
+    ROLE.en[a.role] && `${ROLE.en[a.role]}.`,
+    a.award && esc(end(a.award)),
+    a.doi && `<span class="doi">https://doi.org/${doiText(a.doi)}</span>`,
+  ];
+  const articles = (group: Article["group"]) => list(d.articles.filter((a) => a.group === group).sort(byYearLeadFirst).map(article));
+  const book = (b: Book) => [
+    named(b.title, b.original ? undefined : b.gloss),
+    b.original && `Korean edition of <cite>${esc(b.original)}</cite> (${b.original_publisher}) by ${esc((b.original_authors ?? []).join(", "))}.`,
+    `${b.publisher ? `${mark(b.publisher)}${b.publisher_en ? ` (${esc(b.publisher_en)})` : ""}, ` : ""}${b.year}.`,
+    b.isbn && `<span class="nb">ISBN ${b.isbn}.</span>`,
+    mark(end(b.contribution)),
+    b.award && esc(end(b.award)),
+  ];
+  const report = (r: Report) => [
+    named(r.title, r.gloss),
+    `${mark(r.issuer)} (${esc(r.issuer_en)})${r.series ? `, ${mark(r.series)}` : ""}, ${r.year}.`,
+    r.role && mark(end(r.role)),
+  ];
+  return `<section class="print-only cv-record">
+<h2>Journal articles</h2>
+<h3>Accepted for publication</h3>
+${articles("press")}
+<h3>International journals (SSCI)</h3>
+${articles("ssci")}
+<h3>Domestic journals (KCI)</h3>
+${articles("kci")}
+<h2>Books</h2>
+${list(d.books.map(book))}
+<h2>Policy reports</h2>
+${list([...d.reports].sort((a, b) => b.year - a.year).map(report))}
+</section>
+`;
 }
 
 // ---------------------------------------------------------------- 언론 쪽

@@ -20,12 +20,12 @@ The line under each cover shows the research strand. Choose a strand to see only
 
 {{< part articles-ssci >}}
 
+## Domestic journals (KCI)
+
+{{< part articles-kci >}}
+
 ## Under review
 
 - **Choi, K.-S.** Does digital transformation hinder reuse innovation with environmental benefits?
 - **Choi, K.-S.** When finance difficulty matters less: Turnover-scaleup firms and SME growth aspiration.
 - **Choi, K.-S.** Inclusive leadership and perceived employability: Informal learning as an adaptive mechanism and stage-specific career conditions.
-
-## Domestic journals (KCI)
-
-{{< part articles-kci >}}

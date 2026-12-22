@@ -1,0 +1,21 @@
+---
+title: "This page does not exist"
+pagetitle: "Page not found"
+toc: false
+search: false
+body-classes: page-missing
+include-in-header:
+  - text: '<meta name="robots" content="noindex">'
+---
+
+The address may be mistyped, or the page may have been removed when the site was reorganized in December 2026.
+
+- [About](index.qmd)
+- [Publications](publications.qmd)
+- [Books](books.qmd)
+- [Policy reports](reports.qmd)
+- [CV](cv.qmd)
+
+::: {lang=ko}
+찾으시는 페이지가 없습니다. 주소가 잘못되었거나 2026년 12월에 사이트를 개편하면서 없어진 페이지일 수 있습니다. [한국어 소개](ko.qmd)에서 연구와 실적을 보실 수 있습니다.
+:::

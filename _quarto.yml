@@ -57,8 +57,16 @@ website:
 
   page-footer:
     left: "© 2026 Kyu-Sun Choi, Ajou University"
-    center: "Plain-text version for AI assistants: [llms.txt](https://kyusunchoi.github.io/llms.txt)"
-    right: "Built with [Quarto](https://quarto.org)"
+    center: "Plain-text version for AI assistants: [llms.txt](https://kyusunchoi.github.io/llms.txt). Built with [Quarto](https://quarto.org)."
+    right:
+      - text: Email
+        href: mailto:cascade@ajou.ac.kr
+      - text: Google Scholar
+        href: https://scholar.google.com/citations?user=VaS3VtMAAAAJ&hl=en
+      - text: ORCID
+        href: https://orcid.org/0000-0001-7960-6547
+      - text: CV
+        href: cv.qmd
 
 format:
   html:
