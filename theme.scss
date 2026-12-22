@@ -1,76 +1,443 @@
 /*-- scss:defaults --*/
 
-// Bilingual KR/EN academic type stack.
-// Latin glyphs resolve to Source Serif 4 / Inter; Hangul falls through to Noto.
-@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&family=Noto+Serif+KR:wght@400;600&family=Noto+Sans+KR:wght@400;500&display=swap');
+// 색은 대표 역서 『스타트업 마에스트로』 표지의 민트와 짙은 솔잎색에서 가져왔다.
+// 흰색은 종이(표지)에만 쓴다. 세 연구 주제는 각각 한 색을 갖고, 그 색은 어느 쪽에서나 같은 주제를 뜻한다.
+$mint:       #e9f3ed;
+$mint-deep:  #d8e8df;
+$pine:       #173f35;
+$pine-pale:  #bfd8cb;
+$ink:        #20332d;
+$ink-muted:  #50675f;
+$rule:       #c0d5c9;
 
-$ink:        #1a1d21;
-$ink-muted:  #5b6169;
-$pine:       #1d4d3f;   // accent — grounded in the climate/energy subject
-$pine-light: #eef3f0;
-$rule:       #e3e5e2;
-$paper:      #ffffff;
+$careers:    #5e3a8c;
+$ventures:   #d9501e;
+$transition: #0b7f78;
 
-$font-family-sans-serif: "Inter", "Noto Sans KR", -apple-system, sans-serif;
-$font-family-serif:      "Source Serif 4", "Noto Serif KR", Georgia, serif;
+$display: "Hahmlet", "Nanum Myeongjo", Georgia, serif;
+$font-family-sans-serif: "IBM Plex Sans", "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
 
-$body-color: $ink;
-$body-bg: $paper;
-$link-color: $pine;
-$navbar-bg: $paper;
-$navbar-fg: $ink;
 $font-size-root: 17px;
+$line-height-base: 1.65;
+$headings-font-family: $display;
+$headings-font-weight: 600;
+$headings-line-height: 1.28;
+$headings-color: $pine;
+
+$body-bg: $mint;
+$body-color: $ink;
+$link-color: $pine;
+$link-weight: inherit;
+$border-color: $rule;
+$navbar-bg: $mint;
+$navbar-fg: $pine;
+$navbar-hl: $pine;
+$footer-bg: $pine;
+$footer-fg: $pine-pale;
+$toc-color: $pine;
+$toc-font-size: 0.86rem;
+$table-striped-bg: rgba(23, 63, 53, 0.045);
+$table-hover-bg: rgba(23, 63, 53, 0.08);
+$code-bg: $mint-deep;
+$code-color: $pine;
 
 /*-- scss:rules --*/
 
-h1, h2, h3, .navbar-brand, .about-entity .about-title {
-  font-family: $font-family-serif;
+:root {
+  --mint: #{$mint};
+  --pine: #{$pine};
+  --muted: #{$ink-muted};
+  --strand: #{$pine};
+  --gutter: clamp(1.3rem, 4vw, 2.6rem);
+  --wide: 1260px;
+  --shelf: 6px;
+}
+.strand-careers    { --strand: #{$careers}; }
+.strand-ventures   { --strand: #{$ventures}; }
+.strand-transition { --strand: #{$transition}; }
+.strand-wider      { --strand: #{$pine}; }
+
+// ------------------------------------------------------------ 글자
+
+body {
+  font-synthesis: none;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4 { letter-spacing: -0.012em; text-wrap: balance; }
+h1 { font-size: 2.35rem; }
+h2 { font-size: 1.62rem; }
+h3 { font-size: 1.14rem; }
+h2, h2.anchored { margin-top: 3.4rem; margin-bottom: 1rem; padding-bottom: 0; border-bottom: 0; }
+// Quarto 기본 규칙보다 우선하도록 :not(#_), #_ 로 우선순위만 높인다.
+#quarto-content main > section:first-of-type > h2:not(#_) { margin-top: 2.8rem; }
+#quarto-content :is(.home-section, .section-head, .feature, .book, .report, #_) h2 { margin-top: 0; }
+p { text-wrap: pretty; }
+.nb { white-space: nowrap; }
+cite, em { font-style: italic; }
+:lang(ko) cite, cite :lang(ko), cite:lang(ko), em :lang(ko) { font-style: normal; }
+
+a { text-decoration-color: rgba($pine, 0.35); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-color: currentColor; text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid $transition; outline-offset: 3px; border-radius: 2px; }
+
+// ------------------------------------------------------------ 위아래 띠
+
+.navbar { padding-block: 0.6rem; font-size: 0.93rem; box-shadow: none; }
+.navbar-brand, .navbar-title { font-family: $display; font-weight: 600; font-size: 1.12rem; letter-spacing: -0.01em; }
+.navbar .nav-link { white-space: nowrap; color: $pine; padding-inline: 0.62rem; text-decoration: none; }
+.navbar .nav-link:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.45em; }
+.navbar .nav-link.active {
   font-weight: 600;
-  letter-spacing: -0.012em;
+  text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 0.45em;
+}
+.navbar-toggler { border-color: rgba($pine, 0.35); }
+#quarto-header > nav.navbar { padding-inline: 0; }
+.navbar > .navbar-container { width: min(var(--wide), 100% - 2 * var(--gutter)); margin-inline: auto; padding-inline: 0; }
+@media (max-width: 1199.98px) {
+  .navbar .navbar-toggler { order: 1; margin: 0; }
+  .navbar .navbar-container > .navbar-brand-container { order: 2; margin: 0 auto 0 0.8rem !important; }
+  .navbar #quarto-search { order: 4; margin: 0 !important; }
+  .navbar .navbar-collapse { order: 5; }
 }
 
-h1 { font-size: 2.1rem; line-height: 1.25; }
-h2 {
-  font-size: 1.4rem;
-  margin-top: 2.6rem;
-  padding-bottom: 0.4rem;
-  border-bottom: 1px solid $rule;
+// 모든 페이지의 왼쪽 시작선을 첫 화면과 맞춘다. 목차는 오른쪽 끝에 둔다.
+@media (min-width: 768px) {
+  #quarto-content.page-columns {
+    grid-template-columns:
+      [screen-start] max(var(--gutter), calc((100% - var(--wide)) / 2))
+      [screen-start-inset page-start page-start-inset body-start-outset body-start body-content-start] minmax(0, 1fr)
+      [body-content-end body-end body-end-outset page-end-inset page-end] max(var(--gutter), calc((100% - var(--wide)) / 2))
+      [screen-end-inset screen-end];
+  }
+  #quarto-content.page-columns > main.content { grid-column: body-content-start / body-content-end; }
+  #quarto-content.page-columns > #quarto-margin-sidebar { display: none; }
+}
+@media (min-width: 992px) {
+  body:not(.fullcontent) #quarto-content.page-columns {
+    grid-template-columns:
+      [screen-start] max(var(--gutter), calc((100% - var(--wide)) / 2))
+      [screen-start-inset page-start page-start-inset body-start-outset body-start body-content-start] minmax(0, 48.5rem)
+      [body-content-end body-end body-end-outset] minmax(2rem, 1fr)
+      [toc-start] 13.5rem
+      [page-end-inset page-end] max(var(--gutter), calc((100% - var(--wide)) / 2))
+      [screen-end-inset screen-end];
+  }
+  #quarto-content.page-columns > #quarto-margin-sidebar { display: block; grid-column: toc-start / page-end; padding-inline: 0; }
 }
 
-body { line-height: 1.72; }
-p { margin-bottom: 1.15rem; }
+.footer, .nav-footer { background: $pine; color: $pine-pale; }
+footer.footer .nav-footer { font-size: 0.86rem; padding: 1.6rem max(var(--gutter), calc((100% - var(--wide)) / 2)); border-top: 0; }
+.nav-footer a { color: #fff; }
 
-.navbar { border-bottom: 1px solid $rule; }
-.navbar-brand { font-size: 1.15rem; }
+// ------------------------------------------------------------ 표지와 선반
+// 모든 표지는 자기 연구 주제 색의 선 위에 서 있다.
 
-a { text-decoration-thickness: 1px; text-underline-offset: 2px; }
-
-// Publication entries: hanging indent, the convention readers expect in a CV.
-.csl-entry {
-  margin-bottom: 1rem;
-  padding-left: 1.6rem;
-  text-indent: -1.6rem;
+.cover {
+  display: block; width: auto; height: auto; max-width: 100%;
+  background: #fff; border-radius: 1px;
+  box-shadow: 0 0 0 1px rgba($pine, 0.13), 2px 0 5px -2px rgba($pine, 0.35);
 }
-
-// Year markers in the publication list
-.pub-year {
-  font-family: $font-family-sans-serif;
-  font-size: 0.78rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: $ink-muted;
+.cover-type {
+  display: flex; flex-direction: column; justify-content: space-between;
+  aspect-ratio: 1 / 1.4; padding: 0.55rem 0.5rem 0.5rem;
+  border-top: 5px solid var(--strand);
+  color: $pine; line-height: 1.24; overflow: hidden;
 }
+.cover-type-title { font-family: $display; font-weight: 600; font-size: 0.68rem; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 6; overflow: hidden; }
+.cover-type-venue { font-size: 0.55rem; color: $ink-muted; }
+.stand { display: block; border-bottom: var(--shelf) solid var(--strand); }
 
-.callout { border-left-color: $pine; }
+.hero + .home-section { margin-top: 0; }
+.shelves { margin-top: clamp(4rem, 7vw, 6rem); }
+.shelves, .home-section, .hero, .feature-inner { width: min(var(--wide), 100% - 2 * var(--gutter)); margin-inline: auto; }
 
-blockquote {
-  border-left: 2px solid $pine;
-  background: $pine-light;
-  padding: 0.9rem 1.2rem;
-  font-size: 0.96rem;
+.section-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0.5rem 3rem; align-items: end; margin-bottom: 2.4rem; }
+.section-head h2 { margin: 0; font-size: clamp(1.7rem, 3vw, 2.2rem); }
+.section-head p { margin: 0; color: $ink-muted; max-width: 34rem; }
+
+.shelf { display: grid; grid-template-columns: 232px minmax(0, 1fr); gap: 2.4rem; margin-bottom: 3.2rem; scroll-margin-top: 5rem; }
+.shelf-head h3 { margin: 0 0 0.55rem; font-size: 1.24rem; }
+.shelf-head h3::before { content: ""; display: block; width: 2.6rem; height: var(--shelf); margin-bottom: 0.85rem; background: var(--strand); }
+.shelf-head p { margin: 0 0 0.6rem; font-size: 0.92rem; line-height: 1.55; }
+.shelf-tally { color: $ink-muted; }
+@media (min-width: 992px) { .shelf-head { position: sticky; top: 5.5rem; align-self: start; } }
+
+.shelf-row {
+  --row: 204px;
+  display: flex; flex-wrap: wrap; align-content: flex-start; column-gap: 12px;
+  margin: 0; padding: 0; list-style: none;
+  background: repeating-linear-gradient(to bottom, transparent 0 calc(var(--row) - var(--shelf)), var(--strand) calc(var(--row) - var(--shelf)) var(--row));
+}
+.shelf-row li { display: flex; align-items: flex-end; height: var(--row); margin: 0; padding-bottom: var(--shelf); }
+.work { position: relative; display: block; text-decoration: none; }
+.work .cover { width: auto; max-width: none; transform-origin: 50% 100%; transition: transform 0.18s ease-out; }
+.work-article .cover { height: 138px; }
+.work-report .cover { height: 152px; }
+.work-report .cover-wide { height: 112px; }
+.work-book .cover { height: 176px; }
+.work .cover-type { width: 98px; aspect-ratio: auto; }
+.work:hover .cover, .work:focus-visible .cover { transform: translateY(-7px); }
+
+.cap {
+  display: none; position: absolute; z-index: 5; left: 50%; bottom: calc(100% + 15px);
+  width: max-content; max-width: 290px; padding: 0.6rem 0.8rem 0.65rem;
+  transform: translateX(calc(-50% + var(--nudge, 0px)));
+  background: $pine; color: #fff; font-size: 0.84rem; line-height: 1.42;
+  pointer-events: none;
+}
+.cap-title, .cap-venue { display: block; }
+.cap-venue { margin-top: 0.25rem; color: $pine-pale; font-size: 0.78rem; }
+.work:hover .cap, .work:focus-visible .cap { display: block; }
+#quarto-document-content { overflow-x: clip; }
+
+// ------------------------------------------------------------ 첫 화면
+
+// 이름은 윗줄 전체에 걸치고, 그 아래 왼쪽에 연구 질문이, 오른쪽 선반에 책과 사진이 나란히 선다.
+.hero {
+  --portrait: clamp(250px, 21vw, 292px);
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 2.6rem;
+  margin-top: clamp(1.5rem, 3.4vw, 3rem); margin-bottom: clamp(3rem, 5vw, 4.4rem);
+  border-bottom: 10px solid $pine;
+}
+.hero-name { grid-column: 1 / -1; grid-row: 1; padding-right: calc(var(--portrait) + 1.5rem); }
+.hero-text { grid-column: 1; grid-row: 2; padding-bottom: 2.3rem; }
+.hero-shelf { grid-column: 2; grid-row: 1 / 3; align-self: end; display: flex; align-items: flex-end; gap: 14px; }
+.hero-shelf .work { flex: none; }
+.hero-shelf .work .cover { height: 218px; }
+.hero-shelf .work + .work .cover { height: 262px; }
+.portrait { display: block; flex: none; width: var(--portrait); height: auto; box-shadow: 0 0 0 1px rgba($pine, 0.13), 3px 0 9px -3px rgba($pine, 0.4); }
+.hero h1 { display: flex; flex-wrap: wrap; column-gap: 0.26em; margin: 0 0 0.7rem; font-size: clamp(2.6rem, 5.5vw, 4.5rem); line-height: 1.1; letter-spacing: -0.03em; }
+.hero h1 .name { white-space: nowrap; }
+.hero-role { margin: 0 0 2.1rem; font-size: 1.06rem; }
+.hero-thesis { max-width: 35rem; margin: 0 0 1.1rem; font-family: $display; font-weight: 500; font-size: clamp(1.28rem, 2.15vw, 1.66rem); line-height: 1.5; letter-spacing: -0.012em; color: $pine; }
+.thread.strand-careers, .thread.strand-ventures { white-space: nowrap; }
+.thread { color: inherit; text-decoration-color: var(--strand); text-decoration-thickness: 0.17em; text-underline-offset: 0.2em; text-decoration-skip-ink: none; }
+.thread:hover { text-decoration-color: var(--strand); text-decoration-thickness: 0.3em; }
+.hero-method { max-width: 35rem; margin: 0 0 1.7rem; color: $ink-muted; }
+
+.link-row { display: flex; flex-wrap: wrap; gap: 0.35rem 1.5rem; margin: 0; padding: 0; list-style: none; font-weight: 500; }
+
+.home-section { margin-top: clamp(4rem, 8vw, 6.5rem); }
+.home-section > section > h2, .home-section > h2 { margin: 0 0 1rem; font-size: clamp(1.7rem, 3vw, 2.2rem); }
+.home-section > p, .home-section > section > p { max-width: 42rem; }
+.home-section:last-of-type { margin-bottom: 5rem; }
+
+.findings { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem 3.4rem; margin-top: 2.2rem; }
+.finding { display: grid; grid-template-columns: 122px minmax(0, 1fr); gap: 1.5rem; align-items: start; }
+.finding h3, .finding h4 { margin: 0 0 0.35rem; font-size: 1.07rem; line-height: 1.38; }
+.finding h3 a, .finding h4 a { text-decoration: none; }
+.finding h3 a:hover, .finding h4 a:hover { text-decoration: underline; }
+.finding p { margin: 0 0 0.5rem; font-size: 0.95rem; }
+.venue, .gloss, .note, .byline { margin: 0 0 0.35rem; }
+.venue, .finding .venue { color: $ink-muted; font-size: 0.89rem; }
+.award { font-weight: 600; color: $pine; }
+
+.feature { margin-top: clamp(4.5rem, 9vw, 7.5rem); background: $pine; color: $mint; }
+.feature-inner { display: grid; grid-template-columns: 312px minmax(0, 1fr); gap: clamp(2rem, 6vw, 5rem); align-items: center; }
+.feature-cover { align-self: end; margin-top: -2.4rem; clip-path: inset(-30px -40px 0 -30px); }
+.feature-cover .cover { width: 100%; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25), 10px 0 24px -8px rgba(0, 0, 0, 0.55); }
+.feature-text { padding-block: 3.4rem; max-width: 41rem; }
+.feature h2 { margin: 0 0 0.2rem; color: #fff; font-size: clamp(2rem, 4.2vw, 3.1rem); letter-spacing: -0.03em; }
+.feature-sub { margin-bottom: 1.4rem; font-family: $display; font-weight: 500; font-size: 1.16rem; }
+.feature .link-row { margin-top: 1.7rem; }
+.feature a { color: #fff; text-decoration-color: rgba(255, 255, 255, 0.5); }
+
+.path { display: flex; gap: 0 3px; margin: 2.4rem 0 0; padding: 0; list-style: none; }
+.path li { flex: var(--span) 1 0; min-width: 0; margin: 0; padding: 0.8rem 0.7rem 0 0; border-top: var(--shelf) solid $pine; }
+.path li:last-child { border-top-color: $transition; }
+.path p { margin: 0; line-height: 1.4; text-wrap: wrap; }
+.path .path-when { margin-bottom: 0.3rem; font-family: $display; font-weight: 600; color: $pine; }
+.path-org { font-size: 0.9rem; font-weight: 500; }
+.path .path-did { margin-top: 0.25rem; font-size: 0.86rem; color: $ink-muted; }
+
+.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.7rem 2.8rem; margin: 1.6rem 0 0; }
+.facts dt { margin: 0 0 0.2rem; font-weight: 600; color: $pine; }
+.facts dd { margin: 0; font-size: 0.94rem; line-height: 1.55; }
+
+.videos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem 1.6rem; margin-top: 1.8rem; }
+.video { position: relative; }
+.still { display: block; }
+.video img { display: block; width: 100%; height: auto; border-bottom: var(--shelf) solid $pine; }
+.play { position: absolute; left: 0; width: 2.3rem; height: 1.9rem; background: $pine; }
+.play::after { content: ""; position: absolute; inset: 0; margin: auto; width: 0.72rem; height: 0.86rem; background: #fff; clip-path: polygon(0 0, 100% 50%, 0 100%); }
+.video h3, .video p { padding-left: 3.1rem; }
+.video h3 { margin: 0.6rem 0 0.35rem; font-size: 0.98rem; line-height: 1.42; }
+.video h3 a { text-decoration: none; }
+.video h3 a:hover { text-decoration: underline; }
+.video .gloss, .video .venue { font-size: 0.86rem; }
+
+.same-name { padding-top: 1.4rem; border-top: 1px solid $rule; color: $ink-muted; font-size: 0.93rem; }
+.same-name p { max-width: 48rem; margin: 0; }
+.same-name a { white-space: nowrap; }
+
+// ------------------------------------------------------------ 안쪽 페이지
+
+.quarto-title-block .quarto-title { margin-bottom: 0; }
+.quarto-title h1.title { margin-top: 0.6rem; font-size: clamp(2.2rem, 4.6vw, 3.1rem); letter-spacing: -0.025em; }
+#title-block-header.quarto-title-block.default .description { margin-top: 0.55rem; font-size: 1.14rem; line-height: 1.55; color: $ink; max-width: 44rem; }
+.quarto-title-meta-heading { text-transform: none !important; opacity: 1 !important; color: $ink-muted; }
+#quarto-margin-sidebar { padding-top: 2.4rem; }
+#TOC, .sidebar nav[role="doc-toc"] { font-size: 0.86rem; }
+.sidebar nav[role="doc-toc"] ul { border-left: 0; }
+.sidebar nav[role="doc-toc"] ul > li > a { border-left: 3px solid transparent; }
+.sidebar nav[role="doc-toc"] ul > li > a.active, .sidebar nav[role="doc-toc"] ul > li > a:hover { border-left-color: $pine; color: $pine !important; }
+
+.legend { display: grid; grid-template-columns: repeat(2, max-content); justify-items: stretch; gap: 0.7rem 0.55rem; margin: 1.6rem 0 0; padding: 0; list-style: none; font-size: 0.9rem; }
+.legend li { margin: 0; }
+.legend button, .legend li:not(:has(button)) { width: 100%; text-align: left; padding: 0.32rem 0.7rem 0.3rem; border: 0; border-bottom: 4px solid var(--strand); background: transparent; color: $pine; font: inherit; }
+.legend button { cursor: pointer; }
+.legend button:hover { background: $mint-deep; }
+.legend button[aria-pressed="true"] { background: var(--strand); color: #fff; }
+
+.entries { display: grid; gap: 2.5rem; margin-top: 1.4rem; }
+.entry { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 1.7rem; align-items: start; scroll-margin-top: 5.5rem; }
+.entry[hidden] { display: none; }
+.entry h3, .entry h4 { margin: 0 0 0.3rem; font-size: 1.11rem; line-height: 1.42; }
+.entry h3 a, .entry h4 a { text-decoration: none; }
+.entry h3 a:hover, .entry h4 a:hover { text-decoration: underline; }
+.entry p { margin: 0 0 0.32rem; font-size: 0.95rem; }
+.entry .byline strong { font-weight: 600; color: $pine; }
+.entry .says { margin: 0.6rem 0; padding-left: 0.9rem; border-left: 3px solid var(--strand); }
+.entry .note, .links { font-size: 0.87rem; }
+.links { margin: 0; overflow-wrap: anywhere; }
+:target { scroll-margin-top: 5.5rem; }
+.entry:target, .book:target, .report:target { outline: 3px solid var(--strand); outline-offset: 0.9rem; }
+
+.books { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4rem 3.4rem; margin-top: 2.6rem; }
+.book { display: grid; grid-template-columns: 188px minmax(0, 1fr); gap: 1.9rem; align-items: end; scroll-margin-top: 6rem; }
+.book-featured { grid-column: 1 / -1; grid-template-columns: 330px minmax(0, 41rem); gap: 3.2rem; }
+.book .cover { width: 100%; }
+.book-body { padding-bottom: var(--shelf); }
+.book h2 { margin: 0 0 0.25rem; font-size: 1.42rem; }
+.book-featured h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); }
+.book-sub { margin: 0 0 0.6rem; font-family: $display; font-weight: 500; }
+.book p { margin-bottom: 0.55rem; }
+
+.reports { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2.6rem 2.2rem; margin-top: 1.6rem; }
+// 해가 바뀌는 첫 보고서 위에만 연도를 적고, 나머지는 같은 높이를 비워 둔다.
+.report { position: relative; display: flex; flex-direction: column; padding-top: 2.4rem; scroll-margin-top: 6rem; }
+.report-year { position: absolute; top: 0; left: 0; margin: 0; font-size: 1.3rem; }
+.report .stand { display: flex; align-items: flex-end; height: 262px; margin-bottom: 0.9rem; }
+.report .cover { max-height: 250px; width: auto; }
+.report h3 { margin: 0 0 0.35rem; font-size: 1.02rem; line-height: 1.42; }
+.report h3 a { text-decoration: none; }
+.report h3 a:hover { text-decoration: underline; }
+.report p { font-size: 0.89rem; line-height: 1.52; }
+
+.presses { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.2rem 3.4rem; margin-top: 1.4rem; }
+.press { display: grid; grid-template-columns: 118px minmax(0, 1fr); gap: 1.6rem; align-items: start; }
+.press-thumb { display: block; color: inherit; text-decoration: none; }
+.press-thumb .cover { width: 100%; }
+.clip { display: block; padding: 0.55rem 0.6rem 0.7rem; background: #fff; box-shadow: 0 0 0 1px rgba($pine, 0.13); }
+.clip-name { display: block; padding-bottom: 0.32rem; margin-bottom: 0.38rem; border-bottom: 2px solid $pine; font-weight: 600; font-size: 0.66rem; line-height: 1.3; color: $pine; }
+.clip-title { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; font-family: $display; font-weight: 600; font-size: 0.72rem; line-height: 1.42; color: $pine; }
+.press h3 { margin: 0 0 0.3rem; font-size: 1.05rem; line-height: 1.42; }
+.press h3 a { text-decoration: none; }
+.press h3 a:hover { text-decoration: underline; }
+.press p { font-size: 0.93rem; }
+
+.page-research .findings { grid-template-columns: minmax(0, 1fr); gap: 2.4rem; }
+.page-research section[class*="strand-"] > h2::before { content: ""; display: block; width: 4rem; height: var(--shelf); margin-bottom: 0.9rem; background: var(--strand); }
+
+// 이력서: 연도를 왼쪽 열에 둔다
+.cv dl { margin-bottom: 0; }
+.cv dt { position: relative; margin-top: 1.25rem; padding-left: 10.4rem; font-weight: 400; }
+.cv dt strong { font-weight: 600; color: $pine; }
+.cv dd { margin: 0.15rem 0 0; padding-left: 10.4rem; font-size: 0.95rem; }
+.cv .when { position: absolute; left: 0; white-space: nowrap; color: $ink-muted; font-size: 0.92rem; font-variant-numeric: tabular-nums; }
+.cv .by-year dl { display: grid; grid-template-columns: 10.4rem minmax(0, 1fr); }
+.cv .by-year dt { grid-column: 1; margin: 0; padding: 0.55rem 0 0; color: $ink-muted; font-size: 0.92rem; font-variant-numeric: tabular-nums; }
+.cv .by-year dd { grid-column: 2; margin: 0; padding: 0 0 0.25rem; }
+.cv .by-year dt + dd { padding-top: 0.55rem; }
+.cv table { font-size: 0.89rem; }
+
+// 글 목록
+.quarto-listing-default { margin-top: 2.4rem; }
+.quarto-listing-default .listing-title a, .listing-title { font-family: $display; }
+div.quarto-post { flex-direction: row; }
+div.quarto-post .metadata { order: 0; flex: 0 0 9rem; color: $ink-muted; font-size: 0.86rem; }
+div.quarto-post .body .listing-description { margin-top: 0.4rem; }
+.quarto-post .listing-categories .listing-category, .quarto-category { color: $ink-muted !important; border-color: $rule !important; text-transform: none !important; font-size: 0.78rem !important; opacity: 1 !important; }
+
+@media (max-width: 1239.98px) {
+  .hero-shelf .work:first-child { display: none; }
+}
+@media (max-width: 1099.98px) {
+  .reports { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 991.98px) {
+  .books, .presses { grid-template-columns: minmax(0, 1fr); }
+  .hero-shelf .work:first-child { display: block; }
+  .shelf { grid-template-columns: minmax(0, 1fr); gap: 0.6rem; }
+  .shelf-row { flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); scroll-padding-inline: var(--gutter); scrollbar-width: thin; scrollbar-color: $rule transparent; }
+  .shelf-row li { flex: none; }
+  .cap, .on-hover { display: none !important; }
+  .hero { grid-template-columns: minmax(0, 1fr); }
+  .hero-name { padding-right: 0; }
+  .hero-text { grid-row: 2; padding-bottom: 1.8rem; }
+  .hero-shelf { grid-column: 1; grid-row: 3; }
+  .portrait { order: -1; }
+  .section-head { grid-template-columns: minmax(0, 1fr); }
+  .videos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .findings { grid-template-columns: minmax(0, 1fr); }
+  .path { flex-direction: column; gap: 1.1rem; }
+  .path li { padding: 0 0 0 1rem; border-top: 0; border-left: var(--shelf) solid $pine; }
+  .path li:last-child { border-left-color: $transition; }
+}
+@media (max-width: 767.98px) {
+  .hero { --portrait: min(48vw, 230px); }
+  .hero-shelf { gap: 10px; }
+  .hero-shelf .work:first-child { display: none; }
+  .hero-shelf .work + .work .cover { height: min(50vw, 236px); }
+  .feature-inner { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .feature-cover { width: 200px; }
+  .feature-text { padding-block: 1.8rem 3rem; }
+  .reports { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.4rem 1.2rem; }
+  .report .stand { height: 206px; }
+  .report .cover { max-height: 196px; }
+  .book, .book-featured { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; }
+  .book .stand { width: 190px; }
+  .book-featured .stand { width: 230px; }
+}
+@media screen and (max-width: 767.98px) {
+  .cv dt, .cv dd { padding-left: 0; }
+  .cv .when { position: static; display: block; width: auto; }
+  .cv .by-year dl { grid-template-columns: 3.6rem minmax(0, 1fr); }
+  // 연구과제 표는 과제마다 한 묶음으로 쌓는다.
+  .cv table, .cv caption, .cv tbody, .cv tr { display: block; width: 100%; }
+  .cv thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+  .cv tbody { border: 0; }
+  .cv tr { padding: 0.75rem 0; border-top: 1px solid $rule; }
+  .cv tbody td { display: block; padding: 0; border: 0; background: none; box-shadow: none; }
+  .cv tbody td:first-child { color: $ink-muted; }
+  .cv tbody td:nth-child(2) { font-weight: 500; }
+  .cv tbody td:nth-child(n+3) { display: inline; color: $ink-muted; }
+  .cv tbody td:nth-child(3)::after { content: ", "; }
+}
+@media (max-width: 575.98px) {
+  .videos, .facts { grid-template-columns: minmax(0, 1fr); }
+  .legend { grid-template-columns: max-content; }
+  .entry, .finding, .press { grid-template-columns: 84px minmax(0, 1fr); gap: 1.05rem; }
+  .cover-type { padding: 0.4rem 0.4rem; }
+  .entry .cover-type-title, .finding .cover-type-title { font-size: 0.55rem; }
+  .clip-title { -webkit-line-clamp: 5; font-size: 0.64rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  * { animation: none !important; transition: none !important; }
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+@media print {
+  @page { margin: 18mm 16mm; }
+  :root { font-size: 10pt; }
+  body { padding-top: 0 !important; background: #fff; color: #000; }
+  #quarto-header, #quarto-margin-sidebar, .footer, .nav-footer, .legend, .videos .play { display: none !important; }
+  h2, h3, h4, .cv dt { break-after: avoid; }
+  .entries, .presses { display: block; }
+  .entry, .press { margin-bottom: 1.6rem; }
+  .entry, .report, .press, .cv dt, .cv dd, .cv tr { break-inside: avoid; }
+  a { text-decoration: none; }
 }

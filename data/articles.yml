@@ -1,0 +1,591 @@
+# 학술지 논문. 최신 논문을 위에 추가한다.
+#
+# id        사이트 안의 주소(publications.html#id)이자 표지 파일 이름(images/covers/<id>.webp)
+# strand    careers(경력·인적자본) | ventures(스케일업·벤처금융) | transition(녹색·디지털 전환) | wider(그 밖)
+# group     press(게재 예정) | ssci | kci
+# role      sole(단독) | first(제1) | corresponding(교신) | coauthor(공동)
+# title_en  학술지가 공식으로 붙인 영문 제목
+# finding   초록에 근거한 한두 문장 요약. 인과가 아니라 관련성으로 쓴다. 없으면 생략한다.
+# selected  첫 화면의 대표 논문. 숫자가 작을수록 먼저 나온다.
+# 표지 파일이 없으면 제목으로 만든 표지가 자동으로 들어간다.
+
+- id: apjis-2026
+  strand: transition
+  group: press
+  role: first
+  year: 2026
+  date: 2026-12-31
+  title: "When trusted alerts become fatiguing: Resistance profiles to a national public alert service"
+  authors: [Kyu-Sun Choi, C.-M. Gu]
+  journal: Asia Pacific Journal of Information Systems
+  volume: 36
+  issue: 4
+  index: Scopus
+  note: Accepted October 20, 2026. Scheduled for publication December 31, 2026.
+  finding: >-
+    Examines why residents come to resist a national public alert service they otherwise trust,
+    with message fatigue as the central mechanism and latent profiles of resistance.
+
+- id: ajip-2026
+  strand: careers
+  group: kci
+  role: sole
+  year: 2026
+  date: 2026-10
+  title: "Retraining intentions in STEM during digital transformation: Psychological safety’s indirect paths via personal resources and generational differences"
+  authors: [Kyu-Sun Choi]
+  journal: Asian Journal of Innovation and Policy
+  volume: 15
+  issue: 2
+  pages: 142–189
+  doi: 10.7545/ajip.2026.15.2.142
+  index: KCI
+  finding: >-
+    Among 2,000 science and technology professionals, psychological safety had no significant direct
+    association with retraining intentions. The association ran through resilience, perceived skill
+    imbalance and professional orientation, and the last of these routes differed between younger and
+    longer-serving staff.
+
+- id: ier-2026
+  strand: ventures
+  group: kci
+  role: corresponding
+  year: 2026
+  date: 2026-06-30
+  title: "기술이전 기업의 역량은 어떻게 성과로 전환되는가: 신제품 개발, 재무성과에 있어서 기술 흡수역량의 매개효과"
+  title_en: "Translating capabilities into performance in technology recipient firms: The mediating effect of absorptive capacity on new product development and financial performance"
+  authors: [박소연, 송후섭, 김성은, 최규선]
+  journal: 혁신기업연구
+  journal_en: Innovation Enterprise Research
+  volume: 11
+  issue: 3
+  pages: 383–401
+  doi: 10.37297/IER.2026.6.11.3.383
+  index: KCI
+  finding: >-
+    In firms that took over public technology, marketing, technology-convergence and research
+    capabilities were all associated with absorptive capacity, which was directly associated with
+    financial performance but not with new product performance.
+
+- id: jdoc-2026
+  strand: wider
+  group: ssci
+  role: coauthor
+  year: 2026
+  date: 2026-05-28
+  title: "Self-stigma and health information behaviour among dementia caregivers: Evidence from South Korea"
+  authors: [Myung Soo Kam, Yong Jeong Yi, Kyu-Sun Choi]
+  journal: Journal of Documentation
+  volume: 82
+  issue: 6
+  pages: 1445–1465
+  doi: 10.1108/JD-11-2025-0334
+  index: SSCI
+  finding: >-
+    Among 211 family caregivers of people with dementia, anticipated discrimination was associated
+    with lower confidence in finding health information, and disclosure-related stigma with lower
+    confidence in evaluating it.
+
+- id: spp-2026
+  strand: careers
+  selected: 1
+  group: ssci
+  role: first
+  year: 2026
+  date: 2026-05-11
+  title: "How does career development support transform personal, social, and organizational resources into STEM researchers’ passions?"
+  authors: [Kyu-Sun Choi, Ohsung Kwon]
+  journal: Science and Public Policy
+  pages: scag047
+  doi: 10.1093/scipol/scag047
+  index: SSCI
+  finding: >-
+    In a nationally representative survey of 1,000 Korean STEM researchers, high job engagement was
+    unlikely without adequate psychological capital, whatever other support was present. Perceived
+    career development support linked organizational culture and psychological capital to engagement.
+  finding_ko: >-
+    전국 대표 표본으로 국내 이공계 연구자 1,000명을 조사한 결과, 다른 지원이 있더라도 심리적 자본이 충분하지
+    않으면 직무열의가 높은 경우가 드물었습니다. 조직문화와 심리적 자본은 연구자가 체감하는 경력개발 지원을 거쳐
+    직무열의와 연결되었습니다.
+- id: kmr-2025
+  strand: transition
+  selected: 5
+  group: kci
+  role: first
+  year: 2025
+  date: 2025-12-31
+  title: "What drives smart tech choices? Comparing manufacturing and service firms’ journey into intelligent IT"
+  authors: [Kyu-Sun Choi, So-Youn Park]
+  journal: 경영학연구
+  journal_en: Korean Management Review
+  volume: 54
+  issue: 6
+  pages: 1563–1592
+  doi: 10.17287/kmr.2025.54.6.1563
+  index: KCI 우수등재
+  note: Accepted for indexing in Scopus (2026).
+  finding: >-
+    In a survey of 316 managers, digital literacy was associated with the intention to use intelligent
+    IT in both manufacturing and services, but through different paths. In services, privacy concerns
+    weakened the link.
+  finding_ko: >-
+    관리자 316명을 조사한 결과, 디지털 리터러시는 제조업과 서비스업 모두에서 지능형 정보기술을 사용하려는 의도와
+    관련이 있었지만 경로는 서로 달랐습니다. 서비스업에서는 개인정보에 대한 우려가 그 관계를 약하게 만들었습니다.
+- id: kjhrd-2025
+  strand: careers
+  selected: 2
+  group: kci
+  role: first
+  year: 2025
+  date: 2025-11-30
+  title: "중장년 과학기술인력의 고용가능성과 혁신행동에 대한 자원보존이론적 접근: 조절효과 검증 및 K-means 군집 분석"
+  title_en: "A resource conservation theory approach to the employability and innovative behavior of upper middle-aged scientists and engineers: Verification of moderating effects and K-means analysis"
+  authors: [최규선, 김찬우]
+  journal: 인적자원개발연구
+  journal_en: Korean Journal of Human Resource Development
+  volume: 28
+  issue: 4
+  pages: 121–168
+  doi: 10.24991/KJHRD.2025.11.30.121.168
+  index: KCI
+  award: Outstanding Paper Award for the conference version, Korean Association of Human Resource Development and KIRD (2025)
+  award_ko: 발표 논문으로 한국인적자원개발학회·국가과학기술인력개발원 우수논문상(2025)
+  finding: >-
+    Career development support was associated with innovative behaviour through employability. Among
+    staff aged 45 and over, cluster analysis found three groups with different levels of employability,
+    which also differed by job position.
+  finding_ko: >-
+    경력개발 지원은 고용가능성을 매개로 혁신행동과 연결되었습니다. 45세 이상 인력은 고용가능성 수준에 따라 세
+    집단으로 나뉘었고, 집단별로 직위에도 차이가 있었습니다.
+- id: jdes-2025
+  strand: transition
+  selected: 6
+  group: kci
+  role: sole
+  year: 2025
+  date: 2025-09-12
+  title: "개인정보 제공 수용성에 대한 심리적 요인의 영향: 프라이버시 망설임, 통제, 알고리즘 책임 인식을 중심으로"
+  title_en: "The influence of psychological factors on the acceptance of personal information provision: Focusing on privacy-induced hesitation, belief in digital privacy control, and perceived algorithmic accountability"
+  authors: [최규선]
+  journal: 디지털경제사회연구
+  volume: 3
+  issue: 1
+  pages: 7–34
+  doi: 10.23388/JDES.2025.3.1.003
+  index: KCI 등재후보
+  finding: >-
+    Perceived control over privacy was associated with accepting personal data requests by way of perceived
+    algorithmic accountability, whatever the user’s digital literacy. Only among less digitally literate users did a
+    stronger sense of control go with lower acceptance.
+  finding_ko: >-
+    개인정보를 스스로 통제할 수 있다는 인식은 알고리즘이 책임 있게 운영된다는 인식을 거쳐 개인정보 제공 수용성과
+    연결되었고, 이 경로는 디지털 리터러시 수준과 관계없이 나타났습니다. 통제 인식이 오히려 수용성을 낮추는 관계는
+    디지털 리터러시가 낮은 집단에서만 나타났습니다.
+- id: apjbve-2025-cvc
+  strand: ventures
+  selected: 3
+  group: kci
+  role: first
+  year: 2025
+  date: 2025-08-31
+  title: "CVC의 딥테크 스타트업 투자 결정요인 도출: fsQCA 및 IPA 기반 투자자 비교 분석"
+  title_en: "Identification of investment decision factors for deep tech startups from a corporate venture capital perspective: A comparative analysis by investor type using fsQCA and IPA"
+  authors: [최규선, 정석환, 김민석]
+  journal: 벤처창업연구
+  journal_en: Asia-Pacific Journal of Business Venturing and Entrepreneurship
+  volume: 20
+  issue: 4
+  pages: 215–232
+  doi: 10.16972/apjbve.20.4.202508.215
+  index: KCI
+  award: Best Paper Award, Korean Society of Business Venturing (2025)
+  award_ko: 한국벤처창업학회 최우수논문상(2025)
+  finding: >-
+    Corporate and other venture investors alike value technological capability in deep-tech startups,
+    but their other criteria diverge. Corporate investors stress metropolitan location and financial
+    stability; the others weigh organizational capability and regional innovativeness, and invest
+    actively outside the capital region.
+  finding_ko: >-
+    기업벤처캐피탈(CVC)과 그 밖의 벤처투자자는 모두 딥테크 스타트업의 기술력을 중시했지만 나머지 판단기준은
+    달랐습니다. CVC는 수도권 입지와 재무 안정성을 중시했고, 그 밖의 투자자는 조직역량과 지역 기반 혁신성을
+    보면서 비수도권에도 적극적으로 투자했습니다.
+- id: apjbve-2025-esg
+  strand: transition
+  group: kci
+  role: corresponding
+  year: 2025
+  date: 2025-06-30
+  title: "벤처기업의 혁신지향성이 ESG 경영을 통해 혁신성과로 이어지는가?"
+  title_en: "The innovation orientation of venture companies lead to innovation performance through ESG management?"
+  authors: [박소연, 최규선]
+  journal: 벤처창업연구
+  journal_en: Asia-Pacific Journal of Business Venturing and Entrepreneurship
+  volume: 20
+  issue: 3
+  pages: 39–53
+  doi: 10.16972/apjbve.20.3.202506.39
+  index: KCI
+
+- id: ier-2025-social
+  strand: transition
+  group: kci
+  role: corresponding
+  year: 2025
+  date: 2025-06-30
+  title: "사회적가치지향성 기반 벤처기업의 ESG경영인식과 경영성과"
+  title_en: "ESG management awareness and management performance of venture companies based on social value orientation"
+  authors: [박소연, 최규선]
+  journal: 혁신기업연구
+  journal_en: Innovation Enterprise Research
+  volume: 10
+  issue: 2
+  pages: 335–358
+  doi: 10.37297/IER.2025.6.10.2.335
+  index: KCI
+
+- id: jvi-2025
+  strand: transition
+  group: kci
+  role: coauthor
+  year: 2025
+  date: 2025-06-30
+  title: "혁신지향적 벤처기업의 ESG 경영과 성과"
+  title_en: "Research on innovation orientation and ESG management performance of venture companies"
+  authors: [이양수, 박소연, 최규선, 현병환]
+  journal: 벤처혁신연구
+  journal_en: Journal of Venture Innovation
+  volume: 8
+  issue: 2
+  pages: 73–92
+  doi: 10.22788/8.2.4
+  index: KCI
+
+- id: ier-2025-senior
+  strand: careers
+  group: kci
+  role: corresponding
+  year: 2025
+  date: 2025-03-31
+  title: "시니어의 경력지향성과 창업 간 관계에 있어서 창업지원의 의미"
+  title_en: "The significance of entrepreneurship support in the relationship between seniors’ career orientation and entrepreneurship"
+  authors: [박소연, 최규선]
+  journal: 혁신기업연구
+  journal_en: Innovation Enterprise Research
+  volume: 10
+  issue: 1
+  pages: 433–456
+  doi: 10.37297/IER.2025.3.10.1.433
+  index: KCI
+
+- id: jsmef-2025
+  strand: transition
+  group: kci
+  role: coauthor
+  year: 2025
+  date: 2025-03-31
+  title: "경영진 지원이 IT 자원 조율 역량, 혁신 역량을 매개로 기업 성과에 미치는 영향"
+  title_en: "The impact of executive support on corporate performance mediated by IT resource coordination capability and innovation capability"
+  authors: [강성일, 최규선, 현병환]
+  journal: 중소기업금융연구
+  volume: 45
+  issue: 1
+  pages: 59–84
+  doi: 10.33219/jsmef.2025.45.1.004
+  index: KCI
+
+- id: innos-2025
+  strand: careers
+  group: kci
+  role: sole
+  year: 2025
+  date: 2025-02-28
+  title: "과학기술 분야 재직자의 혁신 행동을 끌어내는 힘: 공공·민간 조직별 개인·심리적 특성과 직무 열의의 역할 차이"
+  title_en: "What drives innovative behavior in STEM employees? The roles of personal and psychological characteristics and job engagement: A comparison of public and private organizations"
+  authors: [최규선]
+  journal: 한국혁신학회지
+  journal_en: Innovation Studies
+  volume: 20
+  issue: 1
+  pages: 145–182
+  doi: 10.46251/INNOS.2025.2.20.1.145
+  index: KCI
+  award: Best Paper Award for the conference version, Korea Society of Innovation and KIRD (2024)
+  award_ko: 발표 논문으로 한국혁신학회·국가과학기술인력개발원 최우수상(2024)
+  finding: >-
+    Among 2,000 science and technology employees, job engagement was linked to innovative behaviour in
+    public institutes and private firms alike, while transformational leadership showed no direct
+    association.
+
+- id: jkca-2024
+  strand: careers
+  group: kci
+  role: coauthor
+  year: 2024
+  date: 2024-12-31
+  title: "사회적 지지 유형별 자기효능감과 창업의도에 미치는 영향: 성별 차이 분석"
+  title_en: "Analysis of gender differences in the effect of self-efficacy and entrepreneurial intention by types of social support"
+  authors: [옥준우, 최규선, 현병환]
+  journal: 한국콘텐츠학회논문지
+  journal_en: Journal of the Korea Contents Association
+  volume: 24
+  issue: 12
+  pages: 586–603
+  doi: 10.5392/JKCA.2024.24.12.586
+  index: KCI
+
+- id: apjbve-2024
+  strand: careers
+  group: kci
+  role: corresponding
+  year: 2024
+  date: 2024-10-31
+  title: "제2차 베이비붐 세대의 은퇴 준비: 퇴직자의 새로운 시작을 돕는 창업교육 연구"
+  title_en: "Preparing for the second baby boom retirement: A study on entrepreneurship education to support a fresh start for retirees"
+  authors: [박소연, 최규선]
+  journal: 벤처창업연구
+  journal_en: Asia-Pacific Journal of Business Venturing and Entrepreneurship
+  volume: 19
+  issue: 5
+  pages: 231–245
+  doi: 10.16972/apjbve.19.5.202410.231
+  index: KCI
+
+- id: ier-2024
+  strand: transition
+  group: kci
+  role: corresponding
+  year: 2024
+  date: 2024-09-30
+  title: "지속가능경영의 시대, 벤처기업인들이 인식하는 ESG 경영활동"
+  title_en: "In the era of sustainable management, ESG management activities as perceived by venture entrepreneurs"
+  authors: [박소연, 최규선]
+  journal: 혁신기업연구
+  journal_en: Innovation Enterprise Research
+  volume: 9
+  issue: 3
+  pages: 69–92
+  doi: 10.37297/IER.2024.9.9.3.69
+  index: KCI
+
+- id: mcr-2024
+  strand: ventures
+  group: kci
+  role: coauthor
+  year: 2024
+  date: 2024-08-31
+  title: "기업가정신이 기술혁신역량에 미치는 영향: 흡수역량의 매개효과 및 수도권/비수도권 간 비교"
+  title_en: "The effect of entrepreneurship on technological innovation capabilities: The mediating effect of absorptive capacity and comparison between metropolitan/non-metropolitan areas"
+  authors: [이상환, 최규선, 현병환]
+  journal: 경영컨설팅연구
+  volume: 24
+  issue: 4
+  pages: 205–218
+  index: KCI
+
+- id: cluster-2024
+  strand: ventures
+  group: kci
+  role: coauthor
+  year: 2024
+  date: 2024-06-30
+  title: "기업가정신이 경영성과에 미치는 영향: 지역별 흡수역량의 매개효과 중심"
+  title_en: "The impact of entrepreneurial spirit on firm performance: A focus on the mediating effect of regional absorptive capacity"
+  authors: [이상환, 최규선, 현병환]
+  journal: 혁신클러스터연구
+  volume: 14
+  issue: 2
+  pages: 275–301
+  index: KCI
+
+- id: jktis-2024
+  strand: ventures
+  group: kci
+  role: first
+  year: 2024
+  date: 2024-04-30
+  title: "성향점수매칭(PSM) 기반 지역 기술혁신 격차 및 영향력 분석: 수도권 대 비수도권"
+  title_en: "Analyzing regional technological innovation disparities and impacts based on propensity score matching (PSM): Capital vs. non-capital"
+  authors: [최규선, 김방룡]
+  journal: 기술혁신학회지
+  journal_en: Journal of Korea Technology Innovation Society
+  volume: 27
+  issue: 2
+  pages: 309–333
+  doi: 10.35978/jktis.2024.4.27.2.309
+  index: KCI
+  finding: >-
+    Across 18,957 technology firms, those in the capital region scored higher on economic innovation
+    capability, but growing capability was more strongly associated with new jobs outside it.
+
+- id: apjcri-2023
+  strand: ventures
+  group: kci
+  role: sole
+  year: 2023
+  date: 2023-09-30
+  title: "테크 스타트업 연구개발 투자의 사회, 경제적 성과 창출 효과"
+  title_en: "The social and economic impact of investing in R&D for tech startups"
+  authors: [최규선]
+  journal: 아시아태평양융합연구교류논문지
+  journal_en: Asia-pacific Journal of Convergent Research Interchange
+  volume: 9
+  issue: 9
+  pages: 279–299
+  doi: 10.47116/apjcri.2023.09.22
+  index: KCI
+
+- id: mcr-2023
+  strand: ventures
+  group: kci
+  role: first
+  year: 2023
+  date: 2023-08-31
+  title: "테크 스타트업 성과 창출의 핵심: 동적 역량 기반의 비즈니스 모델 구축"
+  title_en: "The key to tech startup performance: Building a dynamic capability-based business model"
+  authors: [최규선, 김혜주]
+  journal: 경영컨설팅연구
+  volume: 23
+  issue: 4
+  pages: 279–293
+  index: KCI
+
+- id: kabe-2023
+  strand: careers
+  group: kci
+  role: corresponding
+  year: 2023
+  date: 2023-08-31
+  title: "아웃플레이스먼트 활성화를 위한 퇴직예정자의 창업의도 연구: 창업자기효능감 매개효과 중심"
+  title_en: "A study on entrepreneurial intentions of expected retirees for activation of outplacement: Focusing on the mediating effect of entrepreneurial self-efficacy"
+  authors: [박소연, 최규선]
+  journal: 경영교육연구
+  journal_en: Korean Business Education Review
+  volume: 38
+  issue: 4
+  pages: 27–59
+  doi: 10.23839/kabe.2023.38.4.27
+  index: KCI
+
+- id: jdmr-2023
+  strand: transition
+  group: kci
+  role: first
+  year: 2023
+  date: 2023-06-30
+  title: "수도권, 비수도권 지역 기술 기반 기업의 지능정보 기술 수용도 연구"
+  title_en: "Comparison of technology adoption: Intelligent information technology of the technology-based companies in the capital region and non-capital regions"
+  authors: [최규선, 박소연]
+  journal: 유통경영학회지
+  journal_en: Journal of Distribution and Management Research
+  volume: 26
+  issue: 3
+  pages: 87–105
+  doi: 10.17961/jdmr.26.03.202306.87
+  index: KCI
+
+- id: md-2023
+  strand: ventures
+  selected: 4
+  group: ssci
+  role: coauthor
+  year: 2023
+  date: 2023-04-25
+  title: "Balancing patent portfolios and R&D efforts: Examining firm performance"
+  authors: [Zhunwoo Kim, Duk Hee Lee, Kyu-Sun Choi, Ohsung Kwon]
+  journal: Management Decision
+  volume: 61
+  issue: 5
+  pages: 1113–1131
+  doi: 10.1108/MD-03-2022-0400
+  index: SSCI
+  finding: >-
+    Across 296 Korean ICT small and medium-sized firms over five years, a more diversified patent
+    portfolio was associated with a lower return on assets. The negative association weakened only
+    where R&D intensity was sufficiently high.
+  finding_ko: >-
+    국내 ICT 중소기업 296개를 5년 동안 분석한 결과, 특허 포트폴리오를 다각화한 기업일수록 총자산이익률이
+    낮았습니다. 이 관계는 연구개발 집약도가 충분히 높은 기업에서만 약해졌습니다.
+- id: jkca-2022
+  strand: ventures
+  group: kci
+  role: sole
+  year: 2022
+  date: 2022-10-31
+  title: "혁신역량과 경영성과에 관한 연구: 기업 소재지별 다중집단분석"
+  title_en: "A study on innovation capability and business performance: Multi-group analysis by company location"
+  authors: [최규선]
+  journal: 한국콘텐츠학회논문지
+  journal_en: Journal of the Korea Contents Association
+  volume: 22
+  issue: 10
+  pages: 703–722
+  doi: 10.5392/jkca.2022.22.10.703
+  index: KCI
+
+- id: kaaba-2022
+  strand: ventures
+  group: kci
+  role: first
+  year: 2022
+  date: 2022-05-31
+  title: "R&D 역량이 혁신행동에 미치는 영향: 기술사업화, 융합역량의 매개효과"
+  title_en: "The effect of R&D capability on corporate’s innovative behavior: Focusing on the mediating effect of technology commercialization and convergence capabilities"
+  authors: [최규선, 김현, 현병환]
+  journal: 대한경영학회지
+  journal_en: Korean Journal of Business Administration
+  volume: 35
+  issue: 5
+  pages: 853–882
+  doi: 10.18032/kaaba.2022.35.5.853
+  index: KCI
+
+- id: jdc-2022
+  strand: transition
+  group: kci
+  role: first
+  year: 2022
+  date: 2022-04-28
+  title: "디지털 전환 시대: 정부지원, 네트워크 역량과 지식공유가 혁신행동을 거쳐 혁신성과에 미치는 영향"
+  title_en: "In the era of digital transformation: The effect of government support, network capability and knowledge sharing on innovation performance through innovative behavior"
+  authors: [최규선, 현병환]
+  journal: 디지털융복합연구
+  journal_en: Journal of Digital Convergence
+  volume: 20
+  issue: 4
+  pages: 353–366
+  doi: 10.14400/JDC.2022.20.4.353
+  index: KCI
+
+- id: kabe-2022
+  strand: ventures
+  group: kci
+  role: first
+  year: 2022
+  date: 2022-04-30
+  title: "네트워크 역량과 지식공유가 혁신행동에 미치는 영향: 개방형 혁신의 매개효과"
+  title_en: "The effect of network capability and knowledge sharing on innovative behavior: Mediating effect of open innovation"
+  authors: [최규선, 현병환]
+  journal: 경영교육연구
+  journal_en: Korean Business Education Review
+  volume: 37
+  issue: 2
+  pages: 343–372
+  doi: 10.23839/kabe.2022.37.2.343
+  index: KCI
+
+- id: jdmr-2022
+  strand: ventures
+  group: kci
+  role: first
+  year: 2022
+  date: 2022-04-30
+  title: "정부지원, 네트워크 및 연구개발 역량이 융합역량에 미치는 영향: 기술사업화 매개효과 중심"
+  title_en: "Effect of government support, network and R&D capability on convergence capability: Focusing on the mediating effect of technology commercialization"
+  authors: [최규선, 김현, 현병환]
+  journal: 유통경영학회지
+  journal_en: Journal of Distribution and Management Research
+  volume: 25
+  issue: 2
+  pages: 47–65
+  doi: 10.17961/jdmr.25.02.202204.47
+  index: KCI

@@ -1,0 +1,10 @@
+---
+title: "Books"
+description: "Books by Kyu-Sun Choi (최규선): the Korean edition of Disciplined Entrepreneurship for Climate and Energy Ventures, and contributions to seven volumes on climate technology and Korean industry strategy."
+toc: false
+body-classes: page-books
+include-in-header:
+  - _generated/head-books.html
+---
+
+{{< part books >}}

@@ -1,0 +1,172 @@
+# 이름, 소속, 식별자, 연구 축, 핵심 사실. 검색엔진과 AI가 읽는 구조화 데이터(JSON-LD, llms.txt)에도 쓰인다.
+# 논문 편수처럼 세어서 나오는 값은 여기에 적지 않는다. 사이트를 만들 때 자동으로 센다.
+
+name: Kyu-Sun Choi
+name_ko: 최규선
+also_written_as: [Kyusun Choi, K.-S. Choi, K. S. Choi, "Choi, Kyu-Sun"]
+degree: PhD
+site: https://kyusunchoi.github.io
+photo: images/profile.png
+email: cascade@ajou.ac.kr
+
+job:
+  title: Research Professor
+  title_ko: 연구교수
+  unit: Graduate School Innovation Center
+  unit_ko: 대학원혁신센터
+  org: Ajou University
+  org_ko: 아주대학교
+  org_url: https://www.ajou.ac.kr
+  org_ids: ["https://ror.org/03tzb2h73", "https://www.wikidata.org/wiki/Q491082"]
+  since: 2026-11
+  place: Suwon, Republic of Korea
+
+ids:
+  orcid: 0000-0001-7960-6547
+  scholar: VaS3VtMAAAAJ
+  scopus: "58094586900"
+  wos: PWH-4696-2026
+  github: kyusunchoi
+
+summary: >-
+  Kyu-Sun Choi (최규선) is a Research Professor at the Graduate School Innovation Center, Ajou University,
+  Republic of Korea. Choi studies why stated commitment so often fails to become realized action in the
+  careers of scientists and engineers, in venture scale-up, and in the green and digital transition.
+summary_ko: >-
+  최규선은 아주대학교 대학원혁신센터 연구교수입니다. 과학기술인력의 경력, 벤처기업의 스케일업, 녹색·디지털
+  전환에서 약속이 왜 실행으로 이어지지 못하는지를 설문 패널과 기업 자료로 실증 연구합니다.
+
+# 이름이 같은 다른 사람과 구별하기 위한 설명
+disambiguation: >-
+  This site is about the innovation and human resource development researcher at Ajou University with
+  ORCID iD 0000-0001-7960-6547. The Korean name 최규선 is shared by other people; the works listed here are
+  only those of this researcher.
+disambiguation_ko: >-
+  이 사이트는 아주대학교에서 과학기술인력, 기술사업화와 벤처, 녹색·디지털 전환을 연구하는 최규선의
+  홈페이지입니다(ORCID 0000-0001-7960-6547). 이름이 같은 다른 분들과는 관계가 없습니다.
+
+knows_about:
+  - STEM workforce development
+  - Human resource development
+  - Employability and sustainable careers
+  - Innovative work behaviour
+  - Deep-tech startups
+  - Corporate venture capital
+  - Technology commercialization
+  - Venture scale-up
+  - Climate tech entrepreneurship
+  - ESG management in venture firms
+  - Digital transformation
+  - Science, technology and innovation policy
+  - Fuzzy-set qualitative comparative analysis (fsQCA)
+  - Partial least squares structural equation modelling (PLS-SEM)
+
+strands:
+  careers:
+    name: Careers and human capital
+    name_ko: 경력과 인적자본
+    phrase: in careers
+    question: >-
+      How do researchers and technical workers turn learning opportunity, organizational support and
+      psychological resources into employability and innovative behaviour, and where does that break down?
+    question_ko: 연구자와 기술인력은 학습 기회와 조직의 지원을 어떻게 고용가능성과 혁신행동으로 바꾸는가
+  ventures:
+    name: Scale-up and venture finance
+    name_ko: 스케일업과 벤처금융
+    phrase: in venture scale-up
+    question: >-
+      Why do ventures that clear early validation stall at scale, and what do investors weigh when the
+      technology is deep and the horizon is long?
+    question_ko: 초기 검증을 통과한 벤처는 왜 성장 단계에서 멈추며, 투자자는 딥테크의 무엇을 보는가
+  transition:
+    name: Green and digital transition
+    name_ko: 녹색·디지털 전환
+    phrase: in the green and digital transition
+    question: >-
+      What makes climate and energy commitments credible, and when does digital transformation help or
+      hinder?
+    question_ko: 기후·에너지 약속은 언제 믿을 만하며, 디지털 전환은 언제 도움이 되고 언제 방해가 되는가
+  wider:
+    name: Wider policy and information research
+    name_ko: 그 밖의 정책·정보 연구
+    question: National and regional R&D plans, industrial statistics, and health information behaviour.
+    question_ko: 국가·지역 연구개발 계획, 산업통계, 건강정보행동
+
+education:
+  - { degree: PhD, field: Convergence Consulting, org: Daejeon University, year: 2023, honour: Valedictorian }
+  - { degree: MS, field: Management of Technology, org: KAIST, year: 2019, honour: Salutatorian }
+  - { degree: BA, field: Library and Information Science, org: Sungkyunkwan University, year: 2014, honour: Valedictorian }
+
+# 첫 화면의 경력 띠. span 은 띠의 너비(대략 햇수)
+path:
+  - { from: 2014, to: 2016, span: 2, org: National Information Society Agency, short: NIA, org_ko: 한국정보화진흥원, did: Public cloud policy, did_ko: 공공 클라우드 정책 }
+  - { from: 2016, to: 2019, span: 3, org: "Institute of Information & Communications Technology Planning & Evaluation", short: IITP, org_ko: 정보통신기획평가원, did: ICT policy analysis, did_ko: ICT 정책분석 }
+  - { from: 2019, to: 2021, span: 2, org: National Security Research Institute, short: NSR, org_ko: 국가보안기술연구소, did: Technology licensing, did_ko: 기술이전·사업화 }
+  - { from: 2021, to: 2023, span: 2, org: "Daejeon Institute of Science & Technology for Enterprise & People", short: DISTEP, org_ko: 대전과학산업진흥원, did: Regional S&T policy and statistics, did_ko: 지역 과학기술정책·통계 }
+  - { from: 2023, to: 2024, span: 1.4, org: "Korea Science & Technology Holdings", short: KST, org_ko: 한국과학기술지주, did: Deep-tech investment, did_ko: 딥테크 투자 }
+  - { from: 2024, to: present, span: 2.2, org: Ajou University, short: Ajou, org_ko: 아주대학교, did: Research and teaching, did_ko: 연구와 교육 }
+
+awards:
+  - Best Paper Award, Korean Society of Business Venturing (2025)
+  - Outstanding Paper Award for a conference paper, Korean Association of Human Resource Development and KIRD (2025)
+  - Best Paper Award for a conference paper, Korea Society of Innovation and KIRD (2024)
+  - President’s Award for Outstanding Research, Daejeon University (2024)
+  - Minister’s Award, Ministry of Science and ICT, KISTI NTIS Data Utilization Competition (2021)
+
+# 첫 화면의 핵심 사실. {articles} 같은 자리는 자동으로 센 값으로 바뀐다.
+facts:
+  - term: Position
+    text: Research Professor, Graduate School Innovation Center, Ajou University, since November 2026
+    href: cv.html#positions
+  - term: Peer-reviewed articles
+    text: "{articles} published, {lead} of them as first or corresponding author; {ssci} in SSCI journals; {press} more accepted"
+    href: publications.html
+  - term: Paper awards
+    text: Best Paper Award, Korean Society of Business Venturing (2025); conference paper awards from the Korean Association of Human Resource Development (2025) and the Korea Society of Innovation (2024)
+    href: cv.html#awards
+  - term: Research grants
+    text: Principal investigator, National Research Foundation of Korea Early-Career Researcher Program in the humanities and social sciences, 2026–2028
+    href: cv.html#grants
+  - term: Policy reports
+    text: "{reports} public reports for national and regional institutions, including IITP, KISTEP, KIRD, KRICT, STEPI and DISTEP"
+    href: reports.html
+  - term: Books
+    text: "A total of {books}, including the Korean edition of Disciplined Entrepreneurship for Climate and Energy Ventures; three were selected as outstanding academic books by the National Academy of Sciences or Sejong Books"
+    href: books.html
+  - term: Teaching
+    text: A-DeepTech Venture Lab, the graduate deep-tech entrepreneurship course at Ajou University, and mentoring for student and faculty founders
+    href: cv.html#teaching
+  - term: Public service
+    text: Appointed member, Address Information Committee (주소정보위원회), Daejeon Metropolitan Government, 20 October 2026 to 19 October 2028
+    href: cv.html#service
+  - term: Review work
+    text: Reviewer of more than 30 manuscripts for Korean innovation and management journals
+    href: cv.html#service
+
+facts_ko:
+  - term: 현직
+    text: 아주대학교 대학원혁신센터 연구교수(2026년 11월부터)
+  - term: 학술논문
+    text: "게재 {articles}편 가운데 제1저자·교신저자 {lead}편, SSCI {ssci}편, 게재 예정 {press}편"
+    href: publications.html
+  - term: 학회 논문상
+    text: 한국벤처창업학회 최우수논문상(2025), 한국인적자원개발학회 학술대회 우수논문상(2025), 한국혁신학회 학술대회 최우수상(2024)
+    href: cv.html#awards
+  - term: 연구과제
+    text: 한국연구재단 인문사회분야 신진연구자지원사업 연구책임자(2026~2028)
+    href: cv.html#grants
+  - term: 정책보고서
+    text: "공개 보고서 {reports}편. 정보통신기획평가원, 한국과학기술기획평가원, 국가과학기술인력개발원, 한국화학연구원, 과학기술정책연구원, 대전과학산업진흥원 등"
+    href: reports.html
+  - term: 저서와 역서
+    text: "{books}권. 대한민국학술원 우수학술도서 1권과 세종학술도서 2권 포함"
+    href: books.html
+  - term: 교육
+    text: 아주대학교 대학원 딥테크 창업 교과목(A-DeepTech Venture Lab) 담당, 학생·교원 예비창업자 멘토링
+    href: cv.html#teaching
+  - term: 공공 활동
+    text: 대전광역시 주소정보위원회 위촉위원(2026년 10월 20일~2028년 10월 19일)
+    href: cv.html#service
+  - term: 학력
+    text: 대전대학교 박사(융합컨설팅학, 2023), KAIST 석사(기술경영학, 2019), 성균관대학교 학사(문헌정보학, 2014)
+    href: cv.html#education

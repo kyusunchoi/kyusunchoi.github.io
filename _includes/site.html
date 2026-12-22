@@ -1,0 +1,36 @@
+<script>
+(() => {
+  // Keep a cover's caption inside the window.
+  const fit = (e) => {
+    const work = e.target.closest?.(".work");
+    if (!work) return;
+    const cap = work.querySelector(".cap");
+    cap.style.setProperty("--nudge", "0px");
+    const box = cap.getBoundingClientRect(), edge = 12, wide = document.documentElement.clientWidth;
+    const over = box.right > wide - edge ? wide - edge - box.right : box.left < edge ? edge - box.left : 0;
+    cap.style.setProperty("--nudge", `${over}px`);
+  };
+  document.addEventListener("pointerover", fit);
+  document.addEventListener("focusin", fit);
+
+  // Publications: show one research strand at a time.
+  const legend = document.querySelector(".legend");
+  if (legend) {
+    const entries = [...document.querySelectorAll(".entry")];
+    const buttons = [...legend.children].map((li) => {
+      const key = li.className.replace("strand-", ""), b = document.createElement("button");
+      b.type = "button"; b.textContent = li.textContent; b.setAttribute("aria-pressed", "false");
+      b.addEventListener("click", () => show(b.getAttribute("aria-pressed") === "true" ? null : key));
+      li.replaceChildren(b);
+      return [key, b];
+    });
+    const show = (key) => {
+      buttons.forEach(([k, b]) => b.setAttribute("aria-pressed", String(k === key)));
+      legend.classList.toggle("is-filtered", !!key);
+      entries.forEach((e) => { e.hidden = !!key && !e.classList.contains(`strand-${key}`); });
+      // Hide headings that have nothing left under them.
+      document.querySelectorAll("main section").forEach((s) => { s.hidden = !!key && !s.querySelector(`.entry.strand-${key}`); });
+    };
+  }
+})();
+</script>

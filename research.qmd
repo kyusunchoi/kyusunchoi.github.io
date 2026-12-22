@@ -1,5 +1,9 @@
 ---
 title: "Research"
+description: "The research of Kyu-Sun Choi (최규선) on the careers of scientists and engineers, venture scale-up, and the green and digital transition."
+body-classes: page-research
+include-in-header:
+  - _generated/head-research.html
 ---
 
 One question, asked in three settings: **why does commitment so often fail to
@@ -11,11 +15,11 @@ Methodologically this pushes toward designs that can represent asymmetry
 directly: configurational analysis alongside regression, moderated mediation
 alongside main effects, latent profiles alongside variable-centred models.
 
----
+## Careers and human capital {#careers .strand-careers}
 
-## Careers and human capital
-
-The largest strand. How do researchers and technical workers convert learning
+This is the strand with the most work under way, including a two-year National
+Research Foundation of Korea project on labour adaptation and employability in
+industrial transition (2026–2028). How do researchers and technical workers convert learning
 opportunity, organizational support, and psychological resources into
 employability and innovative behaviour — and where does that conversion break
 down?
@@ -31,7 +35,9 @@ differences in these relationships
 *Methods: PLS-SEM, multi-group analysis, moderated mediation, latent profile
 and K-means clustering*
 
-## Scale-up and venture finance
+{{< part findings-careers >}}
+
+## Scale-up and venture finance {#ventures .strand-ventures}
 
 Why do ventures that clear early validation stall at scale, and what do
 investors actually weigh when the technology is deep and the horizon is long?
@@ -44,7 +50,9 @@ technology innovation capability.
 *Methods: fsQCA, importance–performance analysis, propensity score matching,
 network analysis*
 
-## Green and digital transition
+{{< part findings-ventures >}}
+
+## Green and digital transition {#transition .strand-transition}
 
 What makes climate and energy commitments credible, and when does digital
 transformation help or hinder environmental outcomes?
@@ -62,7 +70,7 @@ fatigue as the central mechanism and latent profiles of resistance.
 *Methods: two-way fixed effects, fsQCA, vignette experiments,
 covariance-based SEM, latent profile analysis*
 
----
+{{< part findings-transition >}}
 
 ## A note on method
 

@@ -1,0 +1,58 @@
+---
+pagetitle: "최규선 (Kyu-Sun Choi), 아주대학교 연구교수"
+description: "아주대학교 대학원혁신센터 연구교수 최규선의 홈페이지입니다. 과학기술인력의 경력과 인적자본, 벤처 스케일업과 딥테크 투자, 녹색·디지털 전환을 연구합니다. 논문, 책, 정책보고서, 영상을 모았습니다."
+lang: ko
+page-layout: custom
+title-block-style: none
+toc: false
+anchor-sections: false
+body-classes: page-home
+include-in-header:
+  - _generated/head-ko.html
+---
+
+```{=html}
+<main id="quarto-document-content">
+```
+
+{{< part hero-ko >}}
+
+::: {.home-section}
+## 한눈에 보는 이력
+
+{{< part facts-ko >}}
+:::
+
+{{< part shelves-ko >}}
+
+::: {.home-section}
+## 주요 연구 결과
+
+연구 주제마다 논문을 두 편씩 골라 핵심 결과를 간추렸습니다. 인과관계를 확인할 수 있는 설계가 아닌 경우에는 변수 사이의 관련성으로 적었습니다.
+
+{{< part findings-home-ko >}}
+:::
+
+{{< part book-ko >}}
+
+::: {.home-section}
+## 공공 연구 현장에서 보낸 10년
+
+대학으로 오기 전 10년 동안 공공기관과 연구기관, 기술사업화 투자기관에서 일했습니다. 정책이 약속한 것과 조직이 실제로 실행한 것 사이의 거리를 현장에서 보았고, 그 거리를 지금 연구하고 있습니다.
+
+{{< part path-ko >}}
+:::
+
+::: {.home-section}
+## 영상
+
+{{< part videos-ko >}}
+:::
+
+::: {.home-section .same-name}
+이 사이트는 아주대학교에서 과학기술인력, 기술사업화와 벤처, 녹색·디지털 전환을 연구하는 최규선의 홈페이지입니다(ORCID [0000-0001-7960-6547](https://orcid.org/0000-0001-7960-6547)). 이름이 같은 다른 분들과는 관계가 없습니다.
+:::
+
+```{=html}
+</main>
+```

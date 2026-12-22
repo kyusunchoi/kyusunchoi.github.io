@@ -1,147 +1,62 @@
-# 개인 학술 홈페이지 (Quarto)
+# kyusunchoi.github.io
 
-전부 무료로 운영되는 학술용 개인 사이트 스캐폴드입니다.
-렌더링 검증 완료 (Quarto 1.6.43).
+최규선(Kyu-Sun Choi) 교수의 연구 홈페이지 소스입니다. [Quarto](https://quarto.org)로 만들었고, `main` 브랜치에 푸시하면 GitHub Actions가 렌더링하여 <https://kyusunchoi.github.io> 에 배포합니다. 배포에는 보통 2~3분이 걸립니다.
 
----
+## 무엇을 고치면 되나
 
-## 0. 비용
+논문, 책, 보고서, 언론 자료는 `data` 폴더의 목록 파일에만 적습니다. 첫 화면의 책장, 각 페이지의 목록, 편수, 검색 엔진용 정보, `llms.txt` 는 이 목록에서 자동으로 만들어지므로 따로 고치지 않습니다.
 
-| 항목 | 비용 |
+| 하려는 일 | 고칠 파일 |
 |---|---|
-| Quarto CLI | 무료 (오픈소스) |
-| VS Code + Quarto 확장 | 무료 |
-| GitHub 계정 / 저장소 | 무료 |
-| GitHub Pages 호스팅 | 무료 (public 저장소) |
-| `USERNAME.github.io` 주소 | 무료 |
-| 개인 도메인 (선택) | 연 1.5만~2만원 — **안 쓰셔도 됩니다** |
+| 논문을 추가하거나 고친다 | `data/articles.yml` |
+| 책을 추가하거나 고친다 | `data/books.yml` |
+| 정책보고서를 추가하거나 고친다 | `data/reports.yml` |
+| 칼럼, 언론 보도, 유튜브 영상을 추가한다 | `data/media.yml` |
+| 직위, 소속, 첫 화면의 이력 요약, 경력, 수상, 전문 분야를 바꾼다 | `data/profile.yml` |
+| 이력서를 고친다 | `cv.qmd` |
+| 연구 소개글을 고친다 | `research.qmd` |
+| 심사 중인 논문을 고친다 | `publications.qmd` |
+| 색, 글꼴, 배치를 바꾼다 | `theme.scss`, `_includes/fonts.html` |
 
----
+각 목록 파일의 맨 위에 항목별 설명이 있습니다. 새 항목은 가장 가까운 기존 항목을 복사해서 고치는 방법이 쉽습니다. 필수 항목이 빠지거나 `id` 가 겹치면 렌더링이 멈추고 어느 항목인지 알려 줍니다.
 
-## 1. 설치 (1회)
+직위나 소속이 바뀌면 `data/profile.yml` 과 `cv.qmd` 를 함께 고칩니다.
 
-1. **Quarto CLI** — <https://quarto.org/docs/get-started/> 에서 Windows 설치 파일
-   내려받아 실행. 설치 후 터미널에서 확인:
-   ```
-   quarto --version
-   ```
-2. **VS Code 확장** — 확장 탭에서 `Quarto` 검색 후 설치 (게시자: Quarto).
-   미리보기, 문법 강조, 렌더 단축키가 붙습니다.
-3. **Git** — <https://git-scm.com/downloads>
-4. **GitHub 계정** — <https://github.com/signup>
-
----
-
-## 2. 로컬에서 띄우기
-
-이 폴더를 VS Code로 열고 터미널에서:
-
-```
-quarto preview
-```
-
-브라우저가 열리고, 파일을 저장할 때마다 자동으로 갱신됩니다.
-중지는 터미널에서 `Ctrl+C`.
-
----
-
-## 3. 바꿔야 할 자리
-
-전체 검색으로 `USERNAME` 을 GitHub 아이디로 일괄 치환한 뒤:
-
-| 파일 | 내용 |
-|---|---|
-| `_quarto.yml` | 사이트 제목, `site-url`, 네비게이션, ORCID 주소 |
-| `index.qmd` | 소개문, 이메일, Google Scholar 주소 |
-| `research.qmd` | 연구 축 3개 서술 |
-| `references.bib` | 선택 논문의 기계 판독용 서지정보. 아래 4번 참조 |
-| `publications.qmd` | 공개 논문 목록과 편수 집계, 저서, 워킹페이퍼, 정책보고서 |
-| `images/profile.jpg` | 프로필 사진으로 교체 (정사각형 권장, 600px 이상) |
-| `files/cv.pdf` | CV PDF 를 이 경로에 넣으면 링크가 살아납니다 |
-| `theme.scss` | 색·서체. 손대지 않아도 됩니다 |
-
----
-
-## 4. 논문 목록 갱신
-
-공개 논문 목록은 `publications.qmd` 본문에서 직접 관리합니다.
-새 논문은 해당 학술지 분류와 연도 아래에 추가하고, 상단의 전체 편수와
-제1·교신저자 편수를 함께 갱신합니다. 제목·저자·권호·쪽수·DOI는 출판본이나
-확인된 서지정보에 근거하여 입력합니다.
-
-`references.bib` 는 선택 논문의 기계 판독용 서지정보이며, 이 파일만 수정해도
-공개 목록이 자동 갱신되는 구조는 아닙니다. 해당 논문의 BibTeX 항목과
-`research.qmd` 등에서 인용하는 연구 소개도 필요에 따라 함께 갱신합니다.
-HTML은 Quarto가 생성하므로 직접 수정하지 않습니다.
-
-BibTeX 항목 얻는 법:
-- Google Scholar → 논문 옆 인용 아이콘 → BibTeX
-- DOI → <https://doi.org> 조회 → BibTeX 내보내기
-- Zotero → 우클릭 → Export → BibTeX
-
-APA 형식으로 바꾸려면 `apa.csl` 파일을 <https://www.zotero.org/styles>
-에서 내려받아 폴더에 두고 `_quarto.yml` 에 한 줄 추가:
+### 새 논문을 추가하는 예
 
 ```yaml
-csl: apa.csl
+- id: spp-2026                 # 주소와 표지 파일 이름으로 쓴다
+  strand: careers              # careers | ventures | transition | wider
+  group: ssci                  # press(게재 예정) | ssci | kci
+  role: first                  # sole | first | corresponding | coauthor
+  year: 2026
+  date: 2026-05-11
+  title: "How does career development support transform …"
+  authors: [Kyu-Sun Choi, Ohsung Kwon]
+  journal: Science and Public Policy
+  index: SSCI
+  doi: 10.1093/scipol/scag047
+  finding: "초록에 근거한 한두 문장 요약(영문)"
 ```
 
----
+게재 예정 논문이 출판되면 `group` 을 `ssci` 나 `kci` 로 바꾸고 권, 호, 쪽수, DOI를 적습니다.
 
-## 5. GitHub Pages 배포
+## 표지 그림 넣기
 
-### 5-1. 저장소 만들기
-
-GitHub에서 **Public** 저장소를 새로 만듭니다.
-이름을 `USERNAME.github.io` 로 하면 주소가
-`https://USERNAME.github.io` 가 되어 가장 깔끔합니다.
-
-### 5-2. 최초 1회 — 로컬에서 게시
-
-터미널에서:
+표지 파일의 이름은 목록의 `id` 와 같습니다. 다음 명령이 큰 그림과 작은 그림을 함께 만듭니다. 논문 첫 쪽에 있는 이메일과 전화번호는 자동으로 가려집니다.
 
 ```
-git init
-git add .
-git commit -m "Initial site"
-git branch -M main
-git remote add origin https://github.com/USERNAME/USERNAME.github.io.git
-git push -u origin main
-
-quarto publish gh-pages
+pip install pymupdf pillow
+python scripts/make_cover.py "D:/자료/논문.pdf" spp-2026
+python scripts/make_cover.py "D:/자료/보고서.pdf" krict-2026 --kind report
+python scripts/make_cover.py "D:/자료/책표지.jpg" maestro-2026 --kind book
 ```
 
-`quarto publish gh-pages` 는 `gh-pages` 브랜치를 만들고, 렌더 결과를 그
-브랜치에 올린 뒤 브라우저를 띄웁니다. **이 명령은 반드시 한 번은 로컬에서
-실행해야 합니다** — 이후 GitHub Actions 자동화가 이 브랜치를 전제로 동작합니다.
+표지 파일이 없으면 제목을 적은 표지가 자동으로 들어갑니다. 유튜브 썸네일은 `images/video/<영상 id>.webp` (640×360)에 넣습니다. 링크를 공유할 때 보이는 그림(`images/og.png`)은 `scripts/og.html` 에서 만들며, 다시 찍는 명령이 그 파일 안에 있습니다.
 
-### 5-3. Pages 설정 확인
+## 새 글 쓰기
 
-저장소 → Settings → Pages → Source 가 `gh-pages` 브랜치 / `/ (root)` 로
-잡혀 있는지 확인. 배포까지 1~2분 걸립니다.
-
-### 5-4. 이후 — 자동 배포
-
-`.github/workflows/publish.yml` 이 이미 들어 있습니다.
-`main` 에 push 할 때마다 GitHub가 알아서 렌더하고 배포합니다:
-
-```
-git add .
-git commit -m "Add paper"
-git push
-```
-
-로컬에서 `quarto render` 를 돌릴 필요가 없습니다.
-
----
-
-## 6. 새 글 쓰기
-
-```
-posts/2026-08-어떤제목/index.qmd
-```
-
-폴더를 만들고 `index.qmd` 상단에:
+`posts/2026-08-어떤제목/index.qmd` 를 만들고 맨 위에 다음 내용을 적습니다. Notes 목록에는 자동으로 올라갑니다.
 
 ```yaml
 ---
@@ -152,17 +67,40 @@ categories: [method, climate]
 ---
 ```
 
-`blog.qmd` 목록에 자동으로 올라오고, RSS 피드(`blog.xml`)도 자동 생성됩니다.
+## 미리 보기와 배포
 
----
+```
+quarto preview
+```
 
-## 7. 알아두실 점
+[Quarto](https://quarto.org/docs/get-started/) 1.11.10에서 확인했으며, 배포 설정(`.github/workflows/publish.yml`)도 같은 판으로 고정했습니다.
 
-- **R/Python 코드를 문서 안에서 실행**할 수 있습니다. 코드 청크를 넣으면
-  렌더 시점에 실행되어 표·그림이 문서에 박힙니다. 재현가능성 자료를
-  올리기에 적합합니다. 실행 결과 캐시는 `freeze: auto` 로 이미 켜져 있습니다.
-- **한글 렌더링**은 웹폰트(Noto Sans/Serif KR)로 처리했습니다. 라틴 문자는
-  Source Serif 4 / Inter 로, 한글은 Noto 로 자동 분기됩니다.
-- **Google 색인**은 `sitemap.xml` 과 `robots.txt` 가 자동 생성되므로
-  기본은 갖춰져 있습니다. Google Search Console 에 사이트를 등록하면
-  색인이 빨라집니다.
+이 폴더가 Dropbox 안에 있으면 동기화 프로그램이 `.quarto` 폴더를 잠가 미리 보기가 `os error 32` 로 멈출 수 있습니다. 그럴 때는 Dropbox 동기화를 잠시 멈추거나 폴더를 Dropbox 밖에 복사해서 실행합니다. 배포는 GitHub에서 렌더링하므로 이 문제와 관계가 없습니다.
+
+```
+git pull
+git add .
+git commit -m "Add paper"
+git push
+```
+
+## 구조
+
+| 위치 | 역할 |
+|---|---|
+| `data/*.yml` | 논문, 책, 보고서, 언론, 인물 정보의 원본 |
+| `scripts/build.ts` | 렌더링 전에 목록을 읽어 `_generated` 폴더에 조각을 만든다 |
+| `scripts/finish.ts` | 렌더링 후에 `llms.txt` 와 `llms-full.txt` 를 만든다 |
+| `scripts/site.ts` | 두 스크립트가 함께 쓰는 함수 |
+| `_extensions/part` | `{{< part 이름 >}}` 자리에 만들어진 조각을 넣는다 |
+| `_includes` | 글꼴 주소와 표지 설명, 논문 고르기 기능 |
+| `references.bib` | 글에서 `@키` 로 인용할 때 쓰는 서지정보. 논문 목록과는 연결되어 있지 않다 |
+
+`_generated`, `_site`, `.quarto` 는 자동으로 만들어지는 폴더이므로 고치거나 커밋하지 않습니다.
+
+## 검색 엔진과 AI가 읽는 정보
+
+- 각 페이지에 schema.org 형식의 구조화 데이터가 들어갑니다. ORCID, Scopus, Web of Science 식별자를 적어 동명이인과 구별되게 합니다.
+- `llms.txt` 는 요약을, `llms-full.txt` 는 전체 기록을 글로만 담습니다. 각 페이지의 글 판(`*.llms.md`)도 함께 만들어집니다.
+- 이 파일들에는 사이트에 공개된 내용만 들어갑니다. 사람에게 보이지 않는 문구나 AI에게 내리는 지시는 넣지 않습니다. 그런 문구는 발견되면 신뢰를 잃게 하고, 검색 엔진의 제재 사유가 되기도 합니다.
+- 전화번호, 주소, 생년월일, 계약 금액, 비공개 보고서는 어느 파일에도 적지 않습니다. 이 저장소는 공개되어 있습니다.

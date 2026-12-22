@@ -4,14 +4,33 @@ project:
   render:
     - "*.qmd"
     - "posts/**/*.qmd"
+  pre-render: scripts/build.ts     # data/*.yml -> _generated/*
+  post-render: scripts/finish.ts   # llms.txt, llms-full.txt
+  resources:
+    - robots.txt
+    - images/og.png
+    - images/covers/**
+    - images/video/**
 
 website:
-  title: "Kyu-Sun Choi"
-  description: "STEM workforce and careers, scale-up dynamics, green and digital transition policy"
+  title: "Kyu-Sun Choi (최규선)"
+  description: "Kyu-Sun Choi (최규선), Research Professor at Ajou University: STEM careers and human capital, venture scale-up and deep-tech finance, and the green and digital transition."
   site-url: "https://kyusunchoi.github.io"
-  favicon: images/favicon.png
+  favicon: images/favicon.svg
+  llms-txt: true
+  open-graph:
+    image: images/og.png
+    image-width: 1200
+    image-height: 630
+    image-alt: "Kyu-Sun Choi 최규선, Research Professor, Ajou University, with covers of articles, books and reports"
+    site-name: "Kyu-Sun Choi 최규선"
+  twitter-card:
+    card-style: summary_large_image
+    image: images/og.png
 
   navbar:
+    title: "Kyu-Sun Choi"
+    collapse-below: xl
     left:
       - href: index.qmd
         text: About
@@ -19,6 +38,12 @@ website:
         text: Research
       - href: publications.qmd
         text: Publications
+      - href: books.qmd
+        text: Books
+      - href: reports.qmd
+        text: Reports
+      - href: media.qmd
+        text: Media
       - href: cv.qmd
         text: CV
       - href: blog.qmd
@@ -27,6 +52,8 @@ website:
         href: https://24steps4cev.com
         target: _blank
     right:
+      - href: ko.qmd
+        text: 한국어
       - icon: github
         href: https://github.com/kyusunchoi
         aria-label: GitHub
@@ -35,16 +62,24 @@ website:
         aria-label: ORCID
 
   page-footer:
-    left: "© 2026 Kyu-Sun Choi"
+    left: "© 2026 Kyu-Sun Choi, Ajou University"
+    center: "Plain-text version for AI assistants: [llms.txt](https://kyusunchoi.github.io/llms.txt)"
     right: "Built with [Quarto](https://quarto.org)"
 
 format:
   html:
-    theme: [litera, theme.scss]
+    theme: [default, theme.scss]
+    include-in-header: _includes/fonts.html
+    include-after-body: _includes/site.html
     toc: true
     toc-depth: 3
+    toc-title: On this page
     anchor-sections: true
     link-external-newwindow: true
     lang: en
+    grid:
+      body-width: 840px
+      margin-width: 240px
+      gutter-width: 1.5rem
 
 bibliography: references.bib

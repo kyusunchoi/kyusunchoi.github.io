@@ -9,3 +9,10 @@
 CLAUDE.md
 AGENTS.md
 PROMPTS.md
+
+# made by scripts/build.ts from data/*.yml
+/_generated/
+__pycache__/
+
+!_includes/*.html
+!scripts/*.html

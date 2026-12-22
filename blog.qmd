@@ -8,8 +8,8 @@ listing:
   fields: [date, title, description, categories, reading-time]
   date-format: "MMM D, YYYY"
   feed: true
-page-layout: full
-title-block-banner: false
+description: "Working notes on method, data, and the climate-venture literature."
+toc: false
+body-classes: page-notes
 ---
 
-Working notes on method, data, and the climate-venture literature.

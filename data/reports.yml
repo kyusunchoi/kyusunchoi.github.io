@@ -1,0 +1,239 @@
+# 공개 정책보고서. 최신 보고서를 위에 추가한다. 비공개·배포 제한 보고서는 적지 않는다.
+# gloss  영어로 읽는 사람을 위한 제목 풀이(공식 영문 제목이 아님)
+# link   원문이나 공식 안내 주소. 없으면 생략한다.
+
+- id: krict-2026
+  strand: wider
+  year: 2026
+  date: 2026-11
+  title: "주요국 정밀화학 관련 통계·분류체계 비교와 국내 개선 방향"
+  gloss: "Fine-chemicals statistics and classification systems in major economies, and how Korea can improve its own"
+  issuer: 한국화학연구원
+  issuer_en: Korea Research Institute of Chemical Technology (KRICT)
+  series: KRICT Insight 26-2
+  role: Author
+  role_ko: 집필
+  link: { label: "Official record", label_ko: "공식 발간 정보", url: "https://kpis.krict.re.kr/portal/krist/kristPrtlDetail.do?menuNo=060200&mngNo=KRI00000000000042723" }
+
+- id: kban-daejeon-2026
+  strand: ventures
+  year: 2026
+  title: "2026 대전 스타트업 투자생태계 조사연구"
+  gloss: "The Daejeon startup investment ecosystem, 2026"
+  issuer: 한국엔젤투자협회 충청권 엔젤투자허브
+  issuer_en: Korea Business Angels Association, Chungcheong Angel Investment Hub
+  role: Survey and analysis
+  role_ko: 조사분석 담당
+  link: { label: "Public summary", label_ko: "공개용 요약자료", url: "https://cc.kban.or.kr/cc/sub0502.do?boardIdx=ARE000322&mode=view" }
+
+- id: kban-chungbuk-2026
+  strand: ventures
+  year: 2026
+  title: "2026 충북 투자연계 기업 심층 리포트"
+  gloss: "Investment-linked firms in Chungbuk, 2026"
+  issuer: 한국엔젤투자협회 충청권 엔젤투자허브
+  issuer_en: Korea Business Angels Association, Chungcheong Angel Investment Hub
+  role: Survey and analysis
+  role_ko: 조사분석 담당
+  link: { label: "Public summary", label_ko: "공개용 요약자료", url: "https://cc.kban.or.kr/cc/sub0502.do?boardIdx=ARE000323&mode=view" }
+
+- id: nigt-2026
+  strand: transition
+  year: 2026
+  title: "국내·외 기업의 기후기술 도입·적용 우수사례 벤치마킹 기초자료 수집 용역"
+  gloss: "Benchmarking how firms in Korea and abroad adopt climate technology"
+  issuer: 국가녹색기술연구소
+  issuer_en: National Institute of Green Technology
+
+- id: dsi-2025
+  strand: transition
+  year: 2025
+  date: 2025-08
+  title: "대전 스마트농산업 기업의 혁신생태계 조성 방안에 관한 연구"
+  gloss: "Building an innovation ecosystem for Daejeon’s smart agri-industry firms"
+  issuer: 대전세종연구원
+  issuer_en: Daejeon Sejong Research Institute
+  series: 정책 2025-08
+  role: Co-author, non-standing research fellow
+  role_ko: 비상임연구위원(집필)
+  link: { label: "Full report", label_ko: "원문", url: "https://www.dsi.re.kr/board.es?mid=a10101000000&bid=0001&list_no=34095&act=view" }
+
+- id: kban-daejeon-2025
+  strand: ventures
+  year: 2025
+  date: 2025-10
+  title: "대전 창업투자생태계 조사연구 보고서"
+  gloss: "The Daejeon startup investment ecosystem"
+  issuer: 한국엔젤투자협회
+  issuer_en: Korea Business Angels Association
+  role: Principal investigator
+  role_ko: 연구책임자
+  link: { label: "Notice and public summary", label_ko: "공개 요약자료 안내", url: "https://www.vcs.go.kr/web/portal/bbs/notice/129775?baCommSelec=false&baNotice=false&baOpenDay=false&baUse=true&bcId=notice&cp=5&pageSize=10" }
+
+- id: iitp-2025
+  strand: transition
+  year: 2025
+  date: 2025-07-02
+  title: "ICT 기술 융합형 스마트농업 기술정책 동향"
+  gloss: "Technology policy trends in ICT-based smart farming"
+  issuer: 정보통신기획평가원
+  issuer_en: Institute of Information & Communications Technology Planning & Evaluation (IITP)
+  series: 주간기술동향 2181호
+  role: Sole author
+  role_ko: 단독 집필
+  link: { label: "Full text", label_ko: "원문", url: "https://www.itfind.or.kr/streamdocs/view/sd;streamdocsId=skGzoJv9hwiJduPbXYOUk1efzEQqjuJFv9l824IX6S8" }
+
+- id: kird-2025
+  strand: careers
+  year: 2025
+  date: 2025-03
+  title: "과학기술인 혁신 활동의 동력, ‘직무열의’ 제고 전략"
+  gloss: "Job engagement as the engine of innovation among scientists and engineers"
+  issuer: 국가과학기술인력개발원
+  issuer_en: Korea Institute of Human Resources Development in Science and Technology (KIRD)
+  series: R&D 인재성장 이슈페이퍼 2025-2호
+  role: Sole author
+  role_ko: 단독 집필
+  link: { label: "Full text", label_ko: "원문", url: "https://www.kird.re.kr/communication/publications/issuePaper/e3ef370e-a187-410f-abfe-96a59bde3dea" }
+
+- id: kistep-2025
+  strand: ventures
+  year: 2025
+  title: "개방형 공공 R&D 혁신 생태계 구축을 통한 딥테크 스타트업과 대기업·CVC 연계 투자 활성화 방안"
+  gloss: "Linking deep-tech startups with corporates and CVCs through open public R&D"
+  issuer: 한국과학기술기획평가원
+  issuer_en: Korea Institute of S&T Evaluation and Planning (KISTEP)
+  series: KISTEP Fellowship Program
+  role: Fellow
+  role_ko: 펠로우
+
+- id: kipf-2024
+  strand: wider
+  year: 2024
+  date: 2024-12
+  title: "2024–2028 국가재정운용계획: R&D 부문 재정지원 정책"
+  gloss: "National Fiscal Management Plan 2024–2028: Fiscal policy for R&D"
+  issuer: 기획재정부·한국조세재정연구원
+  issuer_en: Ministry of Economy and Finance, Korea Institute of Public Finance
+  role: Contributing author
+  role_ko: 안건 집필
+  link: { label: "Full report", label_ko: "원문", url: "https://www.kipf.re.kr/kor/Publication/All/kiPublish/ALL/view.do?serialNo=527369" }
+
+- id: distep-strategy-2023
+  strand: ventures
+  year: 2023
+  date: 2023-08
+  title: "대전 테크기업 R&D 투자 특성: 통계 기반 딥테크 스타트업 육성전략"
+  gloss: "How Daejeon’s tech firms invest in R&D: A data-based strategy for deep-tech startups"
+  issuer: 대전과학산업진흥원
+  issuer_en: Daejeon Institute of Science & Technology for Enterprise & People (DISTEP)
+  role: Author
+  role_ko: 집필
+  link: { label: "Full report", label_ko: "원문", url: "https://distep.re.kr/publication/view/id/605" }
+
+- id: distep-scoreboard-2023
+  strand: ventures
+  year: 2023
+  date: 2023-08
+  title: "2023년도 대전 R&D 500대 기업 스코어보드"
+  gloss: "The Daejeon R&D scoreboard: Top 500 firms, 2023"
+  issuer: 대전과학산업진흥원
+  issuer_en: Daejeon Institute of Science & Technology for Enterprise & People (DISTEP)
+  series: 통계브리프 제2023-1호
+  role: Sole author
+  role_ko: 단독 집필
+  link: { label: "Full report", label_ko: "원문", url: "https://distep.re.kr/statistics/view/id/604" }
+
+- id: distep-stats-2023
+  strand: ventures
+  year: 2023
+  date: 2023-08
+  title: "2023년도 대전지역 기업통계 보고서"
+  gloss: "Business statistics for the Daejeon region, 2023"
+  issuer: 대전과학산업진흥원
+  issuer_en: Daejeon Institute of Science & Technology for Enterprise & People (DISTEP)
+  series: 통계브리프 제2023-2호
+  role: Sole author
+  role_ko: 단독 집필
+  link: { label: "Full report", label_ko: "원문", url: "https://distep.re.kr/statistics/view/id/603" }
+
+- id: distep-plan-2023
+  strand: wider
+  year: 2023
+  title: "대전과학기술진흥종합계획(2023~2027)"
+  gloss: "Daejeon Science and Technology Promotion Plan, 2023–2027"
+  issuer: 대전광역시·대전과학산업진흥원
+  issuer_en: Daejeon Metropolitan City and DISTEP
+  link: { label: "Full plan", label_ko: "원문", url: "https://distep.re.kr/publication/view/id/546" }
+
+- id: distep-growth-2022
+  strand: ventures
+  year: 2022
+  date: 2022-12
+  title: "대전지역 고성장기업 현황 및 활성화 전략"
+  gloss: "High-growth companies in Daejeon: Current status and promotion strategies"
+  issuer: 대전과학산업진흥원
+  issuer_en: Daejeon Institute of Science & Technology for Enterprise & People (DISTEP)
+  series: DISTEP 제2022-3호
+  role: Lead author
+  role_ko: 제1저자
+  link: { label: "Full report (download)", label_ko: "원문 내려받기", url: "https://distep.re.kr/publication/file_down/id/998" }
+
+- id: stepi-2022
+  strand: ventures
+  year: 2022
+  date: 2022-12
+  title: "혁신창업 활성화 및 창업생태계 발전방안"
+  gloss: "Revitalizing innovative startups and developing the startup ecosystem"
+  issuer: 과학기술정책연구원
+  issuer_en: Science and Technology Policy Institute (STEPI)
+  series: 혁신창업 및 기업가정신 생태계 모니터링 사업(8차년도) 제2권
+  role: Co-author
+  role_ko: 공동 집필
+  link: { label: "Full report (download)", label_ko: "원문 내려받기", url: "https://distep.re.kr/publication/file_down/id/999" }
+
+- id: distep-commercial-2022
+  strand: ventures
+  year: 2022
+  date: 2022-01
+  title: "공공 기술사업화·창업 활성화 방안: 지역혁신 관점"
+  gloss: "Commercializing public technology and startups: A regional innovation view"
+  issuer: 대전과학산업진흥원
+  issuer_en: Daejeon Institute of Science & Technology for Enterprise & People (DISTEP)
+  series: DISTEP 제2022-2호
+  link: { label: "Full report (download)", label_ko: "원문 내려받기", url: "https://distep.re.kr/publication/file_down/id/997" }
+
+- id: distep-platform-2022
+  strand: ventures
+  year: 2022
+  date: 2022-01
+  title: "기술융합형 딥테크 투자플랫폼 구축방안"
+  gloss: "Building an investment platform for convergent deep tech"
+  issuer: 대전과학산업진흥원
+  issuer_en: Daejeon Institute of Science & Technology for Enterprise & People (DISTEP)
+  series: DISTEP 제2022-1호
+  link: { label: "Full report (download)", label_ko: "원문 내려받기", url: "https://distep.re.kr/publication/file_down/id/996" }
+
+- id: iitp-2019-1
+  strand: ventures
+  year: 2019
+  date: 2019-05-24
+  title: "혁신성장의 길 Ⅰ: 국내 ICT 기업의 성장정체 해소방안 (기업유형편)"
+  gloss: "The road to innovative growth I: Overcoming stagnation in Korean ICT firms, by firm type"
+  issuer: 정보통신기획평가원
+  issuer_en: Institute of Information & Communications Technology Planning & Evaluation (IITP)
+  series: SPOT 2019-10
+  role: Sole author
+  role_ko: 단독 집필
+
+- id: iitp-2019-2
+  strand: ventures
+  year: 2019
+  date: 2019-05-24
+  title: "혁신성장의 길 Ⅱ: 국내 ICT 기업의 성장정체 해소방안 (업종편)"
+  gloss: "The road to innovative growth II: Overcoming stagnation in Korean ICT firms, by industry"
+  issuer: 정보통신기획평가원
+  issuer_en: Institute of Information & Communications Technology Planning & Evaluation (IITP)
+  series: SPOT 2019-11
+  role: Sole author
+  role_ko: 단독 집필

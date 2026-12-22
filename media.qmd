@@ -1,0 +1,20 @@
+---
+title: "Media"
+description: "Videos, op-eds and press coverage of Kyu-Sun Choi (최규선) and the books and research projects Choi has worked on."
+toc: false
+body-classes: page-media
+include-in-header:
+  - _generated/head-media.html
+---
+
+## Video
+
+{{< part videos-en >}}
+
+## Op-eds and columns
+
+{{< part columns >}}
+
+## Interviews and press coverage
+
+{{< part coverage >}}
