@@ -1,0 +1,398 @@
+# Kyu-Sun Choi (최규선)
+
+> Kyu-Sun Choi (최규선) is a Research Professor at the Graduate School Innovation Center, Ajou University, Republic of Korea. Choi studies why stated commitment so often fails to become realized action in the careers of scientists and engineers, in venture scale-up, and in the green and digital transition.
+
+This site is about the innovation and human resource development researcher at Ajou University with ORCID iD 0000-0001-7960-6547. The Korean name 최규선 is shared by other people; the works listed here are only those of this researcher.
+
+Counts below are computed from the records on this site. Last built 2026-12-22.
+
+## Key facts
+
+- Position: Research Professor, Graduate School Innovation Center, Ajou University, since November 2026
+- Peer-reviewed articles: 30 published, 23 of them as first or corresponding author; three in SSCI journals; one more accepted
+- Paper awards: Best Paper Award, Korean Society of Business Venturing (2025); conference paper awards from the Korean Association of Human Resource Development (2025) and the Korea Society of Innovation (2024)
+- Research grants: Principal investigator, National Research Foundation of Korea Early-Career Researcher Program in the humanities and social sciences, 2026–2028
+- Policy reports: 20 public reports for national and regional institutions, including IITP, KISTEP, KIRD, KRICT, STEPI and DISTEP
+- Books: A total of eight, including the Korean edition of Disciplined Entrepreneurship for Climate and Energy Ventures; three were selected as outstanding academic books by the National Academy of Sciences or Sejong Books
+- Teaching: A-DeepTech Venture Lab, the graduate deep-tech entrepreneurship course at Ajou University, and mentoring for student and faculty founders
+- Public service: Appointed member, Address Information Committee (주소정보위원회), Daejeon Metropolitan Government, 20 October 2026 to 19 October 2028
+- Review work: Reviewer of more than 30 manuscripts for Korean innovation and management journals
+- Education: PhD in Convergence Consulting, Daejeon University, 2023; MS in Management of Technology, KAIST, 2019; BA in Library and Information Science, Sungkyunkwan University, 2014
+- Expertise: STEM workforce development, Human resource development, Employability and sustainable careers, Innovative work behaviour, Deep-tech startups, Corporate venture capital, Technology commercialization, Venture scale-up, Climate tech entrepreneurship, ESG management in venture firms, Digital transformation, Science, technology and innovation policy, Fuzzy-set qualitative comparative analysis (fsQCA), Partial least squares structural equation modelling (PLS-SEM)
+- Languages: Korean, English
+
+## Identifiers
+
+- ORCID: https://orcid.org/0000-0001-7960-6547
+- Google Scholar: https://scholar.google.com/citations?user=VaS3VtMAAAAJ
+- Scopus Author ID: 58094586900
+- Web of Science ResearcherID: PWH-4696-2026
+- GitHub: https://github.com/kyusunchoi
+- Email: cascade@ajou.ac.kr
+- Names used in publications: Kyu-Sun Choi / 최규선 / Kyusun Choi / K.-S. Choi / K. S. Choi / Choi, Kyu-Sun
+
+## Research
+
+One question, asked in three settings: **why does commitment so often fail to
+convert into execution, and what conditions close that gap?**
+
+Across strands I look for asymmetry — cases where the factors that produce a
+stated intention are not the factors that produce the corresponding behaviour.
+Methodologically this pushes toward designs that can represent asymmetry
+directly: configurational analysis alongside regression, moderated mediation
+alongside main effects, latent profiles alongside variable-centred models.
+
+### Careers and human capital 
+
+This is the strand with the most work under way, including a two-year National
+Research Foundation of Korea project on labour adaptation and employability in
+industrial transition (2026–2028). How do researchers and technical workers convert learning
+opportunity, organizational support, and psychological resources into
+employability and innovative behaviour — and where does that conversion break
+down?
+
+Recent work examines how career development support transforms personal,
+social, and organizational resources into research passion among STEM
+researchers; how mid-career scientists sustain employability under resource
+threat; and how psychological safety is associated with retraining intentions
+during digital transformation through personal resources, with generational
+differences in these relationships
+([Choi, 2026](https://doi.org/10.7545/ajip.2026.15.2.142)).
+
+*Methods: PLS-SEM, multi-group analysis, moderated mediation, latent profile
+and K-means clustering*
+
+### Scale-up and venture finance 
+
+Why do ventures that clear early validation stall at scale, and what do
+investors actually weigh when the technology is deep and the horizon is long?
+
+Work in this strand covers corporate venture capital decision criteria for
+deep-tech startups, the relationship between financing difficulty and growth
+aspiration among turnover-scaleup firms, and regional disparities in
+technology innovation capability.
+
+*Methods: fsQCA, importance–performance analysis, propensity score matching,
+network analysis*
+
+### Green and digital transition 
+
+What makes climate and energy commitments credible, and when does digital
+transformation help or hinder environmental outcomes?
+
+Current work examines whether digital transformation impedes reuse innovation
+with environmental benefits, how venture firms' social value orientation
+relates to ESG management and performance, and carbon disclosure quality
+across differing regulatory regimes.
+
+On the digital side, a forthcoming study in the *Asia Pacific Journal of
+Information Systems* (Choi & Gu, in press) examines why residents come to
+resist a national public alert service they otherwise trust, with message
+fatigue as the central mechanism and latent profiles of resistance.
+
+*Methods: two-way fixed effects, fsQCA, vignette experiments,
+covariance-based SEM, latent profile analysis*
+
+### A note on method
+
+Unless a design supports causal identification, findings are reported in
+associational terms. Sample restrictions, excluded observations, and
+construct decisions are documented explicitly rather than left to the
+reader to infer.
+
+## Journal articles (31)
+
+- Kyu-Sun Choi, C.-M. Gu (in press, 2026). When trusted alerts become fatiguing: Resistance profiles to a national public alert service. Asia Pacific Journal of Information Systems 36(4). Scopus; First author; Green and digital transition. Accepted October 20, 2026. Scheduled for publication December 31, 2026.
+  Finding: Examines why residents come to resist a national public alert service they otherwise trust, with message fatigue as the central mechanism and latent profiles of resistance.
+- Kyu-Sun Choi (2026). Retraining intentions in STEM during digital transformation: Psychological safety’s indirect paths via personal resources and generational differences. Asian Journal of Innovation and Policy 15(2), 142–189. https://doi.org/10.7545/ajip.2026.15.2.142 KCI; Sole author; Careers and human capital.
+  Finding: Among 2,000 science and technology professionals, psychological safety had no significant direct association with retraining intentions. The association ran through resilience, perceived skill imbalance and professional orientation, and the last of these routes differed between younger and longer-serving staff.
+- 박소연, 송후섭, 김성은, 최규선 (2026). 기술이전 기업의 역량은 어떻게 성과로 전환되는가: 신제품 개발, 재무성과에 있어서 기술 흡수역량의 매개효과. [Translating capabilities into performance in technology recipient firms: The mediating effect of absorptive capacity on new product development and financial performance] 혁신기업연구 (Innovation Enterprise Research) 11(3), 383–401. https://doi.org/10.37297/IER.2026.6.11.3.383 KCI; Corresponding author; Scale-up and venture finance.
+  Finding: In firms that took over public technology, marketing, technology-convergence and research capabilities were all associated with absorptive capacity, which was directly associated with financial performance but not with new product performance.
+- Myung Soo Kam, Yong Jeong Yi, Kyu-Sun Choi (2026). Self-stigma and health information behaviour among dementia caregivers: Evidence from South Korea. Journal of Documentation 82(6), 1445–1465. https://doi.org/10.1108/JD-11-2025-0334 SSCI; Co-author; Wider policy and information research.
+  Finding: Among 211 family caregivers of people with dementia, anticipated discrimination was associated with lower confidence in finding health information, and disclosure-related stigma with lower confidence in evaluating it.
+- Kyu-Sun Choi, Ohsung Kwon (2026). How does career development support transform personal, social, and organizational resources into STEM researchers’ passions? Science and Public Policy scag047. https://doi.org/10.1093/scipol/scag047 SSCI; First author; Careers and human capital.
+  Finding: In a nationally representative survey of 1,000 Korean STEM researchers, high job engagement was unlikely without adequate psychological capital, whatever other support was present. Perceived career development support linked organizational culture and psychological capital to engagement.
+- Kyu-Sun Choi, So-Youn Park (2025). What drives smart tech choices? Comparing manufacturing and service firms’ journey into intelligent IT. 경영학연구 (Korean Management Review) 54(6), 1563–1592. https://doi.org/10.17287/kmr.2025.54.6.1563 KCI 우수등재; First author; Green and digital transition. Accepted for indexing in Scopus (2026).
+  Finding: In a survey of 316 managers, digital literacy was associated with the intention to use intelligent IT in both manufacturing and services, but through different paths. In services, privacy concerns weakened the link.
+- 최규선, 김찬우 (2025). 중장년 과학기술인력의 고용가능성과 혁신행동에 대한 자원보존이론적 접근: 조절효과 검증 및 K-means 군집 분석. [A resource conservation theory approach to the employability and innovative behavior of upper middle-aged scientists and engineers: Verification of moderating effects and K-means analysis] 인적자원개발연구 (Korean Journal of Human Resource Development) 28(4), 121–168. https://doi.org/10.24991/KJHRD.2025.11.30.121.168 KCI; First author; Careers and human capital. Outstanding Paper Award for the conference version, Korean Association of Human Resource Development and KIRD (2025).
+  Finding: Career development support was associated with innovative behaviour through employability. Among staff aged 45 and over, cluster analysis found three groups with different levels of employability, which also differed by job position.
+- 최규선 (2025). 개인정보 제공 수용성에 대한 심리적 요인의 영향: 프라이버시 망설임, 통제, 알고리즘 책임 인식을 중심으로. [The influence of psychological factors on the acceptance of personal information provision: Focusing on privacy-induced hesitation, belief in digital privacy control, and perceived algorithmic accountability] 디지털경제사회연구 3(1), 7–34. https://doi.org/10.23388/JDES.2025.3.1.003 KCI 등재후보; Sole author; Green and digital transition.
+  Finding: Perceived control over privacy was associated with accepting personal data requests by way of perceived algorithmic accountability, whatever the user’s digital literacy. Only among less digitally literate users did a stronger sense of control go with lower acceptance.
+- 최규선, 정석환, 김민석 (2025). CVC의 딥테크 스타트업 투자 결정요인 도출: fsQCA 및 IPA 기반 투자자 비교 분석. [Identification of investment decision factors for deep tech startups from a corporate venture capital perspective: A comparative analysis by investor type using fsQCA and IPA] 벤처창업연구 (Asia-Pacific Journal of Business Venturing and Entrepreneurship) 20(4), 215–232. https://doi.org/10.16972/apjbve.20.4.202508.215 KCI; First author; Scale-up and venture finance. Best Paper Award, Korean Society of Business Venturing (2025).
+  Finding: Corporate and other venture investors alike value technological capability in deep-tech startups, but their other criteria diverge. Corporate investors stress metropolitan location and financial stability; the others weigh organizational capability and regional innovativeness, and invest actively outside the capital region.
+- 박소연, 최규선 (2025). 벤처기업의 혁신지향성이 ESG 경영을 통해 혁신성과로 이어지는가? [The innovation orientation of venture companies lead to innovation performance through ESG management?] 벤처창업연구 (Asia-Pacific Journal of Business Venturing and Entrepreneurship) 20(3), 39–53. https://doi.org/10.16972/apjbve.20.3.202506.39 KCI; Corresponding author; Green and digital transition.
+- 박소연, 최규선 (2025). 사회적가치지향성 기반 벤처기업의 ESG경영인식과 경영성과. [ESG management awareness and management performance of venture companies based on social value orientation] 혁신기업연구 (Innovation Enterprise Research) 10(2), 335–358. https://doi.org/10.37297/IER.2025.6.10.2.335 KCI; Corresponding author; Green and digital transition.
+- 이양수, 박소연, 최규선, 현병환 (2025). 혁신지향적 벤처기업의 ESG 경영과 성과. [Research on innovation orientation and ESG management performance of venture companies] 벤처혁신연구 (Journal of Venture Innovation) 8(2), 73–92. https://doi.org/10.22788/8.2.4 KCI; Co-author; Green and digital transition.
+- 박소연, 최규선 (2025). 시니어의 경력지향성과 창업 간 관계에 있어서 창업지원의 의미. [The significance of entrepreneurship support in the relationship between seniors’ career orientation and entrepreneurship] 혁신기업연구 (Innovation Enterprise Research) 10(1), 433–456. https://doi.org/10.37297/IER.2025.3.10.1.433 KCI; Corresponding author; Careers and human capital.
+- 강성일, 최규선, 현병환 (2025). 경영진 지원이 IT 자원 조율 역량, 혁신 역량을 매개로 기업 성과에 미치는 영향. [The impact of executive support on corporate performance mediated by IT resource coordination capability and innovation capability] 중소기업금융연구 45(1), 59–84. https://doi.org/10.33219/jsmef.2025.45.1.004 KCI; Co-author; Green and digital transition.
+- 최규선 (2025). 과학기술 분야 재직자의 혁신 행동을 끌어내는 힘: 공공·민간 조직별 개인·심리적 특성과 직무 열의의 역할 차이. [What drives innovative behavior in STEM employees? The roles of personal and psychological characteristics and job engagement: A comparison of public and private organizations] 한국혁신학회지 (Innovation Studies) 20(1), 145–182. https://doi.org/10.46251/INNOS.2025.2.20.1.145 KCI; Sole author; Careers and human capital. Best Paper Award for the conference version, Korea Society of Innovation and KIRD (2024).
+  Finding: Among 2,000 science and technology employees, job engagement was linked to innovative behaviour in public institutes and private firms alike, while transformational leadership showed no direct association.
+- 옥준우, 최규선, 현병환 (2024). 사회적 지지 유형별 자기효능감과 창업의도에 미치는 영향: 성별 차이 분석. [Analysis of gender differences in the effect of self-efficacy and entrepreneurial intention by types of social support] 한국콘텐츠학회논문지 (Journal of the Korea Contents Association) 24(12), 586–603. https://doi.org/10.5392/JKCA.2024.24.12.586 KCI; Co-author; Careers and human capital.
+- 박소연, 최규선 (2024). 제2차 베이비붐 세대의 은퇴 준비: 퇴직자의 새로운 시작을 돕는 창업교육 연구. [Preparing for the second baby boom retirement: A study on entrepreneurship education to support a fresh start for retirees] 벤처창업연구 (Asia-Pacific Journal of Business Venturing and Entrepreneurship) 19(5), 231–245. https://doi.org/10.16972/apjbve.19.5.202410.231 KCI; Corresponding author; Careers and human capital.
+- 박소연, 최규선 (2024). 지속가능경영의 시대, 벤처기업인들이 인식하는 ESG 경영활동. [In the era of sustainable management, ESG management activities as perceived by venture entrepreneurs] 혁신기업연구 (Innovation Enterprise Research) 9(3), 69–92. https://doi.org/10.37297/IER.2024.9.9.3.69 KCI; Corresponding author; Green and digital transition.
+- 이상환, 최규선, 현병환 (2024). 기업가정신이 기술혁신역량에 미치는 영향: 흡수역량의 매개효과 및 수도권/비수도권 간 비교. [The effect of entrepreneurship on technological innovation capabilities: The mediating effect of absorptive capacity and comparison between metropolitan/non-metropolitan areas] 경영컨설팅연구 24(4), 205–218. KCI; Co-author; Scale-up and venture finance.
+- 이상환, 최규선, 현병환 (2024). 기업가정신이 경영성과에 미치는 영향: 지역별 흡수역량의 매개효과 중심. [The impact of entrepreneurial spirit on firm performance: A focus on the mediating effect of regional absorptive capacity] 혁신클러스터연구 14(2), 275–301. KCI; Co-author; Scale-up and venture finance.
+- 최규선, 김방룡 (2024). 성향점수매칭(PSM) 기반 지역 기술혁신 격차 및 영향력 분석: 수도권 대 비수도권. [Analyzing regional technological innovation disparities and impacts based on propensity score matching (PSM): Capital vs. non-capital] 기술혁신학회지 (Journal of Korea Technology Innovation Society) 27(2), 309–333. https://doi.org/10.35978/jktis.2024.4.27.2.309 KCI; First author; Scale-up and venture finance.
+  Finding: Across 18,957 technology firms, those in the capital region scored higher on economic innovation capability, but growing capability was more strongly associated with new jobs outside it.
+- 최규선 (2023). 테크 스타트업 연구개발 투자의 사회, 경제적 성과 창출 효과. [The social and economic impact of investing in R&D for tech startups] 아시아태평양융합연구교류논문지 (Asia-pacific Journal of Convergent Research Interchange) 9(9), 279–299. https://doi.org/10.47116/apjcri.2023.09.22 KCI; Sole author; Scale-up and venture finance.
+- 최규선, 김혜주 (2023). 테크 스타트업 성과 창출의 핵심: 동적 역량 기반의 비즈니스 모델 구축. [The key to tech startup performance: Building a dynamic capability-based business model] 경영컨설팅연구 23(4), 279–293. KCI; First author; Scale-up and venture finance.
+- 박소연, 최규선 (2023). 아웃플레이스먼트 활성화를 위한 퇴직예정자의 창업의도 연구: 창업자기효능감 매개효과 중심. [A study on entrepreneurial intentions of expected retirees for activation of outplacement: Focusing on the mediating effect of entrepreneurial self-efficacy] 경영교육연구 (Korean Business Education Review) 38(4), 27–59. https://doi.org/10.23839/kabe.2023.38.4.27 KCI; Corresponding author; Careers and human capital.
+- 최규선, 박소연 (2023). 수도권, 비수도권 지역 기술 기반 기업의 지능정보 기술 수용도 연구. [Comparison of technology adoption: Intelligent information technology of the technology-based companies in the capital region and non-capital regions] 유통경영학회지 (Journal of Distribution and Management Research) 26(3), 87–105. https://doi.org/10.17961/jdmr.26.03.202306.87 KCI; First author; Green and digital transition.
+- Zhunwoo Kim, Duk Hee Lee, Kyu-Sun Choi, Ohsung Kwon (2023). Balancing patent portfolios and R&D efforts: Examining firm performance. Management Decision 61(5), 1113–1131. https://doi.org/10.1108/MD-03-2022-0400 SSCI; Co-author; Scale-up and venture finance.
+  Finding: Across 296 Korean ICT small and medium-sized firms over five years, a more diversified patent portfolio was associated with a lower return on assets. The negative association weakened only where R&D intensity was sufficiently high.
+- 최규선 (2022). 혁신역량과 경영성과에 관한 연구: 기업 소재지별 다중집단분석. [A study on innovation capability and business performance: Multi-group analysis by company location] 한국콘텐츠학회논문지 (Journal of the Korea Contents Association) 22(10), 703–722. https://doi.org/10.5392/jkca.2022.22.10.703 KCI; Sole author; Scale-up and venture finance.
+- 최규선, 김현, 현병환 (2022). R&D 역량이 혁신행동에 미치는 영향: 기술사업화, 융합역량의 매개효과. [The effect of R&D capability on corporate’s innovative behavior: Focusing on the mediating effect of technology commercialization and convergence capabilities] 대한경영학회지 (Korean Journal of Business Administration) 35(5), 853–882. https://doi.org/10.18032/kaaba.2022.35.5.853 KCI; First author; Scale-up and venture finance.
+- 최규선, 현병환 (2022). 네트워크 역량과 지식공유가 혁신행동에 미치는 영향: 개방형 혁신의 매개효과. [The effect of network capability and knowledge sharing on innovative behavior: Mediating effect of open innovation] 경영교육연구 (Korean Business Education Review) 37(2), 343–372. https://doi.org/10.23839/kabe.2022.37.2.343 KCI; First author; Scale-up and venture finance.
+- 최규선, 김현, 현병환 (2022). 정부지원, 네트워크 및 연구개발 역량이 융합역량에 미치는 영향: 기술사업화 매개효과 중심. [Effect of government support, network and R&D capability on convergence capability: Focusing on the mediating effect of technology commercialization] 유통경영학회지 (Journal of Distribution and Management Research) 25(2), 47–65. https://doi.org/10.17961/jdmr.25.02.202204.47 KCI; First author; Scale-up and venture finance.
+- 최규선, 현병환 (2022). 디지털 전환 시대: 정부지원, 네트워크 역량과 지식공유가 혁신행동을 거쳐 혁신성과에 미치는 영향. [In the era of digital transformation: The effect of government support, network capability and knowledge sharing on innovation performance through innovative behavior] 디지털융복합연구 (Journal of Digital Convergence) 20(4), 353–366. https://doi.org/10.14400/JDC.2022.20.4.353 KCI; First author; Green and digital transition.
+
+## Books (8)
+
+- 스타트업 마에스트로: 기후·에너지 딥테크를 위한 24단계 플레이북 [Korean edition of Disciplined Entrepreneurship for Climate and Energy Ventures, Wiley, by Ben Soltoff, Bill Aulet, Tod Hynes, Francis O’Sullivan, Libby Wayman]. 박영사 (Pakyoungsa), 2026-10-15. ISBN 979-11-442-0108-8. The cover credits 최규선 as 옮기고 씀 (translated and written by). Supported by the Asan Nanum Foundation. https://kyusunchoi.github.io/books.html#maestro-2026
+- AI 대전환 시대: KAIST가 주목한 한국 산업의 혁신과 도전 [The age of AI transformation: Innovation and challenges in Korean industry]. 율곡출판사 (Yulgok), 2026-01-28. ISBN 979-11-94359-41-8. Chapter 6, 「전고체 배터리 전·후로 변모할 미래 모빌리티 사회」 (mobility before and after all-solid-state batteries). https://kyusunchoi.github.io/books.html#ai-2026
+- 기후미래 코리아: 글로벌 기후 위기를 기회로 전환하는 23가지 통찰 [Climate Futures Korea: 23 insights for turning the global climate crisis into opportunity]. 2025-12-12. ISBN 979-11-994491-4-5. Co-author, with 탄소중립정책포럼 (Korea Carbon Neutrality Forum). https://kyusunchoi.github.io/books.html#climate-future-2025
+- 기후테크 코리아: 대한민국 혁신을 이끄는 솔루션 [Climate Tech Korea: Solutions leading Korean innovation]. 박영사 (Pakyoungsa), 2024-12-15. ISBN 979-11-303-2198-1. Co-author, with 한국환경경영학회 (Korean Environmental Management Association). https://kyusunchoi.github.io/books.html#climatetech-2024
+- 기후테크 솔루션을 논하다: 탄소중립과 혁신으로 향하는 미래의 길 [On climate tech solutions: The road to carbon neutrality and innovation]. 국가녹색기술연구소·국가과학기술연구회 (National Institute of Green Technology and National Research Council of Science & Technology), 2024. ISBN 979-11-86271-89-6. Chapter 31, 「제조강국 코리아의 생존전략 ‘대덕특구 녹색기술 사업화’」 (green technology commercialization at Daedeok as a survival strategy for Korean manufacturing). https://kyusunchoi.github.io/books.html#climate-solutions-2024
+- 한국 산업의 이슈와 혁신전략 [Issues and innovation strategies in Korean industry]. 율곡출판사 (Yulgok), 2023-09-15. ISBN 979-11-91812-52-7. Chapter 5, 「기후대응 정책과 그린빌딩 산업의 미래」 (climate policy and the future of the green building industry). Outstanding Academic Book, National Academy of Sciences of the Republic of Korea (2024). https://kyusunchoi.github.io/books.html#industry-2023
+- 한국 산업의 혁신 전략 [Innovation strategies for Korean industry]. 율곡출판사 (Yulgok), 2020-08-05. ISBN 979-11-87897-94-1. Chapter 7, 「국내 스마트 디바이스 산업의 미래」 (the future of Korea’s smart device industry). Sejong Outstanding Academic Book (2020). https://kyusunchoi.github.io/books.html#industry-2020
+- 한국 산업의 미래 전략 [Future strategies for Korean industry]. 율곡출판사 (Yulgok), 2019-04-30. ISBN 979-11-87897-60-6. Chapter 1, 「통신산업의 디지털 트랜스포메이션」 (digital transformation in telecommunications). Sejong Outstanding Academic Book (2019). https://kyusunchoi.github.io/books.html#industry-2019
+
+## Public policy reports (20)
+
+- 주요국 정밀화학 관련 통계·분류체계 비교와 국내 개선 방향 [Fine-chemicals statistics and classification systems in major economies, and how Korea can improve its own]. 한국화학연구원 (Korea Research Institute of Chemical Technology (KRICT)), KRICT Insight 26-2, 2026-11. Author. https://kpis.krict.re.kr/portal/krist/kristPrtlDetail.do?menuNo=060200&mngNo=KRI00000000000042723
+- 2026 대전 스타트업 투자생태계 조사연구 [The Daejeon startup investment ecosystem, 2026]. 한국엔젤투자협회 충청권 엔젤투자허브 (Korea Business Angels Association, Chungcheong Angel Investment Hub), 2026. Survey and analysis. https://cc.kban.or.kr/cc/sub0502.do?boardIdx=ARE000322&mode=view
+- 2026 충북 투자연계 기업 심층 리포트 [Investment-linked firms in Chungbuk, 2026]. 한국엔젤투자협회 충청권 엔젤투자허브 (Korea Business Angels Association, Chungcheong Angel Investment Hub), 2026. Survey and analysis. https://cc.kban.or.kr/cc/sub0502.do?boardIdx=ARE000323&mode=view
+- 국내·외 기업의 기후기술 도입·적용 우수사례 벤치마킹 기초자료 수집 용역 [Benchmarking how firms in Korea and abroad adopt climate technology]. 국가녹색기술연구소 (National Institute of Green Technology), 2026.
+- 대전 스마트농산업 기업의 혁신생태계 조성 방안에 관한 연구 [Building an innovation ecosystem for Daejeon’s smart agri-industry firms]. 대전세종연구원 (Daejeon Sejong Research Institute), 정책 2025-08, 2025-08. Co-author, non-standing research fellow. https://www.dsi.re.kr/board.es?mid=a10101000000&bid=0001&list_no=34095&act=view
+- 대전 창업투자생태계 조사연구 보고서 [The Daejeon startup investment ecosystem]. 한국엔젤투자협회 (Korea Business Angels Association), 2025-10. Principal investigator. https://www.vcs.go.kr/web/portal/bbs/notice/129775?baCommSelec=false&baNotice=false&baOpenDay=false&baUse=true&bcId=notice&cp=5&pageSize=10
+- ICT 기술 융합형 스마트농업 기술정책 동향 [Technology policy trends in ICT-based smart farming]. 정보통신기획평가원 (Institute of Information & Communications Technology Planning & Evaluation (IITP)), 주간기술동향 2181호, 2025-07-02. Sole author. https://www.itfind.or.kr/streamdocs/view/sd;streamdocsId=skGzoJv9hwiJduPbXYOUk1efzEQqjuJFv9l824IX6S8
+- 과학기술인 혁신 활동의 동력, ‘직무열의’ 제고 전략 [Job engagement as the engine of innovation among scientists and engineers]. 국가과학기술인력개발원 (Korea Institute of Human Resources Development in Science and Technology (KIRD)), R&D 인재성장 이슈페이퍼 2025-2호, 2025-03. Sole author. https://www.kird.re.kr/communication/publications/issuePaper/e3ef370e-a187-410f-abfe-96a59bde3dea
+- 개방형 공공 R&D 혁신 생태계 구축을 통한 딥테크 스타트업과 대기업·CVC 연계 투자 활성화 방안 [Linking deep-tech startups with corporates and CVCs through open public R&D]. 한국과학기술기획평가원 (Korea Institute of S&T Evaluation and Planning (KISTEP)), KISTEP Fellowship Program, 2025. Fellow.
+- 2024–2028 국가재정운용계획: R&D 부문 재정지원 정책 [National Fiscal Management Plan 2024–2028: Fiscal policy for R&D]. 기획재정부·한국조세재정연구원 (Ministry of Economy and Finance, Korea Institute of Public Finance), 2024-12. Contributing author. https://www.kipf.re.kr/kor/Publication/All/kiPublish/ALL/view.do?serialNo=527369
+- 대전 테크기업 R&D 투자 특성: 통계 기반 딥테크 스타트업 육성전략 [How Daejeon’s tech firms invest in R&D: A data-based strategy for deep-tech startups]. 대전과학산업진흥원 (Daejeon Institute of Science & Technology for Enterprise & People (DISTEP)), 2023-08. Author. https://distep.re.kr/publication/view/id/605
+- 2023년도 대전 R&D 500대 기업 스코어보드 [The Daejeon R&D scoreboard: Top 500 firms, 2023]. 대전과학산업진흥원 (Daejeon Institute of Science & Technology for Enterprise & People (DISTEP)), 통계브리프 제2023-1호, 2023-08. Sole author. https://distep.re.kr/statistics/view/id/604
+- 2023년도 대전지역 기업통계 보고서 [Business statistics for the Daejeon region, 2023]. 대전과학산업진흥원 (Daejeon Institute of Science & Technology for Enterprise & People (DISTEP)), 통계브리프 제2023-2호, 2023-08. Sole author. https://distep.re.kr/statistics/view/id/603
+- 대전과학기술진흥종합계획(2023~2027) [Daejeon Science and Technology Promotion Plan, 2023–2027]. 대전광역시·대전과학산업진흥원 (Daejeon Metropolitan City and DISTEP), 2023. https://distep.re.kr/publication/view/id/546
+- 대전지역 고성장기업 현황 및 활성화 전략 [High-growth companies in Daejeon: Current status and promotion strategies]. 대전과학산업진흥원 (Daejeon Institute of Science & Technology for Enterprise & People (DISTEP)), DISTEP 제2022-3호, 2022-12. Lead author. https://distep.re.kr/publication/file_down/id/998
+- 혁신창업 활성화 및 창업생태계 발전방안 [Revitalizing innovative startups and developing the startup ecosystem]. 과학기술정책연구원 (Science and Technology Policy Institute (STEPI)), 혁신창업 및 기업가정신 생태계 모니터링 사업(8차년도) 제2권, 2022-12. Co-author. https://distep.re.kr/publication/file_down/id/999
+- 공공 기술사업화·창업 활성화 방안: 지역혁신 관점 [Commercializing public technology and startups: A regional innovation view]. 대전과학산업진흥원 (Daejeon Institute of Science & Technology for Enterprise & People (DISTEP)), DISTEP 제2022-2호, 2022-01. https://distep.re.kr/publication/file_down/id/997
+- 기술융합형 딥테크 투자플랫폼 구축방안 [Building an investment platform for convergent deep tech]. 대전과학산업진흥원 (Daejeon Institute of Science & Technology for Enterprise & People (DISTEP)), DISTEP 제2022-1호, 2022-01. https://distep.re.kr/publication/file_down/id/996
+- 혁신성장의 길 Ⅰ: 국내 ICT 기업의 성장정체 해소방안 (기업유형편) [The road to innovative growth I: Overcoming stagnation in Korean ICT firms, by firm type]. 정보통신기획평가원 (Institute of Information & Communications Technology Planning & Evaluation (IITP)), SPOT 2019-10, 2019-05-24. Sole author.
+- 혁신성장의 길 Ⅱ: 국내 ICT 기업의 성장정체 해소방안 (업종편) [The road to innovative growth II: Overcoming stagnation in Korean ICT firms, by industry]. 정보통신기획평가원 (Institute of Information & Communications Technology Planning & Evaluation (IITP)), SPOT 2019-11, 2019-05-24. Sole author.
+
+## Op-eds and columns
+
+- 2024-12-29, TechM: [탄소중립과 혁신III] (18) 2025년 을사년, ISSB 공시와 코리아 밸류업 [ISSB disclosure and the Korea value-up programme] https://www.techm.kr/news/articleView.html?idxno=133973
+- 2024-11-20, TechM: [탄소중립과 혁신III] (8) 기후테크 스타트업의 성패, 대학에 달려있다 [Whether climate-tech startups succeed depends on universities] https://www.techm.kr/news/articleView.html?idxno=132532
+- 2024-05-14, KAIST Times: 산업트렌드연구회 1편: 韓 모빌리티 스타트업 블리츠스케일링, 독일과 함께라면 가능하다 [Korean mobility startups can blitzscale together with Germany] https://times.kaist.ac.kr/news/articleView.html?idxno=21734
+- 2023-03-20, TechM: [탄소중립과 혁신II] (44) 제조강국 코리아의 생존전략 ‘대덕특구 녹색기술 사업화’ [Green technology commercialization at Daedeok as a survival strategy for Korean manufacturing] https://www.techm.kr/news/articleView.html?idxno=108139
+- 2018-06, 포카스온: 보다 명료하게 본연의 나로 살아가는 방법 [Living more clearly as oneself]
+- 2018-04-03, Digital Times: [발언대] 글로벌 클라우드 영토 전쟁 [The global battle for cloud territory] https://www.dt.co.kr/article/11158538
+
+## Press coverage
+
+- 2026-10-15, NBN TV: 박영사, ‘스타트업 마에스트로: 기후·에너지 딥테크를 위한 24단계 플레이북’ 출간 [Pakyoungsa publishes the Korean edition of the MIT climate-venture playbook] https://www.nbntv.co.kr/news/articleView.html?idxno=4026037
+- 2026-10-14, Startup Recipe: [AI서머리] 기후·에너지 창업 24단계 ‘스타트업 마에스트로’ 출간 [Twenty-four steps to a climate and energy venture] https://startuprecipe.co.kr/archives/5837310
+- 2025-07-02, Apple Economy: 스마트농업, 솔루션별 ‘최적화’ 기술이 중요 [Smart farming needs optimization solution by solution] https://www.apple-economy.com/news/articleView.html?idxno=76600
+- 2024-12-16, TechM: 대한민국 기후테크 전문가들의 통찰…‘기후테크 코리아’ [Insights from Korea’s climate-tech experts] https://www.techm.kr/news/articleView.html?idxno=133577
+- 2024-06-13, TechM: [기후테크솔루션] ③민관협력 통한 기후테크 스타트업 육성으로 글로벌 문 열자 [Opening global markets to climate-tech startups through public-private cooperation] https://www.techm.kr/news/articleView.html?idxno=126028
+- 2023-12-07, Herald Economy: 과학자 자발적 학습모임 ‘러닝랩’…융합연구 꽃 피웠다 [Scientists’ voluntary Learning Labs bring convergent research into bloom] https://biz.heraldcorp.com/article/3276098
+- 2023-11-29, HelloDD: 국내 딥사이언스 기업, 유럽진출 환경 좋아진다 [Better conditions for Korean deep-science firms entering Europe] https://www.hellodd.com/news/articleView.html?idxno=102623
+- 2021-07-29, HelloDD: “포스코-포스텍 벤처 야망 자극” 대덕사람들 포항 탐방기 [Daedeok visits Pohang’s POSCO–POSTECH venture scene] https://www.hellodd.com/news/articleView.html?idxno=93729
+- 2020-08-14, Maeil Business Newspaper: 한국산업 어디로 가야 하나, “한국산업의 혁신전략” 출간 [Where should Korean industry go? A new book on innovation strategy] https://www.mk.co.kr/news/culture/view/2020/08/839804/
+
+## Video
+
+- 2025-02-10, KIRD: 공부하는 즐거움, 한국혁신학회–KIRD 공동학술대회 탐방기 [The pleasure of study: Inside the joint conference of the Korea Society of Innovation and KIRD] https://www.youtube.com/watch?v=qTnWWjQtwtw
+- 2024-02-22, KIRD: 2023년 과학기술인 학습조직 지원사업 러닝랩 대표성과 ①대청연팀(대상) 인터뷰 [Interview with the 2023 Learning Lab grand-prize team] https://www.youtube.com/watch?v=UblL8ilLjB0
+- 2023-12-05, KIRD: 2023년 러닝랩(Learninglab) 사업 성과공유회 [Learning Lab results meeting, 2023] https://www.youtube.com/watch?v=N8vTiDk3JWs
+- 2023-02-12, KIRD: 2022년 과학기술인 학습조직 지원사업 러닝랩 대표성과 [Learning Lab highlights, 2022] https://www.youtube.com/watch?v=jirPsLZj7Bc
+
+## Curriculum vitae
+
+### Positions 
+
+Nov 2026–present **Ajou University**, Graduate School Innovation Center
+: Research Professor (연구교수)
+: Policy research and strategy for graduate school innovation; planning, operations, and performance management for the BK21 FOUR Graduate School Innovation Support Program
+
+Nov 2024–Oct 2026 **Ajou University**, Industry–Academia Cooperation Foundation
+: Special-Appointment Professor
+
+2023–2024 **Korea Science and Technology Holdings (KST)**
+: Director, Senior Investment Manager
+
+2021–2023 **Daejeon Institute of Science & Technology for Enterprise & People (DISTEP)**
+: Senior Researcher
+
+2019–2021 **National Security Research Institute (NSR)**
+: Technology Licensing Officer
+
+2016–2019 **Institute of Information & Communications Technology Planning & Evaluation (IITP)**
+: Senior Researcher
+
+2014–2016 **National Information Society Agency (NIA)**
+: Researcher
+
+### Education 
+
+2023 **PhD**, Convergence Consulting, Daejeon University
+: Valedictorian, 4.5/4.5. Dissertation: capability factors in firm market performance creation, comparing capital and non-capital regions.
+
+2019 **MS**, Management of Technology, KAIST
+: Salutatorian, 4.13/4.3. Thesis: government open-source software platform ecosystem formation.
+
+2014 **BA**, Library and Information Science, Sungkyunkwan University
+: Valedictorian, 4.41/4.5.
+
+### Grants 
+
+2026–2028 **National Research Foundation of Korea**, Early-Career Researcher Program (Humanities and Social Sciences)
+: Principal Investigator, sole award
+
+2026–2027 **Korea Technology Innovation Society**, Early-Career Researcher Program
+: Principal Investigator, sole award
+: Operating factors of venture studios for public technology commercialization
+
+2025–2026 **Asan Nanum Foundation**, Asan University Climate Tech Entrepreneurship Program
+: Project Manager
+
+2025 **Ministry of Science and ICT**, Public Technology-Based Market-Connected Startup Exploration Program (Korean I-Corps)
+: Project Manager
+
+2025 **KISTEP Fellowship Program**
+: Fellow
+: Open public R&D ecosystems linking deep-tech startups with corporates and CVCs
+
+2025 **Korea Business Angels Association**, Daejeon Startup Investment Ecosystem Study
+: Principal Investigator
+
+2025 **Daejeon Sejong Research Institute**, Innovation Ecosystem for Daejeon's Smart Agri-Industry Firms
+: Non-Standing Research Fellow
+
+2025 **KISDI**, Digital Economy and Society Research Program
+: Principal Investigator
+
+### Research projects 
+
+| Period | Project | Funder | Role |
+|:--|:--|:--|:--|
+| 2026.06–2028.05 | Labor adaptation, employability, and human–technology coexistence in industrial transition driven by circular digital twins (Early-Career Researcher Program, Humanities and Social Sciences) | National Research Foundation of Korea | Principal Investigator |
+| 2026.05–2027.05 | Operating factors of venture studios for advancing public technology commercialization (Early-Career Researcher Program) | Korea Technology Innovation Society | Principal Investigator |
+| 2025.09–2025.12 | KAIST Holdings technology commercialization model enhancement and strategy development (2025 University Technology Management Promotion Program) | KAIST Holdings | Participating Researcher |
+| 2025.08–2025.10 | Daejeon startup investment ecosystem study | Korea Business Angels Association | Principal Investigator |
+| 2025.04–2025.09 | Linking deep-tech startups with corporates and CVCs through an open public R&D innovation ecosystem (KISTEP Fellowship Program) | KISTEP | Fellow |
+| 2025.03–2025.05 | Innovation ecosystem for Daejeon's smart agri-industry firms (Policy Report 2025-08) | Daejeon Sejong Research Institute | Non-Standing Research Fellow |
+| 2024.04–2024.12 | Deep Science Startup Support Program: commercializing composite solid electrolytes and silicon anode materials for high-power all-solid-state batteries (RS-2024-00431842) | COMPA, Ministry of Science and ICT | Participating Researcher |
+| 2024.04–2024.10 | Global collaborative scale-up R&D for advanced S&T firms (RS-2024-00433502) | COMPA, Ministry of Science and ICT | Participating Researcher (operations lead) |
+| 2024.04–2024.10 | Diffusion and commercialization of public research outcomes, 2024 (RS-2024-00435444) | COMPA, Ministry of Science and ICT | Participating Researcher |
+| 2023.11–2024.02 | Diffusion and commercialization of public research outcomes, 2023 (RS-2023-00257963) | COMPA, Ministry of Science and ICT | Participating Researcher |
+| 2019.01–2019.12 | ICT trend analysis and policy support (RS-2019-II190153) | IITP | Participating Researcher |
+
+: Periods reflect the term of participation. COMPA = Commercializations Promotion Agency for R&D Outcomes. 
+
+### Awards 
+
+2025
+: Best Paper Award, Korean Society of Business Venturing
+: Outstanding Paper Award (conference paper), Korean Association of Human Resource Development and KIRD
+
+2024
+: Best Paper Award (conference paper), Korea Society of Innovation and KIRD
+: President's Award for Outstanding Research, Daejeon University
+
+2023
+: Grand Prize, Learning Lab Program, Korea Institute of Human Resources Development in Science and Technology (KIRD)
+
+2022
+: Excellence Award, Learning Lab Program, KIRD, as team leader
+: President's Commendation, DISTEP, the first Outstanding Employee designation
+
+2021
+: Minister's Award, Ministry of Science and ICT, KISTI NTIS Data Utilization Competition
+
+2017
+: President's Award, IITP
+: Academic Excellence Award, KAIST (2017–2018)
+
+### Teaching 
+
+2025–present **Ajou University**
+: Entrepreneurship (3 credits, instructor of record, 16 sessions)
+: Deep-tech entrepreneurship (A-DeepTech Venture Lab), BK21 graduate curriculum, fall 2026
+: Faculty advisor, Google–Ajou AI Convergence Capstone Design (5 teams)
+: Faculty advisor, campus startup clubs and laboratory spin-offs
+: Mentoring for student and faculty pre-founders (100 sessions)
+
+2019–2022 **Sejong Metropolitan Office of Education**
+: Venture Entrepreneurship: Theory and Practice, a joint campus curriculum of 174 certified hours, 8 courses over 7 semesters
+
+### Service 
+
+Oct 2026–Oct 2028 **Daejeon Metropolitan Government**, Address Information Committee (주소정보위원회)
+: Appointed Member, 20 October 2026 to 19 October 2028
+: Review of road-name designation and changes involving two or more autonomous districts and other significant address-information matters
+
+2026– **International Schumpeter Society**
+: Member; ISS 2026 Conference, Strasbourg
+
+2026– **Climate Future Network**
+: Advisor
+
+2025– **Korea Technology Innovation Society**
+: Vice Chair, Innovation and Entrepreneurship Research Division
+
+2023–2027 **Bio I-Core Program**
+: Advisory Committee Member. Current appointment: November 1, 2026–October 31, 2027
+: Previous appointments: December 22, 2023–October 17, 2024; November 1, 2025–October 31, 2026
+
+2018– **KAIST Industry Trend Research Group**
+: Research Fellow; co-author of four edited volumes on Korean industry strategy
+
+2016–2019 **Telecommunications Technology Association (TTA)**, Standardization Committee
+: Project Group Member
+
+Reviewer **More than 30 manuscripts**
+: 기술혁신학회지, 산학기술학회지, 혁신클러스터연구, 산업혁신연구, 한국브랜드디자인학회지, 벤처창업연구
+
+### Selected presentations 
+
+2025
+: 대한민국 딥테크 스타트업 투자 동향. 혁신클러스터학회 추계학술대회 특별세션
+: 중장년 과학기술인력의 고용가능성과 혁신행동에 대한 자원보존이론적 접근. 한국인적자원개발학회 추계 공동학술대회 (우수논문상)
+: 기업벤처투자사(CVC) 중심의 딥테크 스타트업 투자 활성화 방안. 혁신클러스터학회 춘계학술대회
+
+2024
+: 과학기술 분야 재직자의 개인·심리적 특성이 직무 열의를 매개로 혁신 행동에 미치는 영향. 한국혁신학회·KIRD 공동 추계학술대회 (발표논문상 최우수상)
+
+2022
+: 기업의 시장성과 창출에 영향을 미치는 요인: 수도권·비수도권 기업 대상 퍼지셋 질적비교분석. 한국기술혁신학회 추계학술대회
+
+2019
+: 정부의 OSS 플랫폼 생태계 조성에 대한 고찰: 전자정부 표준프레임워크 사례. 기술경영경제학회 하계학술대회 KAIST 특별세션
+
+### Publications, reports and press 
+
+Journal articles are on the [Publications](publications.qmd) page, [books](books.qmd) and [policy reports](reports.qmd) have their own pages, and op-eds, press coverage and video are on the [Media](media.qmd) page.
+
+### Certifications 
+
+2023
+: Research Planning Professional
+: Technology Commercialization Coordinator
+
+2022
+: Venture Capitalist, Korean Venture Capital Association
+: Accredited Angel Investor, Korea Business Angels Association
+: Patent Management Consultant, Level 1
+
+2021
+: Business Model Consultant
+: Technology Startup Consultant
+
+2015
+: Privacy Impact Assessment Professional, NIA
+: ITIL Foundation, EXIN
+
+2014
+: Librarian, Level 2, Ministry of Culture, Sports and Tourism

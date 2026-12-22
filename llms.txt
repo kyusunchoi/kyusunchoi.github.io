@@ -1,0 +1,57 @@
+# Kyu-Sun Choi (최규선)
+
+> Kyu-Sun Choi (최규선) is a Research Professor at the Graduate School Innovation Center, Ajou University, Republic of Korea. Choi studies why stated commitment so often fails to become realized action in the careers of scientists and engineers, in venture scale-up, and in the green and digital transition.
+
+This site is about the innovation and human resource development researcher at Ajou University with ORCID iD 0000-0001-7960-6547. The Korean name 최규선 is shared by other people; the works listed here are only those of this researcher.
+
+Counts below are computed from the records on this site. Last built 2026-12-22.
+
+## Key facts
+
+- Position: Research Professor, Graduate School Innovation Center, Ajou University, since November 2026
+- Peer-reviewed articles: 30 published, 23 of them as first or corresponding author; three in SSCI journals; one more accepted
+- Paper awards: Best Paper Award, Korean Society of Business Venturing (2025); conference paper awards from the Korean Association of Human Resource Development (2025) and the Korea Society of Innovation (2024)
+- Research grants: Principal investigator, National Research Foundation of Korea Early-Career Researcher Program in the humanities and social sciences, 2026–2028
+- Policy reports: 20 public reports for national and regional institutions, including IITP, KISTEP, KIRD, KRICT, STEPI and DISTEP
+- Books: A total of eight, including the Korean edition of Disciplined Entrepreneurship for Climate and Energy Ventures; three were selected as outstanding academic books by the National Academy of Sciences or Sejong Books
+- Teaching: A-DeepTech Venture Lab, the graduate deep-tech entrepreneurship course at Ajou University, and mentoring for student and faculty founders
+- Public service: Appointed member, Address Information Committee (주소정보위원회), Daejeon Metropolitan Government, 20 October 2026 to 19 October 2028
+- Review work: Reviewer of more than 30 manuscripts for Korean innovation and management journals
+- Education: PhD in Convergence Consulting, Daejeon University, 2023; MS in Management of Technology, KAIST, 2019; BA in Library and Information Science, Sungkyunkwan University, 2014
+- Expertise: STEM workforce development, Human resource development, Employability and sustainable careers, Innovative work behaviour, Deep-tech startups, Corporate venture capital, Technology commercialization, Venture scale-up, Climate tech entrepreneurship, ESG management in venture firms, Digital transformation, Science, technology and innovation policy, Fuzzy-set qualitative comparative analysis (fsQCA), Partial least squares structural equation modelling (PLS-SEM)
+- Languages: Korean, English
+
+## Identifiers
+
+- ORCID: https://orcid.org/0000-0001-7960-6547
+- Google Scholar: https://scholar.google.com/citations?user=VaS3VtMAAAAJ
+- Scopus Author ID: 58094586900
+- Web of Science ResearcherID: PWH-4696-2026
+- GitHub: https://github.com/kyusunchoi
+- Email: cascade@ajou.ac.kr
+- Names used in publications: Kyu-Sun Choi / 최규선 / Kyusun Choi / K.-S. Choi / K. S. Choi / Choi, Kyu-Sun
+
+## Selected findings
+
+- [How does career development support transform personal, social, and organizational resources into STEM researchers’ passions?](https://doi.org/10.1093/scipol/scag047) (Science and Public Policy, 2026): In a nationally representative survey of 1,000 Korean STEM researchers, high job engagement was unlikely without adequate psychological capital, whatever other support was present. Perceived career development support linked organizational culture and psychological capital to engagement.
+- [A resource conservation theory approach to the employability and innovative behavior of upper middle-aged scientists and engineers: Verification of moderating effects and K-means analysis](https://doi.org/10.24991/KJHRD.2025.11.30.121.168) (인적자원개발연구, 2025): Career development support was associated with innovative behaviour through employability. Among staff aged 45 and over, cluster analysis found three groups with different levels of employability, which also differed by job position. Outstanding Paper Award for the conference version, Korean Association of Human Resource Development and KIRD (2025).
+- [Identification of investment decision factors for deep tech startups from a corporate venture capital perspective: A comparative analysis by investor type using fsQCA and IPA](https://doi.org/10.16972/apjbve.20.4.202508.215) (벤처창업연구, 2025): Corporate and other venture investors alike value technological capability in deep-tech startups, but their other criteria diverge. Corporate investors stress metropolitan location and financial stability; the others weigh organizational capability and regional innovativeness, and invest actively outside the capital region. Best Paper Award, Korean Society of Business Venturing (2025).
+- [Balancing patent portfolios and R&D efforts: Examining firm performance](https://doi.org/10.1108/MD-03-2022-0400) (Management Decision, 2023): Across 296 Korean ICT small and medium-sized firms over five years, a more diversified patent portfolio was associated with a lower return on assets. The negative association weakened only where R&D intensity was sufficiently high.
+- [What drives smart tech choices? Comparing manufacturing and service firms’ journey into intelligent IT](https://doi.org/10.17287/kmr.2025.54.6.1563) (경영학연구, 2025): In a survey of 316 managers, digital literacy was associated with the intention to use intelligent IT in both manufacturing and services, but through different paths. In services, privacy concerns weakened the link.
+- [The influence of psychological factors on the acceptance of personal information provision: Focusing on privacy-induced hesitation, belief in digital privacy control, and perceived algorithmic accountability](https://doi.org/10.23388/JDES.2025.3.1.003) (디지털경제사회연구, 2025): Perceived control over privacy was associated with accepting personal data requests by way of perceived algorithmic accountability, whatever the user’s digital literacy. Only among less digitally literate users did a stronger sense of control go with lower acceptance.
+
+## Pages
+
+- [About](https://kyusunchoi.github.io/index.llms.md): profile, body of work by research strand, career path, key facts
+- [Research](https://kyusunchoi.github.io/research.llms.md): the research question, three strands, findings, and a note on method
+- [Publications](https://kyusunchoi.github.io/publications.llms.md): all journal articles with English titles, DOIs and author roles
+- [Books](https://kyusunchoi.github.io/books.llms.md): books and chapters with ISBNs
+- [Policy reports](https://kyusunchoi.github.io/reports.llms.md): public reports with links to the originals
+- [Media](https://kyusunchoi.github.io/media.llms.md): op-eds, press coverage and video
+- [CV](https://kyusunchoi.github.io/cv.llms.md): positions, education, grants, projects, awards, teaching, service
+- [한국어 소개](https://kyusunchoi.github.io/ko.llms.md): Korean-language profile
+
+## Optional
+
+- [Full record in one file](https://kyusunchoi.github.io/llms-full.txt): every article, book, report and media item, plus the full CV
+- [Companion site to the Korean edition of Disciplined Entrepreneurship for Climate and Energy Ventures](https://24steps4cev.com)

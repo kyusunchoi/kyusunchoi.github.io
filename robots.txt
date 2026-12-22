@@ -1,1 +1,7 @@
+# Search engines and AI assistants are welcome to read this site.
+# Plain-text profile: https://kyusunchoi.github.io/llms.txt
+
+User-agent: *
+Allow: /
+
 Sitemap: https://kyusunchoi.github.io/sitemap.xml

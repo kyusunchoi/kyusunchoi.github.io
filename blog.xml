@@ -5,11 +5,11 @@
       xmlns:dc="http://purl.org/dc/elements/1.1/" 
       version="2.0">
 <channel>
-<title>Kyu-Sun Choi</title>
+<title>Kyu-Sun Choi (최규선)</title>
 <link>https://kyusunchoi.github.io/blog.html</link>
 <atom:link href="https://kyusunchoi.github.io/blog.xml" rel="self" type="application/rss+xml"/>
-<description>STEM workforce and careers, scale-up dynamics, green and digital transition policy</description>
-<generator>quarto-1.11.9</generator>
+<description>Working notes on method, data, and the climate-venture literature.</description>
+<generator>quarto-1.11.10</generator>
 <lastBuildDate>Tue, 28 Jul 2026 00:00:00 GMT</lastBuildDate>
 <item>
   <title>Why this site exists</title>
