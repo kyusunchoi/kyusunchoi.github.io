@@ -685,7 +685,7 @@ export function jsonLd(d: Data, page: "home" | "ko" | "publications" | "books" |
       reports: () => list(d.reports.map((r) => reportLd(r, p))),
       media: () => list([
         ...d.media.columns.filter((x) => x.url).map((x) => ({ "@type": "NewsArticle", headline: x.title, alternativeHeadline: x.gloss, author: me(p), datePublished: iso(x.date), publisher: { "@type": "Organization", name: x.outlet }, inLanguage: "ko", url: x.url })),
-        ...d.media.coverage.filter((x) => x.url).map((x) => ({ "@type": "NewsArticle", headline: x.title, alternativeHeadline: x.gloss, mentions: me(p), datePublished: iso(x.date), publisher: { "@type": "Organization", name: x.outlet }, inLanguage: "ko", url: x.url })),
+        ...d.media.coverage.filter((x) => x.url).map((x) => ({ "@type": "NewsArticle", headline: x.title, alternativeHeadline: x.gloss, description: x.detail, mentions: me(p), datePublished: iso(x.date), publisher: { "@type": "Organization", name: x.outlet }, inLanguage: "ko", url: x.url })),
         ...d.media.videos.map((v) => ({ "@type": "VideoObject", name: v.title, alternateName: v.gloss, description: v.gloss, uploadDate: iso(v.date), thumbnailUrl: `https://i.ytimg.com/vi/${v.youtube}/hqdefault.jpg`, url: `https://www.youtube.com/watch?v=${v.youtube}`, embedUrl: `https://www.youtube.com/embed/${v.youtube}`, inLanguage: "ko", about: me(p) })),
       ]),
       cv: () => ({ "@id": PERSON(p) }),
@@ -712,6 +712,8 @@ export function jsonLd(d: Data, page: "home" | "ko" | "publications" | "books" |
 
 const cite = (a: Article) =>
   `${a.authors.join(", ")} (${a.group === "press" ? `in press, ${a.year}` : a.year}). ${a.title}${/[?!.]$/.test(a.title) ? "" : "."}${a.title_en ? ` [${a.title_en}]` : ""} ${a.journal}${a.journal_en ? ` (${a.journal_en})` : ""}${where(a)}.${a.doi ? ` https://doi.org/${a.doi}` : ""}`;
+
+const pressLine = (x: Press) => `- ${iso(x.date)}, ${x.outlet}: ${x.title} [${x.gloss}]${x.detail ? `. ${x.detail}.` : ""}${x.url ? ` ${x.url}` : ""}`;
 
 function llmsHead(d: Data): string {
   const p = d.profile;
@@ -808,11 +810,11 @@ ${d.reports.map((r) => `- ${r.title} [${r.gloss}]. ${r.issuer} (${r.issuer_en})$
 
 ## Op-eds and columns
 
-${d.media.columns.map((x) => `- ${iso(x.date)}, ${x.outlet}: ${x.title} [${x.gloss}]${x.url ? ` ${x.url}` : ""}`).join("\n")}
+${d.media.columns.map(pressLine).join("\n")}
 
 ## Press coverage
 
-${d.media.coverage.map((x) => `- ${iso(x.date)}, ${x.outlet}: ${x.title} [${x.gloss}]${x.url ? ` ${x.url}` : ""}`).join("\n")}
+${d.media.coverage.map(pressLine).join("\n")}
 
 ## Video
 

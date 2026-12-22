@@ -1,6 +1,7 @@
 # 언론과 영상. 최신 항목을 위에 추가한다.
 # strand  연구 주제(careers | ventures | transition). 썸네일 아래 선의 색이 된다. 없으면 회색이다.
 # book  이 기사가 다루는 책의 id. 적으면 그 책의 표지가 썸네일로 들어가고, 연구 주제도 그 책을 따른다.
+# detail  제목만으로는 알 수 없는 내용(영문). 매체와 날짜 뒤에 붙는다.
 # 기사 사진은 언론사 저작물이고 다른 사람이 찍힌 경우가 많아 쓰지 않는다. 대신 매체 이름과 날짜로 만든 조각이 들어간다.
 
 columns:
@@ -21,6 +22,8 @@ coverage:
   - { date: 2024-06-13, outlet: TechM, outlet_ko: 테크M, title: "[기후테크솔루션] ③민관협력 통한 기후테크 스타트업 육성으로 글로벌 문 열자", gloss: "Opening global markets to climate-tech startups through public-private cooperation", book: climate-solutions-2023, url: "https://www.techm.kr/news/articleView.html?idxno=126028" }
   - { strand: careers, date: 2023-12-07, outlet: Herald Economy, outlet_ko: 헤럴드경제, title: "과학자 자발적 학습모임 ‘러닝랩’…융합연구 꽃 피웠다", gloss: "Scientists’ voluntary Learning Labs bring convergent research into bloom", url: "https://biz.heraldcorp.com/article/3276098" }
   - { strand: ventures, date: 2023-11-29, outlet: HelloDD, outlet_ko: 헬로디디, title: "국내 딥사이언스 기업, 유럽진출 환경 좋아진다", gloss: "Better conditions for Korean deep-science firms entering Europe", url: "https://www.hellodd.com/news/articleView.html?idxno=102623" }
+  - { strand: transition, date: 2021-12-16, outlet: ETNews, outlet_ko: 전자신문, title: "과기정통부, NTIS 성과 공유…지능형 서비스 강화", gloss: "Science ministry shares NTIS results and plans smarter services", detail: "Reports the top prize for Choi’s team in the NTIS Data Utilization Competition, which carries the Minister’s Award", url: "https://www.etnews.com/20211216000083" }
+  - { strand: transition, date: 2021-09-15, outlet: NTIS Blog, outlet_ko: NTIS 공식 블로그, title: "[경진대회] 2021 NTIS 정보활용 경진대회 최우수상 소개", gloss: "Meet the top-prize team of the 2021 NTIS Data Utilization Competition", detail: "Interview with Choi’s team, which won the Minister’s Award for a service matching regional firms with hydrogen research partners", url: "https://blog.naver.com/ntislove/222506188652" }
   - { strand: ventures, date: 2021-07-29, outlet: HelloDD, outlet_ko: 헬로디디, title: "“포스코-포스텍 벤처 야망 자극” 대덕사람들 포항 탐방기", gloss: "Daedeok visits Pohang’s POSCO–POSTECH venture scene", url: "https://www.hellodd.com/news/articleView.html?idxno=93729" }
   - { date: 2020-08-14, outlet: Maeil Business Newspaper, outlet_ko: 매일경제, title: "한국산업 어디로 가야 하나, “한국산업의 혁신전략” 출간", gloss: "Where should Korean industry go? A new book on innovation strategy", book: industry-2020, url: "https://www.mk.co.kr/news/culture/view/2020/08/839804/" }
 
