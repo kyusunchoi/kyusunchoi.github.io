@@ -17,7 +17,7 @@ The work is empirical and quantitative, built on national panel surveys, firm-le
 ## At a glance
 
 [Position](cv.llms.md#positions)  
-Research Professor, Graduate School Innovation Center, Ajou University, since November 2026
+Research Professor, Graduate School Innovation Center, since November 2026; at Ajou University since November 2024
 
 [Peer-reviewed articles](publications.llms.md)  
 30 published, 23 of them as first or corresponding author; three in SSCI journals; one more accepted
@@ -32,16 +32,16 @@ Principal investigator, National Research Foundation of Korea Early-Career Resea
 20 public reports for national and regional institutions, including IITP, KISTEP, KIRD, KRICT, STEPI and DISTEP
 
 [Books](books.llms.md)  
-A total of eight, including the Korean edition of Disciplined Entrepreneurship for Climate and Energy Ventures; three were selected as outstanding academic books by the National Academy of Sciences or Sejong Books
+A total of eight: translator of the Korean edition of Disciplined Entrepreneurship for Climate and Energy Ventures, and contributor to seven other volumes, three of them selected as outstanding academic books by the National Academy of Sciences or Sejong Books
 
 [Teaching](cv.llms.md#teaching)  
-A-DeepTech Venture Lab, the graduate deep-tech entrepreneurship course at Ajou University, and mentoring for student and faculty founders
+A-DeepTech Venture Lab, the graduate deep-tech entrepreneurship course at Ajou University, and 100 mentoring sessions for student and faculty pre-founders
 
 [Public service](cv.llms.md#service)  
 Appointed member, Address Information Committee (주소정보위원회), Daejeon Metropolitan Government, 20 October 2026 to 19 October 2028
 
 [Review work](cv.llms.md#service)  
-Reviewer of more than 30 manuscripts for Korean innovation and management journals
+Reviewer of more than 30 manuscripts for six Korean journals, including 기술혁신학회지 and 벤처창업연구
 
 ## The work, shelved by research strand
 
@@ -196,7 +196,7 @@ Perceived control over privacy was associated with accepting personal data reque
 
 기후·에너지 딥테크를 위한 24단계 플레이북
 
-The Korean edition of Disciplined Entrepreneurship for Climate and Energy Ventures by Ben Soltoff, Bill Aulet, Tod Hynes, Francis O’Sullivan, Libby Wayman (Wiley), published by Pakyoungsa on 15 October 2026 with support from the Asan Nanum Foundation.
+I translated and wrote the Korean edition of Disciplined Entrepreneurship for Climate and Energy Ventures by Ben Soltoff, Bill Aulet, Tod Hynes, Francis O’Sullivan, Libby Wayman (Wiley). Pakyoungsa published it on 15 October 2026 with support from the Asan Nanum Foundation.
 
 It is the core text of A-DeepTech Venture Lab, the graduate deep-tech entrepreneurship course I teach at Ajou University. Worksheets and exercises for each of the 24 steps are on the companion site.
 
