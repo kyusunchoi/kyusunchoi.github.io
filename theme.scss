@@ -109,7 +109,11 @@ a:hover { text-decoration-color: currentColor; text-decoration-thickness: 2px; }
   .navbar .navbar-toggler { order: 1; margin: 0; }
   .navbar .navbar-container > .navbar-brand-container { order: 2; margin: 0 auto 0 0.8rem !important; }
   .navbar #quarto-search { order: 4; margin: 0 !important; }
-  .navbar .navbar-collapse { order: 5; }
+  // 펼친 메뉴는 본문과 같은 시작선에 맞추고, 아래에 선을 그어 본문과 나눈다.
+  .navbar .navbar-collapse { order: 5; padding-inline: 0; }
+  .navbar .navbar-collapse :is(.navbar-nav, .nav-item) { margin-inline: 0; padding-inline: 0; }
+  .navbar .navbar-nav .nav-link { padding-inline: 0 !important; }
+  .navbar .navbar-collapse:is(.show, .collapsing) { padding-bottom: 0.7rem; border-bottom: 1px solid $rule; }
 }
 
 // 모든 페이지의 왼쪽 시작선을 첫 화면과 맞춘다. 목차는 오른쪽 끝에 둔다.
