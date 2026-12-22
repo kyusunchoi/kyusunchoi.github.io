@@ -403,8 +403,12 @@ ${url ? `<a class="stand" href="${url}" tabindex="-1" aria-hidden="true">${thumb
 </article>`;
 }
 
+/** 최신 연도부터 늘어놓고, 같은 해 안에서는 제1·교신·단독 저자 논문을 먼저 둔다. */
+const byYearLeadFirst = (a: Article, b: Article) =>
+  b.year - a.year || Number(a.role === "coauthor") - Number(b.role === "coauthor") || byNewest(a, b);
+
 export const articleList = (d: Data, choose: (a: Article) => boolean, level = 3) =>
-  `<div class="entries">\n${d.articles.filter(choose).sort(byNewest).map((a) => articleEntry(a, level)).join("\n")}\n</div>`;
+  `<div class="entries">\n${d.articles.filter(choose).sort(byYearLeadFirst).map((a) => articleEntry(a, level)).join("\n")}\n</div>`;
 
 export function legend(d: Data): string {
   const s = d.profile.strands;
