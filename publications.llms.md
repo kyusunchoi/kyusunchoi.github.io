@@ -27,18 +27,6 @@ Accepted October 20, 2026. Scheduled for publication December 31, 2026.
 
 ## International journals (SSCI)
 
-[![](images/covers/jdoc-2026.webp)](https://doi.org/10.1108/JD-11-2025-0334)
-
-### [Self-stigma and health information behaviour among dementia caregivers: Evidence from South Korea](https://doi.org/10.1108/JD-11-2025-0334)
-
-Myung Soo Kam, Yong Jeong Yi, **Kyu-Sun Choi**
-
-Journal of Documentation 82(6), 1445–1465, 2026. SSCI.
-
-Among 211 family caregivers of people with dementia, anticipated discrimination was associated with lower confidence in finding health information, and disclosure-related stigma with lower confidence in evaluating it.
-
-[doi:10.1108/JD-11-2025-0334](https://doi.org/10.1108/JD-11-2025-0334)
-
 [![](images/covers/spp-2026.webp)](https://doi.org/10.1093/scipol/scag047)
 
 ### [How does career development support transform personal, social, and organizational resources into STEM researchers’ passions?](https://doi.org/10.1093/scipol/scag047)
@@ -50,6 +38,18 @@ Science and Public Policy scag047, 2026. SSCI. First author.
 In a nationally representative survey of 1,000 Korean STEM researchers, high job engagement was unlikely without adequate psychological capital, whatever other support was present. Perceived career development support linked organizational culture and psychological capital to engagement.
 
 [doi:10.1093/scipol/scag047](https://doi.org/10.1093/scipol/scag047)
+
+[![](images/covers/jdoc-2026.webp)](https://doi.org/10.1108/JD-11-2025-0334)
+
+### [Self-stigma and health information behaviour among dementia caregivers: Evidence from South Korea](https://doi.org/10.1108/JD-11-2025-0334)
+
+Myung Soo Kam, Yong Jeong Yi, **Kyu-Sun Choi**
+
+Journal of Documentation 82(6), 1445–1465, 2026. SSCI.
+
+Among 211 family caregivers of people with dementia, anticipated discrimination was associated with lower confidence in finding health information, and disclosure-related stigma with lower confidence in evaluating it.
+
+[doi:10.1108/JD-11-2025-0334](https://doi.org/10.1108/JD-11-2025-0334)
 
 [![](images/covers/md-2023.webp)](https://doi.org/10.1108/MD-03-2022-0400)
 
@@ -185,18 +185,6 @@ ESG management awareness and management performance of venture companies based o
 
 [doi:10.37297/IER.2025.6.10.2.335](https://doi.org/10.37297/IER.2025.6.10.2.335)
 
-[![](images/covers/jvi-2025.webp)](https://doi.org/10.22788/8.2.4)
-
-#### [혁신지향적 벤처기업의 ESG 경영과 성과](https://doi.org/10.22788/8.2.4)
-
-Research on innovation orientation and ESG management performance of venture companies
-
-이양수, 박소연, **최규선**, 현병환
-
-벤처혁신연구 (Journal of Venture Innovation) 8(2), 73–92, 2025. KCI.
-
-[doi:10.22788/8.2.4](https://doi.org/10.22788/8.2.4)
-
 [![](images/covers/ier-2025-senior.webp)](https://doi.org/10.37297/IER.2025.3.10.1.433)
 
 #### [시니어의 경력지향성과 창업 간 관계에 있어서 창업지원의 의미](https://doi.org/10.37297/IER.2025.3.10.1.433)
@@ -208,18 +196,6 @@ The significance of entrepreneurship support in the relationship between seniors
 혁신기업연구 (Innovation Enterprise Research) 10(1), 433–456, 2025. KCI. Corresponding author.
 
 [doi:10.37297/IER.2025.3.10.1.433](https://doi.org/10.37297/IER.2025.3.10.1.433)
-
-[![](images/covers/jsmef-2025.webp)](https://doi.org/10.33219/jsmef.2025.45.1.004)
-
-#### [경영진 지원이 IT 자원 조율 역량, 혁신 역량을 매개로 기업 성과에 미치는 영향](https://doi.org/10.33219/jsmef.2025.45.1.004)
-
-The impact of executive support on corporate performance mediated by IT resource coordination capability and innovation capability
-
-강성일, **최규선**, 현병환
-
-중소기업금융연구 45(1), 59–84, 2025. KCI.
-
-[doi:10.33219/jsmef.2025.45.1.004](https://doi.org/10.33219/jsmef.2025.45.1.004)
 
 [![](images/covers/innos-2025.webp)](https://doi.org/10.46251/INNOS.2025.2.20.1.145)
 
@@ -237,19 +213,31 @@ Best Paper Award for the conference version, Korea Society of Innovation and KIR
 
 [doi:10.46251/INNOS.2025.2.20.1.145](https://doi.org/10.46251/INNOS.2025.2.20.1.145)
 
+[![](images/covers/jvi-2025.webp)](https://doi.org/10.22788/8.2.4)
+
+#### [혁신지향적 벤처기업의 ESG 경영과 성과](https://doi.org/10.22788/8.2.4)
+
+Research on innovation orientation and ESG management performance of venture companies
+
+이양수, 박소연, **최규선**, 현병환
+
+벤처혁신연구 (Journal of Venture Innovation) 8(2), 73–92, 2025. KCI.
+
+[doi:10.22788/8.2.4](https://doi.org/10.22788/8.2.4)
+
+[![](images/covers/jsmef-2025.webp)](https://doi.org/10.33219/jsmef.2025.45.1.004)
+
+#### [경영진 지원이 IT 자원 조율 역량, 혁신 역량을 매개로 기업 성과에 미치는 영향](https://doi.org/10.33219/jsmef.2025.45.1.004)
+
+The impact of executive support on corporate performance mediated by IT resource coordination capability and innovation capability
+
+강성일, **최규선**, 현병환
+
+중소기업금융연구 45(1), 59–84, 2025. KCI.
+
+[doi:10.33219/jsmef.2025.45.1.004](https://doi.org/10.33219/jsmef.2025.45.1.004)
+
 ### 2024
-
-[![](images/covers/jkca-2024.webp)](https://doi.org/10.5392/JKCA.2024.24.12.586)
-
-#### [사회적 지지 유형별 자기효능감과 창업의도에 미치는 영향: 성별 차이 분석](https://doi.org/10.5392/JKCA.2024.24.12.586)
-
-Analysis of gender differences in the effect of self-efficacy and entrepreneurial intention by types of social support
-
-옥준우, **최규선**, 현병환
-
-한국콘텐츠학회논문지 (Journal of the Korea Contents Association) 24(12), 586–603, 2024. KCI.
-
-[doi:10.5392/JKCA.2024.24.12.586](https://doi.org/10.5392/JKCA.2024.24.12.586)
 
 [![](images/covers/apjbve-2024.webp)](https://doi.org/10.16972/apjbve.19.5.202410.231)
 
@@ -275,6 +263,32 @@ In the era of sustainable management, ESG management activities as perceived by 
 
 [doi:10.37297/IER.2024.9.9.3.69](https://doi.org/10.37297/IER.2024.9.9.3.69)
 
+[![](images/covers/jktis-2024.webp)](https://doi.org/10.35978/jktis.2024.4.27.2.309)
+
+#### [성향점수매칭(PSM) 기반 지역 기술혁신 격차 및 영향력 분석: 수도권 대 비수도권](https://doi.org/10.35978/jktis.2024.4.27.2.309)
+
+Analyzing regional technological innovation disparities and impacts based on propensity score matching (PSM): Capital vs. non-capital
+
+**최규선**, 김방룡
+
+기술혁신학회지 (Journal of Korea Technology Innovation Society) 27(2), 309–333, 2024. KCI. First author.
+
+Across 18,957 technology firms, those in the capital region scored higher on economic innovation capability, but growing capability was more strongly associated with new jobs outside it.
+
+[doi:10.35978/jktis.2024.4.27.2.309](https://doi.org/10.35978/jktis.2024.4.27.2.309)
+
+[![](images/covers/jkca-2024.webp)](https://doi.org/10.5392/JKCA.2024.24.12.586)
+
+#### [사회적 지지 유형별 자기효능감과 창업의도에 미치는 영향: 성별 차이 분석](https://doi.org/10.5392/JKCA.2024.24.12.586)
+
+Analysis of gender differences in the effect of self-efficacy and entrepreneurial intention by types of social support
+
+옥준우, **최규선**, 현병환
+
+한국콘텐츠학회논문지 (Journal of the Korea Contents Association) 24(12), 586–603, 2024. KCI.
+
+[doi:10.5392/JKCA.2024.24.12.586](https://doi.org/10.5392/JKCA.2024.24.12.586)
+
 ![](images/covers/mcr-2024.webp)
 
 #### 기업가정신이 기술혁신역량에 미치는 영향: 흡수역량의 매개효과 및 수도권/비수도권 간 비교
@@ -294,20 +308,6 @@ The impact of entrepreneurial spirit on firm performance: A focus on the mediati
 이상환, **최규선**, 현병환
 
 혁신클러스터연구 14(2), 275–301, 2024. KCI.
-
-[![](images/covers/jktis-2024.webp)](https://doi.org/10.35978/jktis.2024.4.27.2.309)
-
-#### [성향점수매칭(PSM) 기반 지역 기술혁신 격차 및 영향력 분석: 수도권 대 비수도권](https://doi.org/10.35978/jktis.2024.4.27.2.309)
-
-Analyzing regional technological innovation disparities and impacts based on propensity score matching (PSM): Capital vs. non-capital
-
-**최규선**, 김방룡
-
-기술혁신학회지 (Journal of Korea Technology Innovation Society) 27(2), 309–333, 2024. KCI. First author.
-
-Across 18,957 technology firms, those in the capital region scored higher on economic innovation capability, but growing capability was more strongly associated with new jobs outside it.
-
-[doi:10.35978/jktis.2024.4.27.2.309](https://doi.org/10.35978/jktis.2024.4.27.2.309)
 
 ### 2023
 
