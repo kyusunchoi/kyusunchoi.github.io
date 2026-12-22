@@ -45,7 +45,7 @@ website:
         text: Media
       - href: cv.qmd
         text: CV
-      - text: "DE4CEV (KR)"
+      - text: "Course site (KR)"
         href: https://24steps4cev.com
         target: _blank
     right:
