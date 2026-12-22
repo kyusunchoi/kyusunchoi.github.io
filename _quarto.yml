@@ -51,9 +51,6 @@ website:
     right:
       - href: ko.qmd
         text: 한국어
-      - icon: github
-        href: https://github.com/kyusunchoi
-        aria-label: GitHub
       - text: "ORCID"
         href: https://orcid.org/0000-0001-7960-6547
         aria-label: ORCID

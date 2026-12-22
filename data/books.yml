@@ -71,9 +71,10 @@
     - { label: YES24, url: "https://www.yes24.com/product/goods/140072974" }
     - { label: Aladin, label_ko: 알라딘, url: "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=353710501" }
 
-- id: climate-solutions-2024
+- id: climate-solutions-2023
   strand: transition
-  year: 2024
+  year: 2023
+  date: 2023-11
   title: "기후테크 솔루션을 논하다: 탄소중립과 혁신으로 향하는 미래의 길"
   gloss: "On climate tech solutions: The road to carbon neutrality and innovation"
   role: chapter
