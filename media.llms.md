@@ -142,7 +142,7 @@ Insights from Korea’s climate-tech experts
 
 TechM (테크M), 16 December 2024
 
-[![](images/covers/sm/climate-solutions-2024.webp)](https://www.techm.kr/news/articleView.html?idxno=126028)
+[![](images/covers/sm/climate-solutions-2023.webp)](https://www.techm.kr/news/articleView.html?idxno=126028)
 
 ### [\[기후테크솔루션\] ③민관협력 통한 기후테크 스타트업 육성으로 글로벌 문 열자](https://www.techm.kr/news/articleView.html?idxno=126028)
 

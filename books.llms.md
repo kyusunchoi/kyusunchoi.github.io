@@ -69,7 +69,7 @@ Co-author, with 한국환경경영학회 (Korean Environmental Management Associ
 - [YES24](https://www.yes24.com/product/goods/140072974)
 - [Aladin](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=353710501)
 
-![](images/covers/climate-solutions-2024.webp)
+![](images/covers/climate-solutions-2023.webp)
 
 ## 기후테크 솔루션을 논하다
 
@@ -79,7 +79,7 @@ On climate tech solutions: The road to carbon neutrality and innovation
 
 Chapter 31, 「제조강국 코리아의 생존전략 ‘대덕특구 녹색기술 사업화’」 (green technology commercialization at Daedeok as a survival strategy for Korean manufacturing)
 
-국가녹색기술연구소·국가과학기술연구회 (National Institute of Green Technology and National Research Council of Science & Technology), 2024, ISBN 979-11-86271-89-6
+국가녹색기술연구소·국가과학기술연구회 (National Institute of Green Technology and National Research Council of Science & Technology), November 2023, ISBN 979-11-86271-89-6
 
 - [Record in HAL](https://hal.science/hal-04525730v1)
 

@@ -119,7 +119,7 @@ What makes climate and energy commitments credible, and when does digital transf
 12. [![](images/covers/sm/jsmef-2025.webp)The impact of executive support on corporate performance mediated by IT resource coordination capability and innovation capability 중소기업금융연구, 2025](publications.llms.md#jsmef-2025)
 13. [![](images/covers/sm/climatetech-2024.webp)Climate Tech Korea: Solutions leading Korean innovation 박영사, 2024](books.llms.md#climatetech-2024)
 14. [![](images/covers/sm/ier-2024.webp)In the era of sustainable management, ESG management activities as perceived by venture entrepreneurs 혁신기업연구, 2024](publications.llms.md#ier-2024)
-15. [![](images/covers/sm/climate-solutions-2024.webp)On climate tech solutions: The road to carbon neutrality and innovation 국가녹색기술연구소·국가과학기술연구회, 2024](books.llms.md#climate-solutions-2024)
+15. [![](images/covers/sm/climate-solutions-2023.webp)On climate tech solutions: The road to carbon neutrality and innovation 국가녹색기술연구소·국가과학기술연구회, 2023](books.llms.md#climate-solutions-2023)
 16. [![](images/covers/sm/industry-2023.webp)Issues and innovation strategies in Korean industry 율곡출판사, 2023](books.llms.md#industry-2023)
 17. [![](images/covers/sm/jdmr-2023.webp)Comparison of technology adoption: Intelligent information technology of the technology-based companies in the capital region and non-capital regions 유통경영학회지, 2023](publications.llms.md#jdmr-2023)
 18. [![](images/covers/sm/distep-cities-2022.webp)How global cities respond to climate change, and what green building could do for Daejeon 대전과학산업진흥원, 2022](reports.llms.md#distep-cities-2022)

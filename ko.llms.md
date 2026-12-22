@@ -119,7 +119,7 @@
 12. [![](images/covers/sm/jsmef-2025.webp)경영진 지원이 IT 자원 조율 역량, 혁신 역량을 매개로 기업 성과에 미치는 영향 중소기업금융연구, 2025](publications.llms.md#jsmef-2025)
 13. [![](images/covers/sm/climatetech-2024.webp)기후테크 코리아: 대한민국 혁신을 이끄는 솔루션 박영사, 2024](books.llms.md#climatetech-2024)
 14. [![](images/covers/sm/ier-2024.webp)지속가능경영의 시대, 벤처기업인들이 인식하는 ESG 경영활동 혁신기업연구, 2024](publications.llms.md#ier-2024)
-15. [![](images/covers/sm/climate-solutions-2024.webp)기후테크 솔루션을 논하다: 탄소중립과 혁신으로 향하는 미래의 길 국가녹색기술연구소·국가과학기술연구회, 2024](books.llms.md#climate-solutions-2024)
+15. [![](images/covers/sm/climate-solutions-2023.webp)기후테크 솔루션을 논하다: 탄소중립과 혁신으로 향하는 미래의 길 국가녹색기술연구소·국가과학기술연구회, 2023](books.llms.md#climate-solutions-2023)
 16. [![](images/covers/sm/industry-2023.webp)한국 산업의 이슈와 혁신전략 율곡출판사, 2023](books.llms.md#industry-2023)
 17. [![](images/covers/sm/jdmr-2023.webp)수도권, 비수도권 지역 기술 기반 기업의 지능정보 기술 수용도 연구 유통경영학회지, 2023](publications.llms.md#jdmr-2023)
 18. [![](images/covers/sm/distep-cities-2022.webp)기후변화 대응 글로벌 도시전략: 대전 그린빌딩 중심 대전과학산업진흥원, 2022](reports.llms.md#distep-cities-2022)
