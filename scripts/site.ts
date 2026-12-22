@@ -658,7 +658,7 @@ export function jsonLd(d: Data, page: "home" | "ko" | "publications" | "books" |
   const alternates = page === "home" || page === "ko"
     ? `<link rel="alternate" hreflang="en" href="${p.site}/">\n<link rel="alternate" hreflang="ko" href="${p.site}/ko.html">\n<link rel="alternate" hreflang="x-default" href="${p.site}/">\n`
     : "";
-  return `${alternates}<link rel="alternate" type="text/plain" title="Plain-text profile" href="${p.site}/llms.txt">\n<script type="application/ld+json">${json}</script>\n`;
+  return `<link rel="canonical" href="${pageUrl}">\n${alternates}<link rel="alternate" type="text/plain" title="Plain-text profile" href="${p.site}/llms.txt">\n<script type="application/ld+json">${json}</script>\n`;
 }
 
 // ---------------------------------------------------------------- llms.txt
