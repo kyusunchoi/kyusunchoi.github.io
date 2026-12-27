@@ -44,6 +44,14 @@ The line under each thumbnail shows the research strand.
 - Scale-up and venture finance
 - Green and digital transition
 
+[테크M지역 탄소중립의 성패, 첫 구매에 달려 있다](https://www.techm.kr/news/articleView.html?idxno=157754)
+
+### [\[탄소중립과 혁신V\] (11) 지역 탄소중립의 성패, 첫 구매에 달려 있다](https://www.techm.kr/news/articleView.html?idxno=157754)
+
+Regional carbon neutrality hinges on the first purchase
+
+TechM (테크M), 24 November 2026
+
 [테크M2025년 을사년, ISSB 공시와 코리아 밸류업](https://www.techm.kr/news/articleView.html?idxno=133973)
 
 ### [\[탄소중립과 혁신III\] (18) 2025년 을사년, ISSB 공시와 코리아 밸류업](https://www.techm.kr/news/articleView.html?idxno=133973)

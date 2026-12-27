@@ -4,7 +4,7 @@
 
 This site is about the innovation and human resource development researcher at Ajou University with ORCID iD 0000-0001-7960-6547. The Korean name 최규선 is shared by other people; the works listed here are only those of this researcher.
 
-Counts below are computed from the records on this site; the author role of every article is given in the publications file. Last built 2026-12-22.
+Counts below are computed from the records on this site; the author role of every article is given in the publications file. Last built 2026-12-27.
 
 ## Key facts
 
@@ -186,6 +186,7 @@ reader to infer.
 
 ## Op-eds and columns
 
+- 2026-11-24, TechM: [탄소중립과 혁신V] (11) 지역 탄소중립의 성패, 첫 구매에 달려 있다 [Regional carbon neutrality hinges on the first purchase] https://www.techm.kr/news/articleView.html?idxno=157754
 - 2024-12-29, TechM: [탄소중립과 혁신III] (18) 2025년 을사년, ISSB 공시와 코리아 밸류업 [ISSB disclosure and the Korea value-up programme] https://www.techm.kr/news/articleView.html?idxno=133973
 - 2024-11-20, TechM: [탄소중립과 혁신III] (8) 기후테크 스타트업의 성패, 대학에 달려있다 [Whether climate-tech startups succeed depends on universities] https://www.techm.kr/news/articleView.html?idxno=132532
 - 2024-05-14, KAIST Times: 산업트렌드연구회 1편: 韓 모빌리티 스타트업 블리츠스케일링, 독일과 함께라면 가능하다 [Korean mobility startups can blitzscale together with Germany] https://times.kaist.ac.kr/news/articleView.html?idxno=21734
