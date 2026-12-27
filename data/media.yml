@@ -5,6 +5,7 @@
 # 기사 사진은 언론사 저작물이고 다른 사람이 찍힌 경우가 많아 쓰지 않는다. 대신 매체 이름과 날짜로 만든 조각이 들어간다.
 
 columns:
+  - { strand: transition, date: 2026-11-24, outlet: TechM, outlet_ko: 테크M, title: "[탄소중립과 혁신V] (11) 지역 탄소중립의 성패, 첫 구매에 달려 있다", gloss: "Regional carbon neutrality hinges on the first purchase", url: "https://www.techm.kr/news/articleView.html?idxno=157754" }
   - { strand: transition, date: 2024-12-29, outlet: TechM, outlet_ko: 테크M, title: "[탄소중립과 혁신III] (18) 2025년 을사년, ISSB 공시와 코리아 밸류업", gloss: "ISSB disclosure and the Korea value-up programme", url: "https://www.techm.kr/news/articleView.html?idxno=133973" }
   - { strand: ventures, date: 2024-11-20, outlet: TechM, outlet_ko: 테크M, title: "[탄소중립과 혁신III] (8) 기후테크 스타트업의 성패, 대학에 달려있다", gloss: "Whether climate-tech startups succeed depends on universities", url: "https://www.techm.kr/news/articleView.html?idxno=132532" }
   - { strand: ventures, date: 2024-05-14, outlet: KAIST Times, outlet_ko: 카이스트신문, title: "산업트렌드연구회 1편: 韓 모빌리티 스타트업 블리츠스케일링, 독일과 함께라면 가능하다", gloss: "Korean mobility startups can blitzscale together with Germany", url: "https://times.kaist.ac.kr/news/articleView.html?idxno=21734" }
