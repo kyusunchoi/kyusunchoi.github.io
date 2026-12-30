@@ -23,7 +23,7 @@ Asia Pacific Journal of Information Systems 36(4), in press. First author.
 
 Examines why residents come to resist a national public alert service they otherwise trust, with message fatigue as the central mechanism and latent profiles of resistance.
 
-Accepted October 20, 2026. Scheduled for publication December 31, 2026.
+Accepted October 20, 2026. Scopus-indexed journal. Scheduled for publication December 31, 2026.
 
 Forthcoming article (title to be announced on publication) Business Strategy and the Environment
 
