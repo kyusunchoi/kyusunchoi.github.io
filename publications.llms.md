@@ -33,7 +33,7 @@ Forthcoming article (title to be announced on publication) Business Strategy and
 
 Business Strategy and the Environment, in press. First author.
 
-Accepted December 29, 2026. SSCI Q1 journal.
+Accepted December 29, 2026. SSCI Q1 journal (top 3% in Business and Management, JCR).
 
 ## International journals (SSCI)
 
