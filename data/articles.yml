@@ -9,6 +9,23 @@
 # selected  첫 화면의 대표 논문. 숫자가 작을수록 먼저 나온다.
 # 표지 파일이 없으면 제목으로 만든 표지가 자동으로 들어간다.
 
+- id: bse-2026
+  strand: transition
+  group: press
+  role: first
+  year: 2026
+  date: 2026-12-29
+  title: "Not all circularity is market-facing: Product-design versus operational circularity, climate-neutrality strategy and green-market outcomes among European small and medium-sized enterprises"
+  authors: [Kyu-Sun Choi, Ohsung Kwon]
+  journal: Business Strategy and the Environment
+  index: SSCI
+  note: Accepted December 29, 2026. Indexed in SSCI.
+  finding: >-
+    Among 6,673 European small and medium-sized firms that sell products, those building circularity
+    into product design were more likely to offer green products and, in the main models, earned a
+    larger share of turnover from them. That turnover link was more pronounced than for operational
+    circularity, such as managing residual materials, and it was sensitive to the choice of model.
+
 - id: apjis-2026
   strand: transition
   group: press
