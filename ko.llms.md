@@ -130,7 +130,7 @@
 논문 11편, 책 7권, 보고서 4편.
 
 1.  [When trusted alerts become fatiguing Asia Pacific Journal of Information SystemsWhen trusted alerts become fatiguing: Resistance profiles to a national public alert service Asia Pacific Journal of Information Systems, 2026](publications.llms.md#apjis-2026)
-2.  [Not all circularity is market-facing Business Strategy and the EnvironmentNot all circularity is market-facing: Product-design versus operational circularity, climate-neutrality strategy and green-market outcomes among European small and medium-sized enterprises Business Strategy and the Environment, 2026](publications.llms.md#bse-2026)
+2.  [Forthcoming article (title to be announced on publication) Business Strategy and the EnvironmentForthcoming article (title to be announced on publication) Business Strategy and the Environment, 2026](publications.llms.md#bse-2026)
 3.  [![](images/covers/sm/ai-2026.webp)AI 대전환 시대: KAIST가 주목한 한국 산업의 혁신과 도전 율곡출판사, 2026](books.llms.md#ai-2026)
 4.  [![](images/covers/sm/nigt-2026.webp)국내·외 기업의 기후기술 도입·적용 우수사례 벤치마킹 기초자료 수집 용역 국가녹색기술연구소, 2026](reports.llms.md#nigt-2026)
 5.  [![](images/covers/sm/kmr-2025.webp)What drives smart tech choices? Comparing manufacturing and service firms’ journey into intelligent IT 경영학연구, 2025](publications.llms.md#kmr-2025)

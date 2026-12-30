@@ -25,17 +25,15 @@ Examines why residents come to resist a national public alert service they other
 
 Accepted October 20, 2026. Scheduled for publication December 31, 2026.
 
-Not all circularity is market-facing Business Strategy and the Environment
+Forthcoming article (title to be announced on publication) Business Strategy and the Environment
 
-### Not all circularity is market-facing: Product-design versus operational circularity, climate-neutrality strategy and green-market outcomes among European small and medium-sized enterprises
+### Forthcoming article (title to be announced on publication)
 
 **Kyu-Sun Choi**, Ohsung Kwon
 
 Business Strategy and the Environment, in press. First author.
 
-Among 6,673 European small and medium-sized firms that sell products, those building circularity into product design were more likely to offer green products and, in the main models, earned a larger share of turnover from them. That turnover link was more pronounced than for operational circularity, such as managing residual materials, and it was sensitive to the choice of model.
-
-Accepted December 29, 2026. Indexed in SSCI.
+Accepted December 29, 2026. SSCI Q1 journal, ranked 6th of 506 worldwide in Strategy and Management (Scopus CiteScore 2025).
 
 ## International journals (SSCI)
 

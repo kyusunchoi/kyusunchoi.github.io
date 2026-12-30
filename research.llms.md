@@ -124,14 +124,6 @@ Asia Pacific Journal of Information Systems, in press
 
 Examines why residents come to resist a national public alert service they otherwise trust, with message fatigue as the central mechanism and latent profiles of resistance.
 
-[Not all circularity is market-facing Business Strategy and the Environment](publications.llms.md#bse-2026)
-
-### [Not all circularity is market-facing: Product-design versus operational circularity, climate-neutrality strategy and green-market outcomes among European small and medium-sized enterprises](publications.llms.md#bse-2026)
-
-Business Strategy and the Environment, in press
-
-Among 6,673 European small and medium-sized firms that sell products, those building circularity into product design were more likely to offer green products and, in the main models, earned a larger share of turnover from them. That turnover link was more pronounced than for operational circularity, such as managing residual materials, and it was sensitive to the choice of model.
-
 ## A note on method
 
 Unless a design supports causal identification, findings are reported in associational terms. Sample restrictions, excluded observations, and construct decisions are documented explicitly rather than left to the reader to infer.
