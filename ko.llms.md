@@ -23,7 +23,7 @@
 [학술논문](publications.llms.md)  
 30편
 
-제1저자·교신저자 23편, SSCI 3편, 게재 예정 1편
+제1저자·교신저자 23편, SSCI 3편, 게재 예정 2편
 
 [정책보고서](reports.llms.md)  
 24편
@@ -67,7 +67,7 @@
 
 ## 연구 주제별로 꽂은 책장
 
-논문 31편(게재 예정 1편 포함), 책 8권, 공개 정책보고서 24편입니다. 표지에 커서를 올리면 제목이 보입니다. 표지를 누르면 자세한 서지정보로 이동합니다.
+논문 32편(게재 예정 2편 포함), 책 8권, 공개 정책보고서 24편입니다. 표지에 커서를 올리면 제목이 보입니다. 표지를 누르면 자세한 서지정보로 이동합니다.
 
 [표지 목록 건너뛰기](#findings)
 
@@ -127,29 +127,30 @@
 
 기후·에너지 약속은 언제 믿을 만하며, 디지털 전환은 언제 도움이 되고 언제 방해가 되는가
 
-논문 10편, 책 7권, 보고서 4편.
+논문 11편, 책 7권, 보고서 4편.
 
 1.  [When trusted alerts become fatiguing Asia Pacific Journal of Information SystemsWhen trusted alerts become fatiguing: Resistance profiles to a national public alert service Asia Pacific Journal of Information Systems, 2026](publications.llms.md#apjis-2026)
-2.  [![](images/covers/sm/ai-2026.webp)AI 대전환 시대: KAIST가 주목한 한국 산업의 혁신과 도전 율곡출판사, 2026](books.llms.md#ai-2026)
-3.  [![](images/covers/sm/nigt-2026.webp)국내·외 기업의 기후기술 도입·적용 우수사례 벤치마킹 기초자료 수집 용역 국가녹색기술연구소, 2026](reports.llms.md#nigt-2026)
-4.  [![](images/covers/sm/kmr-2025.webp)What drives smart tech choices? Comparing manufacturing and service firms’ journey into intelligent IT 경영학연구, 2025](publications.llms.md#kmr-2025)
-5.  [![](images/covers/sm/climate-future-2025.webp)기후미래 코리아: 글로벌 기후 위기를 기회로 전환하는 23가지 통찰 2025](books.llms.md#climate-future-2025)
-6.  [![](images/covers/sm/jdes-2025.webp)개인정보 제공 수용성에 대한 심리적 요인의 영향: 프라이버시 망설임, 통제, 알고리즘 책임 인식을 중심으로 디지털경제사회연구, 2025](publications.llms.md#jdes-2025)
-7.  [![](images/covers/sm/dsi-2025.webp)대전 스마트농산업 기업의 혁신생태계 조성 방안에 관한 연구 대전세종연구원, 2025](reports.llms.md#dsi-2025)
-8.  [![](images/covers/sm/iitp-2025.webp)ICT 기술 융합형 스마트농업 기술정책 동향 정보통신기획평가원, 2025](reports.llms.md#iitp-2025)
-9.  [![](images/covers/sm/apjbve-2025-esg.webp)벤처기업의 혁신지향성이 ESG 경영을 통해 혁신성과로 이어지는가? 벤처창업연구, 2025](publications.llms.md#apjbve-2025-esg)
-10. [![](images/covers/sm/ier-2025-social.webp)사회적가치지향성 기반 벤처기업의 ESG경영인식과 경영성과 혁신기업연구, 2025](publications.llms.md#ier-2025-social)
-11. [![](images/covers/sm/jvi-2025.webp)혁신지향적 벤처기업의 ESG 경영과 성과 벤처혁신연구, 2025](publications.llms.md#jvi-2025)
-12. [![](images/covers/sm/jsmef-2025.webp)경영진 지원이 IT 자원 조율 역량, 혁신 역량을 매개로 기업 성과에 미치는 영향 중소기업금융연구, 2025](publications.llms.md#jsmef-2025)
-13. [![](images/covers/sm/climatetech-2024.webp)기후테크 코리아: 대한민국 혁신을 이끄는 솔루션 박영사, 2024](books.llms.md#climatetech-2024)
-14. [![](images/covers/sm/ier-2024.webp)지속가능경영의 시대, 벤처기업인들이 인식하는 ESG 경영활동 혁신기업연구, 2024](publications.llms.md#ier-2024)
-15. [![](images/covers/sm/climate-solutions-2023.webp)기후테크 솔루션을 논하다: 탄소중립과 혁신으로 향하는 미래의 길 국가녹색기술연구소·국가과학기술연구회, 2023](books.llms.md#climate-solutions-2023)
-16. [![](images/covers/sm/industry-2023.webp)한국 산업의 이슈와 혁신전략 율곡출판사, 2023](books.llms.md#industry-2023)
-17. [![](images/covers/sm/jdmr-2023.webp)수도권, 비수도권 지역 기술 기반 기업의 지능정보 기술 수용도 연구 유통경영학회지, 2023](publications.llms.md#jdmr-2023)
-18. [![](images/covers/sm/distep-cities-2022.webp)기후변화 대응 글로벌 도시전략: 대전 그린빌딩 중심 대전과학산업진흥원, 2022](reports.llms.md#distep-cities-2022)
-19. [![](images/covers/sm/jdc-2022.webp)디지털 전환 시대: 정부지원, 네트워크 역량과 지식공유가 혁신행동을 거쳐 혁신성과에 미치는 영향 디지털융복합연구, 2022](publications.llms.md#jdc-2022)
-20. [![](images/covers/sm/industry-2020.webp)한국 산업의 혁신 전략 율곡출판사, 2020](books.llms.md#industry-2020)
-21. [![](images/covers/sm/industry-2019.webp)한국 산업의 미래 전략 율곡출판사, 2019](books.llms.md#industry-2019)
+2.  [Not all circularity is market-facing Business Strategy and the EnvironmentNot all circularity is market-facing: Product-design versus operational circularity, climate-neutrality strategy and green-market outcomes among European small and medium-sized enterprises Business Strategy and the Environment, 2026](publications.llms.md#bse-2026)
+3.  [![](images/covers/sm/ai-2026.webp)AI 대전환 시대: KAIST가 주목한 한국 산업의 혁신과 도전 율곡출판사, 2026](books.llms.md#ai-2026)
+4.  [![](images/covers/sm/nigt-2026.webp)국내·외 기업의 기후기술 도입·적용 우수사례 벤치마킹 기초자료 수집 용역 국가녹색기술연구소, 2026](reports.llms.md#nigt-2026)
+5.  [![](images/covers/sm/kmr-2025.webp)What drives smart tech choices? Comparing manufacturing and service firms’ journey into intelligent IT 경영학연구, 2025](publications.llms.md#kmr-2025)
+6.  [![](images/covers/sm/climate-future-2025.webp)기후미래 코리아: 글로벌 기후 위기를 기회로 전환하는 23가지 통찰 2025](books.llms.md#climate-future-2025)
+7.  [![](images/covers/sm/jdes-2025.webp)개인정보 제공 수용성에 대한 심리적 요인의 영향: 프라이버시 망설임, 통제, 알고리즘 책임 인식을 중심으로 디지털경제사회연구, 2025](publications.llms.md#jdes-2025)
+8.  [![](images/covers/sm/dsi-2025.webp)대전 스마트농산업 기업의 혁신생태계 조성 방안에 관한 연구 대전세종연구원, 2025](reports.llms.md#dsi-2025)
+9.  [![](images/covers/sm/iitp-2025.webp)ICT 기술 융합형 스마트농업 기술정책 동향 정보통신기획평가원, 2025](reports.llms.md#iitp-2025)
+10. [![](images/covers/sm/apjbve-2025-esg.webp)벤처기업의 혁신지향성이 ESG 경영을 통해 혁신성과로 이어지는가? 벤처창업연구, 2025](publications.llms.md#apjbve-2025-esg)
+11. [![](images/covers/sm/ier-2025-social.webp)사회적가치지향성 기반 벤처기업의 ESG경영인식과 경영성과 혁신기업연구, 2025](publications.llms.md#ier-2025-social)
+12. [![](images/covers/sm/jvi-2025.webp)혁신지향적 벤처기업의 ESG 경영과 성과 벤처혁신연구, 2025](publications.llms.md#jvi-2025)
+13. [![](images/covers/sm/jsmef-2025.webp)경영진 지원이 IT 자원 조율 역량, 혁신 역량을 매개로 기업 성과에 미치는 영향 중소기업금융연구, 2025](publications.llms.md#jsmef-2025)
+14. [![](images/covers/sm/climatetech-2024.webp)기후테크 코리아: 대한민국 혁신을 이끄는 솔루션 박영사, 2024](books.llms.md#climatetech-2024)
+15. [![](images/covers/sm/ier-2024.webp)지속가능경영의 시대, 벤처기업인들이 인식하는 ESG 경영활동 혁신기업연구, 2024](publications.llms.md#ier-2024)
+16. [![](images/covers/sm/climate-solutions-2023.webp)기후테크 솔루션을 논하다: 탄소중립과 혁신으로 향하는 미래의 길 국가녹색기술연구소·국가과학기술연구회, 2023](books.llms.md#climate-solutions-2023)
+17. [![](images/covers/sm/industry-2023.webp)한국 산업의 이슈와 혁신전략 율곡출판사, 2023](books.llms.md#industry-2023)
+18. [![](images/covers/sm/jdmr-2023.webp)수도권, 비수도권 지역 기술 기반 기업의 지능정보 기술 수용도 연구 유통경영학회지, 2023](publications.llms.md#jdmr-2023)
+19. [![](images/covers/sm/distep-cities-2022.webp)기후변화 대응 글로벌 도시전략: 대전 그린빌딩 중심 대전과학산업진흥원, 2022](reports.llms.md#distep-cities-2022)
+20. [![](images/covers/sm/jdc-2022.webp)디지털 전환 시대: 정부지원, 네트워크 역량과 지식공유가 혁신행동을 거쳐 혁신성과에 미치는 영향 디지털융복합연구, 2022](publications.llms.md#jdc-2022)
+21. [![](images/covers/sm/industry-2020.webp)한국 산업의 혁신 전략 율곡출판사, 2020](books.llms.md#industry-2020)
+22. [![](images/covers/sm/industry-2019.webp)한국 산업의 미래 전략 율곡출판사, 2019](books.llms.md#industry-2019)
 
 ### 그 밖의 정책·정보 연구
 

@@ -4,11 +4,11 @@
 
 This site is about the innovation and human resource development researcher at Ajou University with ORCID iD 0000-0001-7960-6547. The Korean name 최규선 is shared by other people; the works listed here are only those of this researcher.
 
-Counts below are computed from the records on this site; the author role of every article is given in the publications file. Last built 2026-12-27.
+Counts below are computed from the records on this site; the author role of every article is given in the publications file. Last built 2026-12-30.
 
 ## Key facts
 
-- Peer-reviewed articles: 30; 23 as first or corresponding author; three in SSCI journals; one more accepted
+- Peer-reviewed articles: 30; 23 as first or corresponding author; three in SSCI journals; two more accepted
 - Policy reports: 24; for national and regional institutions, including IITP, KISTEP, KIRD, KRICT, STEPI and DISTEP
 - Books: 8; translator of Disciplined Entrepreneurship for Climate and Energy Ventures into Korean; contributor to seven others, three selected as outstanding academic books (National Academy of Sciences, Sejong Books)
 - Position: Research Professor, Graduate School Innovation Center, since November 2026; at Ajou University since November 2024
@@ -100,10 +100,12 @@ associational terms. Sample restrictions, excluded observations, and
 construct decisions are documented explicitly rather than left to the
 reader to infer.
 
-## Journal articles (31)
+## Journal articles (32)
 
 - Kyu-Sun Choi, C.-M. Gu (in press, 2026). When trusted alerts become fatiguing: Resistance profiles to a national public alert service. Asia Pacific Journal of Information Systems 36(4). Scopus; First author; Green and digital transition. Accepted October 20, 2026. Scheduled for publication December 31, 2026.
   Finding: Examines why residents come to resist a national public alert service they otherwise trust, with message fatigue as the central mechanism and latent profiles of resistance.
+- Kyu-Sun Choi, Ohsung Kwon (in press, 2026). Not all circularity is market-facing: Product-design versus operational circularity, climate-neutrality strategy and green-market outcomes among European small and medium-sized enterprises. Business Strategy and the Environment. SSCI; First author; Green and digital transition. Accepted December 29, 2026. Indexed in SSCI.
+  Finding: Among 6,673 European small and medium-sized firms that sell products, those building circularity into product design were more likely to offer green products and, in the main models, earned a larger share of turnover from them. That turnover link was more pronounced than for operational circularity, such as managing residual materials, and it was sensitive to the choice of model.
 - Kyu-Sun Choi (2026). Retraining intentions in STEM during digital transformation: Psychological safety’s indirect paths via personal resources and generational differences. Asian Journal of Innovation and Policy 15(2), 142–189. https://doi.org/10.7545/ajip.2026.15.2.142 KCI; Sole author; Careers and human capital.
   Finding: Among 2,000 science and technology professionals, psychological safety had no significant direct association with retraining intentions. The association ran through resilience, perceived skill imbalance and professional orientation, and the last of these routes differed between younger and longer-serving staff.
 - 박소연, 송후섭, 김성은, 최규선 (2026). 기술이전 기업의 역량은 어떻게 성과로 전환되는가: 신제품 개발, 재무성과에 있어서 기술 흡수역량의 매개효과. [Translating capabilities into performance in technology recipient firms: The mediating effect of absorptive capacity on new product development and financial performance] 혁신기업연구 (Innovation Enterprise Research) 11(3), 383–401. https://doi.org/10.37297/IER.2026.6.11.3.383 KCI; Corresponding author; Scale-up and venture finance.

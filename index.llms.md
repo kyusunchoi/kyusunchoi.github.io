@@ -23,7 +23,7 @@ The work is empirical and quantitative, built on national panel surveys, firm-le
 [Peer-reviewed articles](publications.llms.md)  
 30
 
-23 as first or corresponding author; three in SSCI journals; one more accepted
+23 as first or corresponding author; three in SSCI journals; two more accepted
 
 [Policy reports](reports.llms.md)  
 24
@@ -67,7 +67,7 @@ Reviewed for Korean journals, including 기술혁신학회지 and 벤처창업�
 
 ## The work, shelved by research strand
 
-31 journal articles (one in press), eight books and 24 public policy reports. Point to a cover to see its title. Open a cover for the full record.
+32 journal articles (two in press), eight books and 24 public policy reports. Point to a cover to see its title. Open a cover for the full record.
 
 [Skip the covers](#findings)
 
@@ -127,29 +127,30 @@ Why do ventures that clear early validation stall at scale, and what do investor
 
 What makes climate and energy commitments credible, and when does digital transformation help or hinder?
 
-10 articles, 7 books, 4 reports. [About this strand](research.llms.md#transition)
+11 articles, 7 books, 4 reports. [About this strand](research.llms.md#transition)
 
 1.  [When trusted alerts become fatiguing Asia Pacific Journal of Information SystemsWhen trusted alerts become fatiguing: Resistance profiles to a national public alert service Asia Pacific Journal of Information Systems, 2026](publications.llms.md#apjis-2026)
-2.  [![](images/covers/sm/ai-2026.webp)The age of AI transformation: Innovation and challenges in Korean industry 율곡출판사, 2026](books.llms.md#ai-2026)
-3.  [![](images/covers/sm/nigt-2026.webp)Benchmarking how firms in Korea and abroad adopt climate technology 국가녹색기술연구소, 2026](reports.llms.md#nigt-2026)
-4.  [![](images/covers/sm/kmr-2025.webp)What drives smart tech choices? Comparing manufacturing and service firms’ journey into intelligent IT 경영학연구, 2025](publications.llms.md#kmr-2025)
-5.  [![](images/covers/sm/climate-future-2025.webp)Climate Futures Korea: 23 insights for turning the global climate crisis into opportunity 2025](books.llms.md#climate-future-2025)
-6.  [![](images/covers/sm/jdes-2025.webp)The influence of psychological factors on the acceptance of personal information provision: Focusing on privacy-induced hesitation, belief in digital privacy control, and perceived algorithmic accountability 디지털경제사회연구, 2025](publications.llms.md#jdes-2025)
-7.  [![](images/covers/sm/dsi-2025.webp)Building an innovation ecosystem for Daejeon’s smart agri-industry firms 대전세종연구원, 2025](reports.llms.md#dsi-2025)
-8.  [![](images/covers/sm/iitp-2025.webp)Technology policy trends in ICT-based smart farming 정보통신기획평가원, 2025](reports.llms.md#iitp-2025)
-9.  [![](images/covers/sm/apjbve-2025-esg.webp)The innovation orientation of venture companies lead to innovation performance through ESG management? 벤처창업연구, 2025](publications.llms.md#apjbve-2025-esg)
-10. [![](images/covers/sm/ier-2025-social.webp)ESG management awareness and management performance of venture companies based on social value orientation 혁신기업연구, 2025](publications.llms.md#ier-2025-social)
-11. [![](images/covers/sm/jvi-2025.webp)Research on innovation orientation and ESG management performance of venture companies 벤처혁신연구, 2025](publications.llms.md#jvi-2025)
-12. [![](images/covers/sm/jsmef-2025.webp)The impact of executive support on corporate performance mediated by IT resource coordination capability and innovation capability 중소기업금융연구, 2025](publications.llms.md#jsmef-2025)
-13. [![](images/covers/sm/climatetech-2024.webp)Climate Tech Korea: Solutions leading Korean innovation 박영사, 2024](books.llms.md#climatetech-2024)
-14. [![](images/covers/sm/ier-2024.webp)In the era of sustainable management, ESG management activities as perceived by venture entrepreneurs 혁신기업연구, 2024](publications.llms.md#ier-2024)
-15. [![](images/covers/sm/climate-solutions-2023.webp)On climate tech solutions: The road to carbon neutrality and innovation 국가녹색기술연구소·국가과학기술연구회, 2023](books.llms.md#climate-solutions-2023)
-16. [![](images/covers/sm/industry-2023.webp)Issues and innovation strategies in Korean industry 율곡출판사, 2023](books.llms.md#industry-2023)
-17. [![](images/covers/sm/jdmr-2023.webp)Comparison of technology adoption: Intelligent information technology of the technology-based companies in the capital region and non-capital regions 유통경영학회지, 2023](publications.llms.md#jdmr-2023)
-18. [![](images/covers/sm/distep-cities-2022.webp)How global cities respond to climate change, and what green building could do for Daejeon 대전과학산업진흥원, 2022](reports.llms.md#distep-cities-2022)
-19. [![](images/covers/sm/jdc-2022.webp)In the era of digital transformation: The effect of government support, network capability and knowledge sharing on innovation performance through innovative behavior 디지털융복합연구, 2022](publications.llms.md#jdc-2022)
-20. [![](images/covers/sm/industry-2020.webp)Innovation strategies for Korean industry 율곡출판사, 2020](books.llms.md#industry-2020)
-21. [![](images/covers/sm/industry-2019.webp)Future strategies for Korean industry 율곡출판사, 2019](books.llms.md#industry-2019)
+2.  [Not all circularity is market-facing Business Strategy and the EnvironmentNot all circularity is market-facing: Product-design versus operational circularity, climate-neutrality strategy and green-market outcomes among European small and medium-sized enterprises Business Strategy and the Environment, 2026](publications.llms.md#bse-2026)
+3.  [![](images/covers/sm/ai-2026.webp)The age of AI transformation: Innovation and challenges in Korean industry 율곡출판사, 2026](books.llms.md#ai-2026)
+4.  [![](images/covers/sm/nigt-2026.webp)Benchmarking how firms in Korea and abroad adopt climate technology 국가녹색기술연구소, 2026](reports.llms.md#nigt-2026)
+5.  [![](images/covers/sm/kmr-2025.webp)What drives smart tech choices? Comparing manufacturing and service firms’ journey into intelligent IT 경영학연구, 2025](publications.llms.md#kmr-2025)
+6.  [![](images/covers/sm/climate-future-2025.webp)Climate Futures Korea: 23 insights for turning the global climate crisis into opportunity 2025](books.llms.md#climate-future-2025)
+7.  [![](images/covers/sm/jdes-2025.webp)The influence of psychological factors on the acceptance of personal information provision: Focusing on privacy-induced hesitation, belief in digital privacy control, and perceived algorithmic accountability 디지털경제사회연구, 2025](publications.llms.md#jdes-2025)
+8.  [![](images/covers/sm/dsi-2025.webp)Building an innovation ecosystem for Daejeon’s smart agri-industry firms 대전세종연구원, 2025](reports.llms.md#dsi-2025)
+9.  [![](images/covers/sm/iitp-2025.webp)Technology policy trends in ICT-based smart farming 정보통신기획평가원, 2025](reports.llms.md#iitp-2025)
+10. [![](images/covers/sm/apjbve-2025-esg.webp)The innovation orientation of venture companies lead to innovation performance through ESG management? 벤처창업연구, 2025](publications.llms.md#apjbve-2025-esg)
+11. [![](images/covers/sm/ier-2025-social.webp)ESG management awareness and management performance of venture companies based on social value orientation 혁신기업연구, 2025](publications.llms.md#ier-2025-social)
+12. [![](images/covers/sm/jvi-2025.webp)Research on innovation orientation and ESG management performance of venture companies 벤처혁신연구, 2025](publications.llms.md#jvi-2025)
+13. [![](images/covers/sm/jsmef-2025.webp)The impact of executive support on corporate performance mediated by IT resource coordination capability and innovation capability 중소기업금융연구, 2025](publications.llms.md#jsmef-2025)
+14. [![](images/covers/sm/climatetech-2024.webp)Climate Tech Korea: Solutions leading Korean innovation 박영사, 2024](books.llms.md#climatetech-2024)
+15. [![](images/covers/sm/ier-2024.webp)In the era of sustainable management, ESG management activities as perceived by venture entrepreneurs 혁신기업연구, 2024](publications.llms.md#ier-2024)
+16. [![](images/covers/sm/climate-solutions-2023.webp)On climate tech solutions: The road to carbon neutrality and innovation 국가녹색기술연구소·국가과학기술연구회, 2023](books.llms.md#climate-solutions-2023)
+17. [![](images/covers/sm/industry-2023.webp)Issues and innovation strategies in Korean industry 율곡출판사, 2023](books.llms.md#industry-2023)
+18. [![](images/covers/sm/jdmr-2023.webp)Comparison of technology adoption: Intelligent information technology of the technology-based companies in the capital region and non-capital regions 유통경영학회지, 2023](publications.llms.md#jdmr-2023)
+19. [![](images/covers/sm/distep-cities-2022.webp)How global cities respond to climate change, and what green building could do for Daejeon 대전과학산업진흥원, 2022](reports.llms.md#distep-cities-2022)
+20. [![](images/covers/sm/jdc-2022.webp)In the era of digital transformation: The effect of government support, network capability and knowledge sharing on innovation performance through innovative behavior 디지털융복합연구, 2022](publications.llms.md#jdc-2022)
+21. [![](images/covers/sm/industry-2020.webp)Innovation strategies for Korean industry 율곡출판사, 2020](books.llms.md#industry-2020)
+22. [![](images/covers/sm/industry-2019.webp)Future strategies for Korean industry 율곡출판사, 2019](books.llms.md#industry-2019)
 
 ### Wider policy and information research
 

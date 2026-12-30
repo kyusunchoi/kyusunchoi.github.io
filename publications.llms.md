@@ -2,7 +2,7 @@
 
 Journal articles by Kyu-Sun Choi (최규선), with authors and roles, DOIs, and what many of the studies found.
 
-30 peer-reviewed articles are published, 23 of them with Choi as first or corresponding author. One more has been accepted. The record is also indexed at [Google Scholar](https://scholar.google.com/citations?user=VaS3VtMAAAAJ&hl=en), [ORCID](https://orcid.org/0000-0001-7960-6547) (0000-0001-7960-6547), Scopus (author ID 58094586900) and Web of Science (PWH-4696-2026).
+30 peer-reviewed articles are published, 23 of them with Choi as first or corresponding author. Two more have been accepted. The record is also indexed at [Google Scholar](https://scholar.google.com/citations?user=VaS3VtMAAAAJ&hl=en), [ORCID](https://orcid.org/0000-0001-7960-6547) (0000-0001-7960-6547), Scopus (author ID 58094586900) and Web of Science (PWH-4696-2026).
 
 The line under each cover shows the research strand. Choose a strand to see only its articles.
 
@@ -24,6 +24,18 @@ Asia Pacific Journal of Information Systems 36(4), in press. First author.
 Examines why residents come to resist a national public alert service they otherwise trust, with message fatigue as the central mechanism and latent profiles of resistance.
 
 Accepted October 20, 2026. Scheduled for publication December 31, 2026.
+
+Not all circularity is market-facing Business Strategy and the Environment
+
+### Not all circularity is market-facing: Product-design versus operational circularity, climate-neutrality strategy and green-market outcomes among European small and medium-sized enterprises
+
+**Kyu-Sun Choi**, Ohsung Kwon
+
+Business Strategy and the Environment, in press. First author.
+
+Among 6,673 European small and medium-sized firms that sell products, those building circularity into product design were more likely to offer green products and, in the main models, earned a larger share of turnover from them. That turnover link was more pronounced than for operational circularity, such as managing residual materials, and it was sensitive to the choice of model.
+
+Accepted December 29, 2026. Indexed in SSCI.
 
 ## International journals (SSCI)
 
